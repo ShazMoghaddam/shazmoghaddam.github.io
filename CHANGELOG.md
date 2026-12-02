@@ -6,39 +6,38 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 
 ## [Unreleased]
 
+## [v2026.12] - 2026-12-02
+
+Bezel Film and Wall Street in Charts join the site, the stats move to 60+ projects, and the CV, skills and translations are brought up to date ([#37](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/37) to [#42](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/42)).
+
 ### Added
-- Projects: Wall Street in Charts, six Wall Street giants from SEC filings 2015 to 2025 with Monte Carlo scenarios to 2035, sitting third after LedgerLet and PerilMap, with links to GitHub and the live report.
-- What I've Shipped: Bezel Film, short narrated films made in code (21 styles, any coding agent, every social format), at the top, with links to GitHub and npm.
-- What I've Shipped: a View on npm link for Bezel, now published as `bezel-tiles`.
-- Skills & Tools: forecasting and Monte Carlo scenarios, financial data (SEC EDGAR, FRED), ffmpeg and headless rendering, offline text-to-speech, motion and video in code.
-- Built with: ffmpeg, Kokoro, SEC EDGAR, FRED, Eurostat and Natural Earth.
-- Stats timeline: Bezel Film, World in Charts, Wall Street in Charts, two digital products and five articles.
-- Projects: Energy & the Economy, the open data challenge on Europe's energy since 2010, with a State of Europe's Energy report of eleven findings and 25 charts drawn with Bezel Charts. It sits fifth, above Jobs & the Economy.
-- What I've Shipped: Hunchy, a free quiz for any get-together with 1,200+ sourced questions, offline play and Hunch-off, with links to GitHub and the live game.
-- Stats timeline: Hunchy and Energy & the Economy. Digital products now count 26.
-- Never-translate glossary: Energy & the Economy, State of Europe's Energy, Hunchy, Hunch-off, Eurostat, FRED and Our World in Data.
-- What I've Shipped: a View on npm link and an npm tag for Orbs, now published as `@shazmoghaddam/orbs`.
+- Projects: Wall Street in Charts, six Wall Street giants from SEC filings 2015 to 2025 with Monte Carlo scenarios to 2035, third after LedgerLet and PerilMap, with links to GitHub and the live report ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- What I've Shipped: Bezel Film, short narrated films made in code (21 styles, any coding agent, every social format), at the top, with links to GitHub and npm ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- What I've Shipped: Hunchy, the free quiz for any get-together, with links to GitHub and the live game ([#37](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/37)).
+- What I've Shipped: View on npm links for Orbs (`@shazmoghaddam/orbs`) and Bezel (`bezel-tiles`) ([#38](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/38)), ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Skills & Tools: forecasting and Monte Carlo scenarios, financial data (SEC EDGAR, FRED), ffmpeg and headless rendering, offline text-to-speech, and motion and video in code ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Built with: ffmpeg, Kokoro, SEC EDGAR, FRED, Eurostat and Natural Earth ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Stats timeline: Hunchy, Energy & the Economy, Bezel Film, World in Charts, Wall Street in Charts, more digital products and five articles ([#37](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/37)), ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
 
 ### Changed
-- Download CV: the latest Data Scientist CV (December 2026), with Wall Street in Charts, Bezel Film and the four npm packages, and the cache-buster bumped.
-- Stats: 60+ projects, 29 digital products and 15+ publications.
-- Bezel Charts, Hunchy and Bezel descriptions brought up to date (eighteen chart types, 2,300+ questions and 200 jokes, the dual clock and six watch faces).
-- About: sixty-plus projects, with four packages on npm and one on PyPI.
-- Projects intro reworded, since Wall Street in Charts sits on my own GitHub rather than Moghaddam Labs.
-- Meta, Open Graph and Twitter descriptions match the hero: Python Developer, Data Scientist, AI & ML.
-- Available on and Built with words are about 12% larger (16 px to 18 px).
-- Stats chart: each quarter's stack now grows with the square root of its count, so a busy quarter stays tallest without dwarfing the rest as more work is added.
-- Hero: the highlight behind "things people actually use." is tilted 3 degrees with hand-drawn marker edges: gently uneven top and bottom, rough at the start and end, and the words kept level.
-- What I've Shipped is ordered from strongest to lightest: Bezel Charts, Hunchy, Bezel, Orbs, Strata. Orbs moves above Strata now it's on npm with a Studio.
-- Every new string is translated into French, German, Spanish and Dutch.
-- README: projects and open-source work in the same order as the site.
-- What I've Shipped: the Orbs description brought up to date with v1.7.0 (twenty shapes, lines and glow, sound, named states, Studio export, desk display, npm with TypeScript, React and Vue), in all five languages. README to match.
-- Get in Touch: the Orbs animation updated from v1.0.3 to v1.7.0 (the minified build), same shapes and click to morph, with the cache-buster bumped so visitors get the new file.
+- Stats: 60+ projects, 29 digital products and 15+ publications ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Stats chart: each quarter's stack grows with the square root of its count, so a busy quarter stays tallest without dwarfing the rest ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Hero: the highlight behind "things people actually use." is tilted 3 degrees with hand-drawn marker edges, the words kept level ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Available on and Built with words are about 12% larger (16 px to 18 px) ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Bezel Charts, Hunchy, Bezel and Orbs descriptions brought up to date: eighteen chart types, 2,300+ questions and 200 jokes, the dual clock and six watch faces, and Orbs v1.7.0 ([#38](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/38)), ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Get in Touch: the Orbs animation updated from v1.0.3 to v1.7.0 ([#38](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/38)).
+- About: sixty-plus projects, with four packages on npm and one on PyPI. The Projects intro now reads "Selected work", since Wall Street in Charts sits on my own GitHub ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Meta, Open Graph and Twitter descriptions match the hero: Python Developer, Data Scientist, AI & ML ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Download CV: the December 2026 Data Scientist CV ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- Every new and changed line is translated into French, German, Spanish and Dutch, with new names on the never-translate glossary ([#37](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/37)), ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)), ([#42](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/42)).
+- README: projects, open-source work and descriptions in line with the site.
 
 ### Removed
-- Projects: Energy & the Economy and Jobs & the Economy, to keep the section to selected work. Both stay on GitHub and in the stats timeline.
-- What I've Shipped: Strata, replaced by Bezel Film. It still counts in the stats.
-- Projects: House Prices & the Economy, replaced by Energy & the Economy. It stays on GitHub and in the stats timeline.
+- Projects: House Prices & the Economy, Energy & the Economy and Jobs & the Economy, to keep the section to selected work. All three stay on GitHub and in the stats timeline ([#37](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/37)), ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+- What I've Shipped: Strata, replaced by Bezel Film. It still counts in the stats ([#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40)).
+
+### Fixed
+- A stray file committed by mistake in [#40](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/40) removed ([#41](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/41)).
 
 ## [v2026.11] - 2026-11-11
 
@@ -102,7 +101,8 @@ The first tagged release, and the first month built through pull requests (#1 to
 
 The site went live in January 2026 and was updated through direct uploads until early October 2026, before changes moved to pull requests. That history is in the [commit log](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/commits/main).
 
-[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.11...HEAD
+[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12...HEAD
+[v2026.12]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12
 [v2026.11]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.11
 [v2026.10]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.10
 
