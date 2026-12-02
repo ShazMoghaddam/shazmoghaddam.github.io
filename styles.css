@@ -2012,7 +2012,7 @@ footer {
 }
 .eco-word {
     flex: 0 0 auto; white-space: nowrap; -webkit-user-select: none; user-select: none;
-    font-family: 'DM Sans', sans-serif; font-weight: 1000; font-size: 1rem;
+    font-family: 'DM Sans', sans-serif; font-weight: 1000; font-size: 1.125rem;
     color: var(--text);
 }
 .eco-sep { font-weight: 400; opacity: 0.5; }

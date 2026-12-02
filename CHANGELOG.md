@@ -7,6 +7,12 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 ## [Unreleased]
 
 ### Added
+- Projects: Wall Street in Charts, six Wall Street giants from SEC filings 2015 to 2025 with Monte Carlo scenarios to 2035, sitting third after LedgerLet and PerilMap, with links to GitHub and the live report.
+- What I've Shipped: Bezel Film, short narrated films made in code (21 styles, any coding agent, every social format), at the top, with links to GitHub and npm.
+- What I've Shipped: a View on npm link for Bezel, now published as `bezel-tiles`.
+- Skills & Tools: forecasting and Monte Carlo scenarios, financial data (SEC EDGAR, FRED), ffmpeg and headless rendering, offline text-to-speech, motion and video in code.
+- Built with: ffmpeg, Kokoro, SEC EDGAR, FRED, Eurostat and Natural Earth.
+- Stats timeline: Bezel Film, World in Charts, Wall Street in Charts, two digital products and five articles.
 - Projects: Energy & the Economy, the open data challenge on Europe's energy since 2010, with a State of Europe's Energy report of eleven findings and 25 charts drawn with Bezel Charts. It sits fifth, above Jobs & the Economy.
 - What I've Shipped: Hunchy, a free quiz for any get-together with 1,200+ sourced questions, offline play and Hunch-off, with links to GitHub and the live game.
 - Stats timeline: Hunchy and Energy & the Economy. Digital products now count 26.
@@ -14,6 +20,12 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 - What I've Shipped: a View on npm link and an npm tag for Orbs, now published as `@shazmoghaddam/orbs`.
 
 ### Changed
+- Stats: 60+ projects, 29 digital products and 15+ publications.
+- Bezel Charts, Hunchy and Bezel descriptions brought up to date (eighteen chart types, 2,300+ questions and 200 jokes, the dual clock and six watch faces).
+- About: sixty-plus projects, with four packages on npm and one on PyPI.
+- Projects intro reworded, since Wall Street in Charts sits on my own GitHub rather than Moghaddam Labs.
+- Meta, Open Graph and Twitter descriptions match the hero: Python Developer, Data Scientist, AI & ML.
+- Available on and Built with words are about 12% larger (16 px to 18 px).
 - What I've Shipped is ordered from strongest to lightest: Bezel Charts, Hunchy, Bezel, Orbs, Strata. Orbs moves above Strata now it's on npm with a Studio.
 - Every new string is translated into French, German, Spanish and Dutch.
 - README: projects and open-source work in the same order as the site.
@@ -21,6 +33,8 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 - Get in Touch: the Orbs animation updated from v1.0.3 to v1.7.0 (the minified build), same shapes and click to morph, with the cache-buster bumped so visitors get the new file.
 
 ### Removed
+- Projects: Energy & the Economy and Jobs & the Economy, to keep the section to selected work. Both stay on GitHub and in the stats timeline.
+- What I've Shipped: Strata, replaced by Bezel Film. It still counts in the stats.
 - Projects: House Prices & the Economy, replaced by Energy & the Economy. It stays on GitHub and in the stats timeline.
 
 ## [v2026.11] - 2026-11-11
