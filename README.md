@@ -2,7 +2,7 @@
 
 [![Screenshots of Shaz Moghaddam's portfolio site in dark and light mode](assets/readme-screenshots-2026-10.jpg)](https://shazmoghaddam.github.io)
 
-Personal website and portfolio for Shaz Moghaddam, a London-based Data Scientist, Python Developer, and App & Automation Developer, trained at Imperial College London.
+Personal website and portfolio for Shaz Moghaddam, a London-based Python Developer and Data Scientist working across AI and ML, trained at Imperial College London.
 
 Live site: https://shazmoghaddam.github.io
 
@@ -19,7 +19,7 @@ This repository holds the source for my personal site, hosted on GitHub Pages. I
 ## Features
 
 - Responsive single-page layout with smooth scrolling and light/dark mode
-- Stats bar drawn with KNOK Matrix geometric digits, over a faint backdrop chart: a quarterly shipping timeline from 2022 with a running total of projects, muted grey at rest and picking up each number's colour on hover
+- Stats bar drawn with KNOK Matrix geometric digits, over a faint backdrop chart: a quarterly shipping timeline from 2022 with a running total of projects, on a square-root scale so busy quarters never dwarf the rest, muted grey at rest and picking up each number's colour on hover
 - Two-tone diagonal footer with its own colours for light and dark mode
 - Skills and tools spanning data, frameworks, cloud, and design
 - Projects, apps, digital products, certifications, and writing sections
@@ -56,18 +56,18 @@ i18n/               # Translation source, build script, and locale files
 
 - **[LedgerLet](https://github.com/Moghaddam-Labs/ledgerlet)**: Making Tax Digital platform for UK landlords: records, CSV bank import and quarterly submissions to HMRC, live demo on HMRC's sandbox (Python, FastAPI, PostgreSQL, SQLAlchemy, React, TypeScript, Auth0)
 - **[PerilMap](https://github.com/Moghaddam-Labs/perilmap)**: live climate risk checker for London homes, with flood risk bands, flood zones on a map, and subsidence and heat explainers, built on Environment Agency data turned into 5 m grids and private by design ([live site](https://perilmap.vercel.app)) (Python, FastAPI, rasterio, Next.js, TypeScript, MapLibre, Google Cloud Run, Vercel)
+- **[Wall Street in Charts](https://github.com/ShazMoghaddam/wall-street-in-charts)**: six Wall Street giants told through their SEC filings from 2015 to 2025, with nine findings, 43 charts and Monte Carlo scenarios to 2035 shown as fan charts, every figure worked out in code ([live report](https://shazmoghaddam.github.io/wall-street-in-charts/)) (Python, pandas, SEC EDGAR, FRED, Bezel Charts, GitHub Actions)
 - **[VoltEdge](https://github.com/Moghaddam-Labs/voltedge)**: enterprise energy intelligence platform with ML anomaly detection, causal AI root-cause analysis, and CSRD-ready ESG reporting (Python, FastAPI, Plotly Dash, scikit-learn, Claude API)
 - **[VoltScope](https://github.com/Moghaddam-Labs/voltscope)**: structured extraction and deterministic validation for UK commercial energy bills, the bill-intelligence module of VoltEdge (Python, FastAPI, Claude API, Pydantic, SQLite)
-- **[Energy & the Economy](https://github.com/ShazMoghaddam/europe-energy-economy)**: open data challenge on Europe's energy since 2010, through the 2022 and 2026 shocks, with a State of Europe's Energy report of eleven findings and 25 charts that redraws itself every week, charted with Bezel Charts (Python, pandas, GitHub Actions, Eurostat, FRED and Our World in Data)
-- **[Jobs & the Economy](https://github.com/ShazMoghaddam/uk-jobs-economy)**: open UK labour market challenge with a State of UK Jobs report of eight findings that redraws itself after every ONS release, charted with Bezel Charts (Python, pandas, GitHub Actions, ONS and HMRC open data)
 - **[ClinIQ](https://github.com/Moghaddam-Labs/cliniq)**: B2B clinical trial site performance intelligence for mid-market CROs (Python, FastAPI, SQLAlchemy, spaCy, Claude API)
 - **[SalaryAxis](https://github.com/Moghaddam-Labs/salaryaxis)**: UK salary intelligence platform built on ONS open data (Python, Flask, React, pandas)
 
 ## Open source and design work
 
-- **[Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)**: sixteen zero-dependency SVG chart tiles as web components on [npm](https://www.npmjs.com/package/bezel-charts) (`npm i bezel-charts`) and as a Python package on [PyPI](https://pypi.org/project/bezel-charts/) (`pip install bezel-charts`), from sparklines to waterfalls, box plots and bars and a line on two axes, with a Studio that imports CSV, Excel or JSON and exports static SVG for READMEs, about 26 kB gzipped for all sixteen ([live Studio](https://shazmoghaddam.github.io/bezel-charts/site/))
-- **[Hunchy](https://github.com/ShazMoghaddam/hunchy)**: a free quiz for any get-together, with 1,200+ sourced questions in 18 subjects, a daily ten, three lives and Hunch-off for up to six players, 100 original jokes, and offline play as an installable web app ([play it](https://shazmoghaddam.github.io/hunchy/))
-- **[Bezel](https://github.com/ShazMoghaddam/bezel)**: open-source clock, calendar and weather tiles as five zero-dependency web components, with a Studio to design and share them, automatic dark mode and live weather, about 25 KB gzipped ([live Studio](https://shazmoghaddam.github.io/bezel/site/))
+- **[Bezel Film](https://github.com/ShazMoghaddam/bezel-film)**: turns an idea, a README or a dataset into a short narrated film with any coding agent, in 21 styles from whiteboard to neon, with voiceover, captions, charts, music and every social format, running offline after a one-time setup, on [npm](https://www.npmjs.com/package/bezel-film) (`npx bezel-film init`)
+- **[Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)**: eighteen zero-dependency SVG chart tiles as web components on [npm](https://www.npmjs.com/package/bezel-charts) (`npm i bezel-charts`) and as a Python package on [PyPI](https://pypi.org/project/bezel-charts/) (`pip install bezel-charts`), from sparklines and fan charts to waterfalls, treemaps and matrices, with a Studio that imports CSV, Excel or JSON and exports static SVG for READMEs, about 35 kB gzipped for all eighteen ([live Studio](https://shazmoghaddam.github.io/bezel-charts/site/))
+- **[Hunchy](https://github.com/ShazMoghaddam/hunchy)**: a free quiz for any get-together, with 2,300+ sourced questions in 18 subjects, a daily ten, three lives and Hunch-off for up to six players, 200 original jokes, and offline play as an installable web app ([play it](https://shazmoghaddam.github.io/hunchy/))
+- **[Bezel](https://github.com/ShazMoghaddam/bezel)**: open-source clock, calendar and weather tiles as five zero-dependency web components, plus a dual time zone clock and six watch faces, with a Studio to design and share them, automatic dark mode and live weather, on [npm](https://www.npmjs.com/package/bezel-tiles) (`npm i bezel-tiles`), about 25 KB gzipped ([live Studio](https://shazmoghaddam.github.io/bezel/site/))
 - **[Orbs](https://github.com/ShazMoghaddam/orbs)**: twenty morphing dot animations for the web on [npm](https://www.npmjs.com/package/@shazmoghaddam/orbs) (`npm i @shazmoghaddam/orbs`), drawn as dots or glowing lines, with sound reactivity, named states for loaders and AI assistants, a Studio with MP4, GIF and PNG export, and a desk display, one file, about 11 KB gzipped, no dependencies ([live Studio](https://shazmoghaddam.github.io/orbs/))
 - **[Strata Symbol Kit](https://github.com/ShazMoghaddam/strata-symbols)**: 183 layered-line symbols, letters and numbers, with a browser editor and SVG, PNG and sprite export ([live editor](https://shazmoghaddam.github.io/strata-symbols/))
 - **[ux-boards](https://github.com/ShazMoghaddam/ux-boards)**: turns one YAML file into UX documentation boards, exported as HTML, PDF and PNG ([live examples](https://shazmoghaddam.github.io/ux-boards/))
