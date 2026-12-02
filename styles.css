@@ -242,6 +242,24 @@ h1 .hero-o {
 }
 [data-theme="light"] .hl { background: var(--hl-light, #FF4400); }
 
+/* Hero only: the highlight block sits at a slight tilt, the words stay level */
+.hero-sub .hl {
+    position: relative;
+    display: inline-block;
+    isolation: isolate;
+    background: none;
+}
+.hero-sub .hl::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--hl-dark, #FFC300);
+    transform: rotate(-2deg);
+}
+[data-theme="light"] .hero-sub .hl { background: none; }
+[data-theme="light"] .hero-sub .hl::before { background: var(--hl-light, #FF4400); }
+
 /* ── Hero availability badge ── */
 .hero-badge {
     display: inline-flex; align-items: center; gap: 0.55em;
