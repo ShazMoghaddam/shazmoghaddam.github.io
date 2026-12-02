@@ -27,7 +27,7 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 - Meta, Open Graph and Twitter descriptions match the hero: Python Developer, Data Scientist, AI & ML.
 - Available on and Built with words are about 12% larger (16 px to 18 px).
 - Stats chart: each quarter's stack now grows with the square root of its count, so a busy quarter stays tallest without dwarfing the rest as more work is added.
-- Hero: the highlight behind "things people actually use." is tilted 3 degrees with lightly hand-drawn marker edges, and the words kept level.
+- Hero: the highlight behind "things people actually use." is tilted 3 degrees with hand-drawn marker edges: gently uneven top and bottom, rough at the start and end, and the words kept level.
 - What I've Shipped is ordered from strongest to lightest: Bezel Charts, Hunchy, Bezel, Orbs, Strata. Orbs moves above Strata now it's on npm with a Studio.
 - Every new string is translated into French, German, Spanish and Dutch.
 - README: projects and open-source work in the same order as the site.
