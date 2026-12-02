@@ -1154,7 +1154,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
     quarters.forEach(function(list, q){
       var x = q * bw + gap / 2, y = base;
+      // Square-root scale: a quarter's stack grows with the square root of its count,
+      // so a busy quarter stays tallest without dwarfing the rest. Blocks in a stack
+      // share its height equally, so the order and the trend stay honest.
+      var unitQ = list.length ? (plotH * 0.7) * Math.sqrt(list.length / maxQ) / list.length : unit;
       list.forEach(function(type){
+        var unit = unitQ;
         y -= unit;
         el('rect', {'class':'sb-m sb-grow', 'data-t':type, x:x.toFixed(1), y:(y + 2).toFixed(1),
           width:iw.toFixed(1), height:Math.max(1, unit - 2).toFixed(1), rx:2,
