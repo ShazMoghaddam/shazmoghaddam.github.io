@@ -20,6 +20,7 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 - What I've Shipped: a View on npm link and an npm tag for Orbs, now published as `@shazmoghaddam/orbs`.
 
 ### Changed
+- Download CV: the latest Data Scientist CV (December 2026), with Wall Street in Charts, Bezel Film and the four npm packages, and the cache-buster bumped.
 - Stats: 60+ projects, 29 digital products and 15+ publications.
 - Bezel Charts, Hunchy and Bezel descriptions brought up to date (eighteen chart types, 2,300+ questions and 200 jokes, the dual clock and six watch faces).
 - About: sixty-plus projects, with four packages on npm and one on PyPI.
