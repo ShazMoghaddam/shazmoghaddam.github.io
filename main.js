@@ -1069,13 +1069,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
     ['dig','2025-03','KNOK Matrix / Mono'], ['dig','2025-04','Typography Digits'], ['dig','2025-12','World Map'],
     ['dig','2026-09','Orbs'], ['dig','2026-10','UX Boards'], ['dig','2026-10','Strata Symbol Kit'],
-    ['dig','2026-10','Top Universities 2027'], ['dig','2026-10','Bezel'], ['dig','2026-10','Bezel Charts'], ['dig','2026-11','Hunchy'],
+    ['dig','2026-10','Top Universities 2027'], ['dig','2026-10','Bezel'], ['dig','2026-10','Bezel Charts'], ['dig','2026-11','Hunchy'], ['dig','2026-11','Bezel Film'],
     ['dig','2022-11','Digital product'], ['dig','2023-05','Digital product'], ['dig','2023-11','Digital product'],
     ['dig','2024-01','Digital product'], ['dig','2024-05','Digital product'], ['dig','2024-10','Digital product'],
     ['dig','2024-11','Digital product'], ['dig','2025-02','Digital product'], ['dig','2025-06','Digital product'],
     ['dig','2025-07','Digital product'], ['dig','2025-12','Digital product'], ['dig','2026-03','Digital product'],
     ['dig','2026-10','Digital product'], ['dig','2026-10','Digital product'], ['dig','2026-10','Digital product'],
-    ['dig','2026-10','Digital product'],
+    ['dig','2026-10','Digital product'], ['dig','2026-11','Digital product'], ['dig','2026-11','Digital product'],
 
     ['build','2022-04','Build'], ['build','2022-07','Build'], ['build','2022-07','Build'], ['build','2022-09','Build'],
     ['build','2022-10','Build'], ['build','2023-02','Build'], ['build','2023-12','Build'], ['build','2024-05','Build'],
@@ -1084,11 +1084,14 @@ document.addEventListener('DOMContentLoaded', function () {
     ['build','2026-10','Jobs & the Economy'], ['build','2026-10','Bezel Charts for Python'],
     ['build','2026-10','House Prices & the Economy'], ['build','2026-11','AI & the Economy'],
     ['build','2026-11','Energy & the Economy'],
+    ['build','2026-11','World in Charts'], ['build','2026-11','Wall Street in Charts'],
 
     ['pub','2024-03','Article'], ['pub','2024-06','The Art of Becoming'], ['pub','2024-09','The Art of Unlearning'],
     ['pub','2025-01','Building Resilience in the Face of Change'], ['pub','2025-05','The Road Is Always Calling'],
     ['pub','2025-05','Article'], ['pub','2025-09','One Ear, Two Kids, and Fifty Pints of Gratitude'],
     ['pub','2025-11','Article'], ['pub','2026-02','Co-Evolving'], ['pub','2026-06','The Weight of Enough'],
+    ['pub','2026-11','Article'], ['pub','2026-11','Article'], ['pub','2026-11','Article'],
+    ['pub','2026-11','Article'], ['pub','2026-12','Article'],
 
     ['cert','2023-07','100 Days of Code'], ['cert','2024-01','iOS & Swift Bootcamp'],
     ['cert','2025-06','Data Science Bootcamp'], ['cert','2025-10','The Data Science Course'],
@@ -1151,7 +1154,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
     quarters.forEach(function(list, q){
       var x = q * bw + gap / 2, y = base;
+      // Square-root scale: a quarter's stack grows with the square root of its count,
+      // so a busy quarter stays tallest without dwarfing the rest. Blocks in a stack
+      // share its height equally, so the order and the trend stay honest.
+      var unitQ = list.length ? (plotH * 0.7) * Math.sqrt(list.length / maxQ) / list.length : unit;
       list.forEach(function(type){
+        var unit = unitQ;
         y -= unit;
         el('rect', {'class':'sb-m sb-grow', 'data-t':type, x:x.toFixed(1), y:(y + 2).toFixed(1),
           width:iw.toFixed(1), height:Math.max(1, unit - 2).toFixed(1), rx:2,
