@@ -247,15 +247,23 @@ h1 .hero-o {
     position: relative;
     display: inline-block;
     isolation: isolate;
+    margin-left: 0.3em;
     background: none;
 }
 .hero-sub .hl::before {
     content: "";
     position: absolute;
-    inset: 0;
+    inset: -0.1em -0.2em;
     z-index: -1;
     background: var(--hl-dark, #FFC300);
-    transform: rotate(-2deg);
+    transform: rotate(var(--hl-tilt, -4deg));
+    /* Rough, hand-drawn marker edges: uneven top and bottom, ragged ends */
+    clip-path: polygon(
+        1% 12%, 7% 8%, 14% 10%, 22% 6%, 30% 9%, 39% 5%, 47% 8%, 56% 5%, 64% 9%, 73% 6%, 81% 9%, 89% 5%, 96% 8%,
+        99% 22%, 98.5% 50%, 99.5% 78%,
+        97% 93%, 90% 95%, 82% 92%, 74% 96%, 65% 93%, 57% 96%, 48% 92%, 40% 95%, 31% 92%, 23% 96%, 15% 93%, 7% 95%, 2% 91%,
+        0.5% 74%, 1.5% 50%, 0% 26%
+    );
 }
 [data-theme="light"] .hero-sub .hl { background: none; }
 [data-theme="light"] .hero-sub .hl::before { background: var(--hl-light, #FF4400); }
