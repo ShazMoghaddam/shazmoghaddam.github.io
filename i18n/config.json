@@ -120,6 +120,16 @@
     "Hunch-off",
     "Eurostat",
     "FRED",
-    "Our World in Data"
+    "Our World in Data",
+    "Bezel Film",
+    "Wall Street in Charts",
+    "SEC EDGAR",
+    "Kokoro",
+    "ffmpeg",
+    "bezel-tiles",
+    "bezel-film",
+    "Natural Earth",
+    "npx bezel-film init",
+    "npm i bezel-tiles"
   ]
 }
