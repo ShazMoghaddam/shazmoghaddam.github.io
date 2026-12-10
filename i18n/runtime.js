@@ -22,7 +22,7 @@
         function doSwap() {
             els.forEach(el => {
                 const key = el.getAttribute('data-i18n');
-                const val = i18next.t(key);
+                const val = i18next.t(key, { year: new Date().getFullYear() });
                 if (!val || val === key) return;
 
                 if (el.hasAttribute('data-scramble')) {
@@ -48,7 +48,7 @@
                     if (i < 0) return;
                     const attr = pair.slice(0, i).trim();
                     const key = pair.slice(i + 1).trim();
-                    const val = i18next.t(key);
+                    const val = i18next.t(key, { year: new Date().getFullYear() });
                     if (val && val !== key) el.setAttribute(attr, val);
                 });
             });

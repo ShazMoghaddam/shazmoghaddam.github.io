@@ -71,7 +71,7 @@
   "contact_heading": "Get in Touch",
   "contact_sub": "Open to freelance, contract, and full-time opportunities, in London or internationally, wherever the work is interesting. If you're building something that matters, bring the problem. I'll bring the code, the models, and the thinking.",
   "download_cv": "Download CV",
-  "footer_copy": "© 2026 Shaz Moghaddam · London",
+  "footer_copy": "© {{year}} Shaz Moghaddam · London",
   "footer_rights": "All rights reserved",
   "made_with_intention": "Made with intention",
   "skip_link": "Skip to content",
