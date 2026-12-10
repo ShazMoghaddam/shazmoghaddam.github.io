@@ -70,7 +70,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;700;900;1000&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=dec26">
+    <link rel="stylesheet" href="styles.css?v=dec26b">
     <link rel="stylesheet" href="world-clock.css?v=9">
 </head>
 <body data-theme="dark">
@@ -1190,22 +1190,21 @@
         <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
     </button>
 
-    <!-- Two-tone footer: the colours split on the diagonal from top right to bottom left.
-         The second layer is a visual copy clipped to the upper-left triangle, so the text
-         takes the right colour on each side of the line. Screen readers only read the first. -->
+    <!-- Two-tone footer: the page background fills about two thirds, and a bold colour
+         triangle fills the bottom-right third, cut on a diagonal from the top-right corner.
+         The second layer is a visual copy clipped to the triangle, so any text that reaches
+         it takes the right colour. Screen readers only read the first layer. -->
     <footer class="footer-split">
-        <div class="ft-layer ft-layer--b">
+        <div class="ft-layer ft-layer--base">
             <div class="footer-inner">
-                <div class="footer-rule" aria-hidden="true"></div>
                 <div class="footer-legal">
                     <p class="footer-copy" data-i18n="footer_copy">© 2026 Shaz Moghaddam · London</p>
                     <p class="footer-rights" data-i18n="footer_rights">All rights reserved</p>
                 </div>
             </div>
         </div>
-        <div class="ft-layer ft-layer--a" aria-hidden="true">
+        <div class="ft-layer ft-layer--tri" aria-hidden="true">
             <div class="footer-inner">
-                <div class="footer-rule" aria-hidden="true"></div>
                 <div class="footer-legal">
                     <p class="footer-copy" data-i18n="footer_copy">© 2026 Shaz Moghaddam · London</p>
                     <p class="footer-rights" data-i18n="footer_rights">All rights reserved</p>
