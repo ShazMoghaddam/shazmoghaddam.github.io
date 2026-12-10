@@ -7,6 +7,7 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 ## [Unreleased]
 
 ### Added
+- A custom cursor: one white arrow with a slim dark edge, drawn in SVG and exported at 1x and 2x so it stays sharp. It replaces only the everyday arrow: the hand over links, buttons and accordions, and the grab hand on the certificates, stay as they were. Mouse and trackpad only.
 - What I've Shipped: Mathling, maths practice for Key Stage 2, Years 3 to 6, that explains every mistake, fourth after Hunchy, with links to GitHub and the live app. Translated into French, German, Spanish and Dutch.
 - Stats timeline: Mathling.
 
