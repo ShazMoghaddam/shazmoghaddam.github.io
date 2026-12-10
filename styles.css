@@ -1466,11 +1466,8 @@ footer {
     font-weight: 400; text-transform: uppercase;
     color: var(--text); margin: 0;
 }
-.footer-copy .ft-bracket { font-weight: 500; }
-.footer-copy .ft-text { margin: 0 0.55em; }
 @media (max-width: 480px) {
     .footer-copy { letter-spacing: 0.06em; white-space: nowrap; font-size: 0.66rem; }
-    .footer-copy .ft-text { margin: 0 0.4em; }
 }
 .made-with-intention {
     position: fixed;
@@ -2028,10 +2025,10 @@ footer {
     display: flex; width: max-content; align-items: center;
     gap: clamp(2rem, 5vw, 4rem);
     will-change: transform;
-    animation: eco-scroll var(--eco-speed, 45s) linear infinite;
+    animation: eco-scroll var(--eco-speed, 60s) linear infinite;
 }
 .eco-track--reverse { animation-direction: reverse; }
-.eco-row--wide { --eco-speed: 130s; }   /* wider row, longer duration = same visual speed */
+.eco-row--wide { --eco-speed: 173s; }   /* wider row, longer duration = same visual speed */
 @keyframes eco-scroll {
     from { transform: translateX(0); }
     to   { transform: translateX(-50%); }
