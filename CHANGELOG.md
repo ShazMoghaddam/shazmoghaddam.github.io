@@ -2,39 +2,41 @@
 
 All notable changes to [shazmoghaddam.github.io](https://shazmoghaddam.github.io) are listed here, newest first.
 
-The site uses date versions (`vYYYY.MM`). Changes merged since the last release sit under **Unreleased** until the next one is cut, and each release's notes on GitHub are taken from its section here.
+The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second or later release in the same month. Changes merged since the last release sit under **Unreleased** until the next one is cut, and each release's notes on GitHub are taken from its section here.
 
 ## [Unreleased]
 
+## [v2026.12.1] - 2026-12-10
+
+A cleaner, calmer site: Mathling joins What I've Shipped, the footer gets its new two-tone look, the certificates become postage stamps, and a custom cursor arrives ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44) to [#49](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/49)).
+
 ### Added
-- A custom cursor, about 10% smaller than first shipped: one white arrow with a slim dark edge, drawn in SVG so it stays sharp, with a PNG fallback. It replaces only the everyday arrow: the hand over links, buttons and accordions, and the grab hand on the certificates, stay as they were. Mouse and trackpad only.
-- What I've Shipped: Mathling, maths practice for Key Stage 2, Years 3 to 6, that explains every mistake, fourth after Hunchy, with links to GitHub and the live app. Translated into French, German, Spanish and Dutch.
-- Stats timeline: Mathling.
+- What I've Shipped: Mathling, maths practice for Key Stage 2, Years 3 to 6, that explains every mistake, fourth after Hunchy, with links to GitHub and the live app. Translated into French, German, Spanish and Dutch ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44)).
+- A custom cursor: one white arrow with a slim dark edge, drawn in SVG so it stays sharp, with a PNG fallback, now 26 px. It replaces only the everyday arrow: the hand over links, buttons and accordions, and the grab hand on the certificates, stay as they were. Mouse and trackpad only ([#45](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/45), [#47](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/47), [#48](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/48)).
+- Stats timeline: Mathling ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44)).
 
 ### Changed
-- Certifications: each card now has a postage-stamp edge, with small, even perforations on a faint paper tint and square corners. The 3D tilt on hover is unchanged.
-- Footer: the copyright year now updates itself each year, in all five languages.
-- Footer: a solid line across the top, the same one that divides the sections, now that the footer shares the page colour.
-- Footer: the page background now fills about two thirds, dark or light with the theme, with a bold colour triangle in the bottom-right third: yellow in dark mode, hot pink in light mode.
-- Stats: 30 digital products, with Mathling.
-- Available on and Built with scroll about 25% more slowly (45 s to 60 s a loop, and 130 s to 173 s for the wider row).
-- README: Mathling added, ClinIQ and SalaryAxis removed, in line with the site.
-- Footer: the © is now the same size as the rest of the copyright line.
-- Dimming indicator: switches to black over the footer's colour triangle, so it reads on yellow in dark mode and pink in light mode.
-- Projects, What I've Shipped and What I've Built: no lines between rows.
-- Custom cursor: another 10% smaller (26 px).
-- Bezel Charts: 20+ chart types, now listing pies, radar charts and pictograms, and about 38 kB gzipped for the full set. In all five languages and the README.
-- Hunchy: 70+ original jokes. In all five languages and the README.
-- README: new screenshots of the site in dark and light mode.
+- Certifications: each card now has a postage-stamp edge, with small, even perforations on a faint paper tint and square corners. The 3D tilt on hover is unchanged, and keyboard focus shows a thin outline inside the edge ([#49](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/49)).
+- Footer: the page background now fills about two thirds, dark or light with the theme, with a bold colour triangle in the bottom-right third: yellow in dark mode, hot pink in light mode ([#46](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/46)).
+- Footer: a solid line across the top, the same one that divides the sections ([#47](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/47)).
+- Footer: the copyright year updates itself each year, in all five languages, and the © is now the same size as the rest of the line ([#47](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/47), [#48](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/48)).
+- Dimming indicator: switches to black over the footer's colour triangle, so it reads on yellow in dark mode and pink in light mode ([#48](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/48)).
+- Projects, What I've Shipped and What I've Built: no lines between rows ([#48](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/48)).
+- Stats: 30 digital products, with Mathling ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44)).
+- Bezel Charts: 20+ chart types, now listing pies, radar charts and pictograms, and about 38 kB gzipped for the full set ([#48](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/48)).
+- Hunchy: 70+ original jokes ([#48](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/48)).
+- Available on and Built with scroll about 25% more slowly (45 s to 60 s a loop, and 130 s to 173 s for the wider row) ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44)).
+- Every new and changed line is in French, German, Spanish and Dutch ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44), [#47](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/47), [#48](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/48)).
+- README: Mathling added; ClinIQ, SalaryAxis and Orbs removed; new counts, features and screenshots of the site in dark and light mode, in line with the site ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44), [#48](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/48)).
 
 ### Removed
-- Projects: ClinIQ and SalaryAxis, to keep the section to selected work. Both stay on GitHub and in the stats timeline.
-- What I've Built: Animated Month Wallpaper, Animated Weekday Wallpaper and Split Flap World Clock. They stay on Google Play and in the stats.
-- Footer: the <<< >>> arrows around the copyright line, and the dashed line above it.
-- What I've Shipped: Orbs, along with its translations and its README entry. The Orbs animation in Get in Touch stays.
+- Projects: ClinIQ and SalaryAxis, to keep the section to selected work. Both stay on GitHub and in the stats timeline ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44)).
+- What I've Shipped: Orbs. The Orbs animation in Get in Touch stays ([#48](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/48)).
+- What I've Built: Animated Month Wallpaper, Animated Weekday Wallpaper and Split Flap World Clock. They stay on Google Play and in the stats ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44)).
+- Footer: the <<< >>> arrows around the copyright line, and the dashed line above it ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44), [#46](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/46)).
 
 ### Fixed
-- What I've Built: Bingo Maths restored. It was removed by mistake in [#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44) alongside the wallpapers.
+- What I've Built: Bingo Maths restored. It was removed by mistake in [#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44) alongside the wallpapers ([#45](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/45)).
 
 ## [v2026.12] - 2026-12-02
 
