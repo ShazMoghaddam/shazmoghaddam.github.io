@@ -78,7 +78,7 @@
                 "contact_heading": "Get in Touch",
                 "contact_sub": "Open to freelance, contract, and full-time opportunities, in London or internationally, wherever the work is interesting. If you're building something that matters, bring the problem. I'll bring the code, the models, and the thinking.",
                 "download_cv": "Download CV",
-                "footer_copy": "© 2026 Shaz Moghaddam · London",
+                "footer_copy": "© {{year}} Shaz Moghaddam · London",
                 "footer_rights": "All rights reserved",
                 "made_with_intention": "Made with intention",
                 "skip_link": "Skip to content",
@@ -261,7 +261,7 @@
                 "contact_heading": "Prendre Contact",
                 "contact_sub": "Disponible pour des missions freelance, en contrat ou à temps plein, à Londres ou à l'international, là où le travail est intéressant. Si vous construisez quelque chose qui compte, apportez le problème. J'apporterai le code, les modèles et la réflexion.",
                 "download_cv": "Télécharger le CV",
-                "footer_copy": "© 2026 Shaz Moghaddam · Londres",
+                "footer_copy": "© {{year}} Shaz Moghaddam · Londres",
                 "footer_rights": "Tous droits réservés",
                 "made_with_intention": "Fait avec intention",
                 "skip_link": "Aller au contenu",
@@ -450,7 +450,7 @@
                 "contact_heading": "Kontakt aufnehmen",
                 "contact_sub": "Offen für Freelance-, Vertrags- und Vollzeitstellen, in London oder international, überall dort, wo die Arbeit spannend ist. Wenn Sie etwas bauen, das zählt, bringen Sie das Problem mit. Ich bringe den Code, die Modelle und das Denken.",
                 "download_cv": "CV herunterladen",
-                "footer_copy": "© 2026 Shaz Moghaddam · London",
+                "footer_copy": "© {{year}} Shaz Moghaddam · London",
                 "footer_rights": "Alle Rechte vorbehalten",
                 "made_with_intention": "Mit Intention gemacht",
                 "skip_link": "Zum Inhalt springen",
@@ -639,7 +639,7 @@
                 "contact_heading": "Ponerse en Contacto",
                 "contact_sub": "Abierto a proyectos freelance, por contrato y a tiempo completo, en Londres o a nivel internacional, allí donde el trabajo sea interesante. Si estás construyendo algo que importa, trae el problema. Yo pondré el código, los modelos y el criterio.",
                 "download_cv": "Descargar CV",
-                "footer_copy": "© 2026 Shaz Moghaddam · Londres",
+                "footer_copy": "© {{year}} Shaz Moghaddam · Londres",
                 "footer_rights": "Todos los derechos reservados",
                 "made_with_intention": "Hecho con intención",
                 "skip_link": "Saltar al contenido",
@@ -828,7 +828,7 @@
                 "contact_heading": "Contact Opnemen",
                 "contact_sub": "Open voor freelance-, contract- en vaste functies, in Londen of internationaal, overal waar het werk interessant is. Bouwt u iets dat ertoe doet? Breng dan het probleem mee. Ik zorg voor de code, de modellen en het denkwerk.",
                 "download_cv": "CV Downloaden",
-                "footer_copy": "© 2026 Shaz Moghaddam · Londen",
+                "footer_copy": "© {{year}} Shaz Moghaddam · Londen",
                 "footer_rights": "Alle rechten voorbehouden",
                 "made_with_intention": "Gemaakt met intentie",
                 "skip_link": "Naar de inhoud",
@@ -971,7 +971,7 @@
         function doSwap() {
             els.forEach(el => {
                 const key = el.getAttribute('data-i18n');
-                const val = i18next.t(key);
+                const val = i18next.t(key, { year: new Date().getFullYear() });
                 if (!val || val === key) return;
 
                 if (el.hasAttribute('data-scramble')) {
@@ -997,7 +997,7 @@
                     if (i < 0) return;
                     const attr = pair.slice(0, i).trim();
                     const key = pair.slice(i + 1).trim();
-                    const val = i18next.t(key);
+                    const val = i18next.t(key, { year: new Date().getFullYear() });
                     if (val && val !== key) el.setAttribute(attr, val);
                 });
             });

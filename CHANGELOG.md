@@ -12,6 +12,7 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 - Stats timeline: Mathling.
 
 ### Changed
+- Footer: the copyright year now updates itself each year, in all five languages.
 - Footer: the page background now fills about two thirds, dark or light with the theme, with a bold colour triangle in the bottom-right third: yellow in dark mode, hot pink in light mode.
 - Stats: 30 digital products, with Mathling.
 - Available on and Built with scroll about 25% more slowly (45 s to 60 s a loop, and 130 s to 173 s for the wider row).
