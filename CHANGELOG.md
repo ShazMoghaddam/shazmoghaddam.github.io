@@ -20,6 +20,9 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 - What I've Built: Animated Month Wallpaper, Animated Weekday Wallpaper and Split Flap World Clock. They stay on Google Play and in the stats.
 - Footer: the <<< >>> arrows around the copyright line.
 
+### Fixed
+- What I've Built: Bingo Maths restored. It was removed by mistake in [#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44) alongside the wallpapers.
+
 ## [v2026.12] - 2026-12-02
 
 Bezel Film and Wall Street in Charts join the site, the stats move to 60+ projects, and the CV, skills and translations are brought up to date ([#37](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/37) to [#42](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/42)).
