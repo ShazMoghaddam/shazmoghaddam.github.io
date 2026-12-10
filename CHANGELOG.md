@@ -6,6 +6,20 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 
 ## [Unreleased]
 
+### Added
+- What I've Shipped: Mathling, maths practice for Key Stage 2, Years 3 to 6, that explains every mistake, fourth after Hunchy, with links to GitHub and the live app. Translated into French, German, Spanish and Dutch.
+- Stats timeline: Mathling.
+
+### Changed
+- Stats: 30 digital products, with Mathling.
+- Available on and Built with scroll about 25% more slowly (45 s to 60 s a loop, and 130 s to 173 s for the wider row).
+- README: Mathling added, ClinIQ and SalaryAxis removed, in line with the site.
+
+### Removed
+- Projects: ClinIQ and SalaryAxis, to keep the section to selected work. Both stay on GitHub and in the stats timeline.
+- What I've Built: Animated Month Wallpaper, Animated Weekday Wallpaper and Split Flap World Clock. They stay on Google Play and in the stats.
+- Footer: the <<< >>> arrows around the copyright line.
+
 ## [v2026.12] - 2026-12-02
 
 Bezel Film and Wall Street in Charts join the site, the stats move to 60+ projects, and the CV, skills and translations are brought up to date ([#37](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/37) to [#42](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/42)).
