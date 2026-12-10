@@ -1421,23 +1421,26 @@ h2 em { font-style: italic; color: var(--accent); }
 
 /* ── Footer ── */
 footer {
-    /* Footer colours: --ft-a is the upper-left half, --ft-b the lower-right half,
-       each with its own ink so the text stays readable on both. */
-    --ft-a: #FFB200;  --ft-ink-a: #141414;
-    --ft-b: #FF7EE2;  --ft-ink-b: #141414;
+    /* The page background fills about two thirds, so the footer turns dark or light
+       with the theme. A bold colour triangle (--ft-tri, with its own ink) fills the
+       bottom-right third, cut on a diagonal from the top-right corner to --ft-cut
+       along the bottom edge. */
+    --ft-tri: #FFB200;  --ft-ink-tri: #141414;
+    --ft-cut: 39%;
     display: grid;
-    background: linear-gradient(to bottom right, var(--ft-a) 50%, var(--ft-b) 50%);
+    background: var(--bg);
 }
 [data-theme="light"] footer {
-    --ft-a: #9929EA;  --ft-ink-a: #FFFFFF;
-    --ft-b: #009990;  --ft-ink-b: #000000;
+    --ft-tri: hsl(303, 100%, 50%);  --ft-ink-tri: #141414;
 }
 .ft-layer {
     grid-area: 1 / 1;
     padding: 3rem 2.5rem 2.5rem;
 }
-.ft-layer--b { --text: var(--ft-ink-b); --muted: var(--ft-ink-b); clip-path: polygon(100% 0, 100% 100%, 0 100%); }
-.ft-layer--a { --text: var(--ft-ink-a); --muted: var(--ft-ink-a); clip-path: polygon(0 0, 100% 0, 0 100%); }
+.ft-layer--tri {
+    background: var(--ft-tri); --text: var(--ft-ink-tri); --muted: var(--ft-ink-tri);
+    clip-path: polygon(100% 0, 100% 100%, var(--ft-cut) 100%);
+}
 .footer-inner {
     max-width: 1200px; margin: 0 auto;
     display: flex; flex-direction: column; align-items: stretch;
