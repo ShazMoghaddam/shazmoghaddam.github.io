@@ -308,6 +308,22 @@ function updateDimIndicator(b, isNight) {
     }
 }
 
+// ── Dim indicator ink over the footer ─────────────────────
+// The indicator sits bottom right, which is where the footer's colour triangle
+// lands. While the footer is behind it, it uses black ink so it stays readable.
+(function () {
+    var footer = document.querySelector('footer');
+    var dim = document.getElementById('dim-indicator');
+    if (!footer || !dim) return;
+    function check() {
+        var r = dim.getBoundingClientRect();
+        dim.classList.toggle('on-footer', footer.getBoundingClientRect().top < r.top + r.height / 2);
+    }
+    window.addEventListener('scroll', check, { passive: true });
+    window.addEventListener('resize', check);
+    check();
+})();
+
 // ── Scroll to top visibility ───────────────────────────────
 const scrollTopBtn = document.getElementById('scroll-top');
 window.addEventListener('scroll', () => {
