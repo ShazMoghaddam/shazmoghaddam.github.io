@@ -111,7 +111,10 @@ body::-webkit-scrollbar { display: none; }
     color: var(--accent); opacity: 0;
     transition: opacity 1.5s ease; pointer-events: none;
 }
-#dim-indicator svg { width: 12px; height: 12px; stroke: var(--accent); fill: none; stroke-width: 2; }
+#dim-indicator svg { width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2; }
+/* Over the footer's colour triangle (yellow in dark mode, pink in light) the
+   accent colour is hard to read, so it switches to the triangle's black ink. */
+#dim-indicator.on-footer { color: #141414; }
 
 .theme-flash { position: fixed; inset: 0; z-index: 9999; pointer-events: none; opacity: 0; transition: opacity 0.4s ease; }
 .theme-flash.active { opacity: 1; }
@@ -700,7 +703,7 @@ h2 em { font-style: italic; color: var(--accent); }
 
 /* ── Projects accordion ── */
 .projects-accordion { border-top: 1px solid var(--border); width: 100%; overflow: hidden; }
-.accordion-item { border-bottom: 1px solid var(--border); overflow: hidden; }
+.accordion-item { overflow: hidden; }   /* no lines between rows: the rows sit in open space */
 .accordion-header {
     display: flex; align-items: center; gap: 2rem;
     padding: 1.8rem 0; cursor: pointer;
@@ -1461,6 +1464,10 @@ footer {
     font-weight: 400; text-transform: uppercase;
     color: var(--text); margin: 0;
 }
+/* The © in DM Mono draws much smaller than the letters beside it, so it is
+   scaled up to sit at the same visual size as "2026 Shaz Moghaddam". Done with
+   ::first-letter so the five translated strings stay untouched. */
+.footer-copy::first-letter { font-size: 1.45em; line-height: 0; }
 @media (max-width: 480px) {
     .footer-copy { letter-spacing: 0.06em; white-space: nowrap; font-size: 0.66rem; }
 }
@@ -2143,10 +2150,10 @@ body.lang-open .time-info { opacity: 0; pointer-events: none; }
    Every hand (links, buttons, pills, accordions) and the grab hand on the
    certificates stay exactly as they were. Mouse and trackpad only: touch
    screens never see it. Hotspot (3 2) is the tip of the arrow. Drawn in
-   assets/cursor/cursor.svg, with a 29 px PNG as a fallback. */
+   assets/cursor/cursor.svg, with a 26 px PNG as a fallback. */
 @media (hover: hover) and (pointer: fine) {
     html, .skills-list li {
         /* SVG first (sharp at any screen density), PNG if a browser can't use SVG cursors */
-        cursor: url("assets/cursor/cursor.svg?v=2") 3 2, url("assets/cursor/cursor.png?v=2") 3 2, default;
+        cursor: url("assets/cursor/cursor.svg?v=3") 3 2, url("assets/cursor/cursor.png?v=3") 3 2, default;
     }
 }

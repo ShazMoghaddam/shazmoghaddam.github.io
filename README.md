@@ -1,6 +1,6 @@
 # shazmoghaddam.github.io
 
-[![Screenshots of Shaz Moghaddam's portfolio site in dark and light mode](assets/readme-screenshots-2026-10.jpg)](https://shazmoghaddam.github.io)
+[![Screenshots of Shaz Moghaddam's portfolio site in dark and light mode](assets/readme-screenshots-2026-12.jpg)](https://shazmoghaddam.github.io)
 
 Personal website and portfolio for Shaz Moghaddam, a London-based Python Developer and Data Scientist working across AI and ML, trained at Imperial College London.
 
@@ -25,6 +25,8 @@ This repository holds the source for my personal site, hosted on GitHub Pages. I
 - Projects, apps, digital products, certifications, and writing sections
 - Interactive Orbs animation in the contact section (click it to change shape)
 - Live location, clock, and weather in the header
+- Gentle auto-dimming between sunset and sunrise at the visitor's location, with a small indicator in the corner
+- A custom arrow cursor, drawn in SVG, for mouse and trackpad
 - World clock strip in the hero: live analog clocks for New York, Buenos Aires, London, Berlin, Tehran, and Tokyo, with sun/moon day-night markers. Clock faces switch between circle (Arabic numerals), square (Roman numerals), and hexagon (Persian digits), theme-aware, shown on tablet and larger
 - Five-language switcher, with translations generated from a single English source (see below)
 
@@ -63,11 +65,10 @@ i18n/               # Translation source, build script, and locale files
 ## Open source and design work
 
 - **[Bezel Film](https://github.com/ShazMoghaddam/bezel-film)**: turns an idea, a README or a dataset into a short narrated film with any coding agent, in 21 styles from whiteboard to neon, with voiceover, captions, charts, music and every social format, running offline after a one-time setup, on [npm](https://www.npmjs.com/package/bezel-film) (`npx bezel-film init`)
-- **[Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)**: eighteen zero-dependency SVG chart tiles as web components on [npm](https://www.npmjs.com/package/bezel-charts) (`npm i bezel-charts`) and as a Python package on [PyPI](https://pypi.org/project/bezel-charts/) (`pip install bezel-charts`), from sparklines and fan charts to waterfalls, treemaps and matrices, with a Studio that imports CSV, Excel or JSON and exports static SVG for READMEs, about 35 kB gzipped for all eighteen ([live Studio](https://shazmoghaddam.github.io/bezel-charts/site/))
-- **[Hunchy](https://github.com/ShazMoghaddam/hunchy)**: a free quiz for any get-together, with 2,300+ sourced questions in 18 subjects, a daily ten, three lives and Hunch-off for up to six players, 200 original jokes, and offline play as an installable web app ([play it](https://shazmoghaddam.github.io/hunchy/))
+- **[Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)**: 20+ zero-dependency SVG chart tiles as web components on [npm](https://www.npmjs.com/package/bezel-charts) (`npm i bezel-charts`) and as a Python package on [PyPI](https://pypi.org/project/bezel-charts/) (`pip install bezel-charts`), from sparklines and fan charts to waterfalls, treemaps and matrices, with a Studio that imports CSV, Excel or JSON and exports static SVG for READMEs, about 38 kB gzipped for all 20+ ([live Studio](https://shazmoghaddam.github.io/bezel-charts/site/))
+- **[Hunchy](https://github.com/ShazMoghaddam/hunchy)**: a free quiz for any get-together, with 2,300+ sourced questions in 18 subjects, a daily ten, three lives and Hunch-off for up to six players, 70+ original jokes, and offline play as an installable web app ([play it](https://shazmoghaddam.github.io/hunchy/))
 - **[Mathling](https://github.com/ShazMoghaddam/mathling)**: free maths practice for Key Stage 2, Years 3 to 6, built to follow the National Curriculum in England, with 210+ skills across nine strands, an explanation for every answer, a grown-up corner for parents and teachers, offline play and charts by Bezel Charts ([open it](https://shazmoghaddam.github.io/mathling/))
 - **[Bezel](https://github.com/ShazMoghaddam/bezel)**: open-source clock, calendar and weather tiles as five zero-dependency web components, plus a dual time zone clock and six watch faces, with a Studio to design and share them, automatic dark mode and live weather, on [npm](https://www.npmjs.com/package/bezel-tiles) (`npm i bezel-tiles`), about 25 KB gzipped ([live Studio](https://shazmoghaddam.github.io/bezel/site/))
-- **[Orbs](https://github.com/ShazMoghaddam/orbs)**: twenty morphing dot animations for the web on [npm](https://www.npmjs.com/package/@shazmoghaddam/orbs) (`npm i @shazmoghaddam/orbs`), drawn as dots or glowing lines, with sound reactivity, named states for loaders and AI assistants, a Studio with MP4, GIF and PNG export, and a desk display, one file, about 11 KB gzipped, no dependencies ([live Studio](https://shazmoghaddam.github.io/orbs/))
 - **[Strata Symbol Kit](https://github.com/ShazMoghaddam/strata-symbols)**: 183 layered-line symbols, letters and numbers, with a browser editor and SVG, PNG and sprite export ([live editor](https://shazmoghaddam.github.io/strata-symbols/))
 - **[ux-boards](https://github.com/ShazMoghaddam/ux-boards)**: turns one YAML file into UX documentation boards, exported as HTML, PDF and PNG ([live examples](https://shazmoghaddam.github.io/ux-boards/))
 - **[World Map](https://github.com/ShazMoghaddam/world-map)**: interactive choropleth of 172 countries across seven data layers, in one dependency-free HTML file ([live demo](https://shazmoghaddam.github.io/world-map))
