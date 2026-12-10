@@ -71,7 +71,7 @@
   "contact_heading": "Prendre Contact",
   "contact_sub": "Disponible pour des missions freelance, en contrat ou à temps plein, à Londres ou à l'international, là où le travail est intéressant. Si vous construisez quelque chose qui compte, apportez le problème. J'apporterai le code, les modèles et la réflexion.",
   "download_cv": "Télécharger le CV",
-  "footer_copy": "© 2026 Shaz Moghaddam · Londres",
+  "footer_copy": "© {{year}} Shaz Moghaddam · Londres",
   "footer_rights": "Tous droits réservés",
   "made_with_intention": "Fait avec intention",
   "skip_link": "Aller au contenu",
