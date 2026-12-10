@@ -917,12 +917,41 @@ h2 em { font-style: italic; color: var(--accent); }
     color: inherit;
     cursor: pointer;
     min-width: 0;
-    border: 1px solid var(--border);
-    border-radius: 14px;
+}
+/* Stamp edge: each certificate is cut like a postage stamp, with small, even
+   perforations all round and square corners. The card sits on a faint "paper"
+   tint so the bites read against the page. Four masks (top, bottom, left,
+   right) each punch a row of half circles; `round` spaces them evenly at any
+   card size, and intersecting them keeps only what all four leave. The mask
+   tilts with the card, so the 3D hover effect is unchanged. */
+.cert-card {
+    --cert-paper: #191a15;        /* a touch lighter than the dark page */
+    --cert-paper-hover: #1e1f1a;
+    --perf-r: 3.5px;              /* radius of each perforation */
+    --perf-gap: 11px;             /* centre-to-centre spacing */
+    background: var(--cert-paper);
+    -webkit-mask:
+        radial-gradient(circle var(--perf-r) at 50% 0,    #0000 96%, #000) 50% 0    / var(--perf-gap) 100% round no-repeat,
+        radial-gradient(circle var(--perf-r) at 50% 100%, #0000 96%, #000) 50% 100% / var(--perf-gap) 100% round no-repeat,
+        radial-gradient(circle var(--perf-r) at 0 50%,    #0000 96%, #000) 0 50%    / 100% var(--perf-gap) no-repeat round,
+        radial-gradient(circle var(--perf-r) at 100% 50%, #0000 96%, #000) 100% 50% / 100% var(--perf-gap) no-repeat round;
+    -webkit-mask-composite: source-in;
+            mask:
+        radial-gradient(circle var(--perf-r) at 50% 0,    #0000 96%, #000) 50% 0    / var(--perf-gap) 100% round no-repeat,
+        radial-gradient(circle var(--perf-r) at 50% 100%, #0000 96%, #000) 50% 100% / var(--perf-gap) 100% round no-repeat,
+        radial-gradient(circle var(--perf-r) at 0 50%,    #0000 96%, #000) 0 50%    / 100% var(--perf-gap) no-repeat round,
+        radial-gradient(circle var(--perf-r) at 100% 50%, #0000 96%, #000) 100% 50% / 100% var(--perf-gap) no-repeat round;
+            mask-composite: intersect;
+}
+[data-theme="light"] .cert-card {
+    --cert-paper: #ececec;        /* near-white paper on the grey page */
+    --cert-paper-hover: #f3f3f3;
 }
 .cert-card:hover,
 .cert-card:focus-visible,
-.cert-card:active { background: rgba(255,255,255,0.03); z-index: 2; }
+.cert-card:active { background: var(--cert-paper-hover); z-index: 2; }
+/* The mask would clip a normal focus ring, so keyboard focus draws one inside the edge. */
+.cert-card:focus-visible { outline: 1px solid var(--accent); outline-offset: -8px; }
 
 /* Blood group design element (A+) */
 .cert-card--blood { overflow: hidden; }
@@ -959,9 +988,6 @@ h2 em { font-style: italic; color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
     .cert-card { transition: background 0.3s ease; }
 }
-[data-theme="light"] .cert-card:hover,
-[data-theme="light"] .cert-card:focus-visible,
-[data-theme="light"] .cert-card:active { background: rgba(0,0,0,0.02); }
 .cert-card-top {
     display: flex;
     align-items: flex-start;
