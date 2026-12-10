@@ -19,7 +19,7 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 ### Removed
 - Projects: ClinIQ and SalaryAxis, to keep the section to selected work. Both stay on GitHub and in the stats timeline.
 - What I've Built: Animated Month Wallpaper, Animated Weekday Wallpaper and Split Flap World Clock. They stay on Google Play and in the stats.
-- Footer: the <<< >>> arrows around the copyright line.
+- Footer: the <<< >>> arrows around the copyright line, and the dashed line above it.
 
 ### Fixed
 - What I've Built: Bingo Maths restored. It was removed by mistake in [#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44) alongside the wallpapers.
