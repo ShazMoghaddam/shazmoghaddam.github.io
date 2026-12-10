@@ -1444,15 +1444,6 @@ footer {
     gap: 1.5rem;
     text-align: left;
 }
-.footer-rule {
-    height: 1px;
-    background-image: repeating-linear-gradient(
-        to right,
-        var(--muted) 0, var(--muted) 6px,
-        transparent 6px, transparent 12px
-    );
-    opacity: 0.55;
-}
 .footer-legal { display: flex; flex-direction: column; gap: 0.35rem; }
 .footer-copy {
     font-family: 'DM Mono', monospace;
