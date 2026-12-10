@@ -18,11 +18,19 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 - Stats: 30 digital products, with Mathling.
 - Available on and Built with scroll about 25% more slowly (45 s to 60 s a loop, and 130 s to 173 s for the wider row).
 - README: Mathling added, ClinIQ and SalaryAxis removed, in line with the site.
+- Footer: the © is now the same size as the rest of the copyright line.
+- Dimming indicator: switches to black over the footer's colour triangle, so it reads on yellow in dark mode and pink in light mode.
+- Projects, What I've Shipped and What I've Built: no lines between rows.
+- Custom cursor: another 10% smaller (26 px).
+- Bezel Charts: 20+ chart types, now listing pies, radar charts and pictograms, and about 38 kB gzipped for the full set. In all five languages and the README.
+- Hunchy: 70+ original jokes. In all five languages and the README.
+- README: new screenshots of the site in dark and light mode.
 
 ### Removed
 - Projects: ClinIQ and SalaryAxis, to keep the section to selected work. Both stay on GitHub and in the stats timeline.
 - What I've Built: Animated Month Wallpaper, Animated Weekday Wallpaper and Split Flap World Clock. They stay on Google Play and in the stats.
 - Footer: the <<< >>> arrows around the copyright line, and the dashed line above it.
+- What I've Shipped: Orbs, along with its translations and its README entry. The Orbs animation in Get in Touch stays.
 
 ### Fixed
 - What I've Built: Bingo Maths restored. It was removed by mistake in [#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44) alongside the wallpapers.
