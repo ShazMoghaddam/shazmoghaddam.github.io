@@ -2141,3 +2141,18 @@ header { height: auto; min-height: 100vh; min-height: 100svh; }
 /* Language menu open: hide the phone time strip so it can't sit on top of the menu */
 body.lang-open .time-info { opacity: 0; pointer-events: none; }
 .time-info { transition: opacity 0.2s ease; }
+
+/* ── Custom cursor ─────────────────────────────────────────
+   Replaces only the everyday arrow: a white arrow with a slim dark edge,
+   so it reads on the dark page, the light page and the two-tone footer.
+   Every hand (links, buttons, pills, accordions) and the grab hand on the
+   certificates stay exactly as they were. Mouse and trackpad only: touch
+   screens never see it. Hotspot (4 3) is the tip of the arrow. Drawn in
+   assets/cursor/cursor.svg, exported as 32 px and 64 px PNGs. */
+@media (hover: hover) and (pointer: fine) {
+    html, .skills-list li {
+        cursor: url("assets/cursor/cursor.png") 4 3, default;
+        cursor: -webkit-image-set(url("assets/cursor/cursor.png") 1x, url("assets/cursor/cursor@2x.png") 2x) 4 3, default;
+        cursor: image-set(url("assets/cursor/cursor.png") 1x, url("assets/cursor/cursor@2x.png") 2x) 4 3, default;
+    }
+}
