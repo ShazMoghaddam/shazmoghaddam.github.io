@@ -12,6 +12,7 @@ The site uses date versions (`vYYYY.MM`). Changes merged since the last release 
 - Stats timeline: Mathling.
 
 ### Changed
+- Certifications: each card now has a postage-stamp edge, with small, even perforations on a faint paper tint and square corners. The 3D tilt on hover is unchanged.
 - Footer: the copyright year now updates itself each year, in all five languages.
 - Footer: a solid line across the top, the same one that divides the sections, now that the footer shares the page colour.
 - Footer: the page background now fills about two thirds, dark or light with the theme, with a bold colour triangle in the bottom-right third: yellow in dark mode, hot pink in light mode.
