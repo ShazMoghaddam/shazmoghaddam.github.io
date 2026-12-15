@@ -70,7 +70,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;700;900;1000&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=dec26e">
+    <link rel="stylesheet" href="styles.css?v=dec26f">
     <link rel="stylesheet" href="world-clock.css?v=9">
 </head>
 <body data-theme="dark">
@@ -1170,7 +1170,7 @@
     <!-- Two-tone footer: the page background fills about two thirds, and a bold colour
          triangle fills the bottom-right third, cut on a diagonal from the top-right corner.
          The second layer is a visual copy clipped to the triangle, so any text that reaches
-         it takes the right colour. Screen readers only read the first layer. -->
+         it takes the right colour. Screen readers only read the first layer and the tag. -->
     <footer class="footer-split">
         <div class="ft-layer ft-layer--base">
             <div class="footer-inner">
@@ -1188,14 +1188,11 @@
                 </div>
             </div>
         </div>
+        <!-- Runs along the diagonal, just inside the triangle. main.js sets the tilt. -->
+        <p class="made-with-intention" data-i18n="made_with_intention">Made with intention</p>
     </footer>
 
-    <div class="made-with-intention">
-        <span class="text" data-i18n="made_with_intention">Made with intention</span>
-        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-    </div>
-
-    <script src="main.js?v=dec26d"></script>
+    <script src="main.js?v=dec26e"></script>
     <script src="world-clock.js?v=10"></script>
     <script src="orb.js?v=5" defer></script>
     <!-- ═══════════════════════════════════════════════════════

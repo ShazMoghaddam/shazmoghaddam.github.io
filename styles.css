@@ -461,7 +461,10 @@ h2 em { font-style: italic; color: var(--accent); }
     color: var(--text); opacity: .78;
 }
 .section-intro a {
-    color: var(--text); font-weight: 500; text-decoration: none;
+    /* Brand name set in Playfair Display italic, like the section headings */
+    font-family: 'Playfair Display', serif; font-style: italic;
+    font-weight: 700; font-size: 1.1em;
+    color: var(--text); text-decoration: none;
     border-bottom: 1px solid var(--accent); transition: color .2s ease;
     white-space: nowrap;   /* keep "Moghaddam Labs" on one line */
 }
@@ -1497,31 +1500,25 @@ footer {
 @media (max-width: 480px) {
     .footer-copy { letter-spacing: 0.06em; white-space: nowrap; font-size: 0.66rem; }
 }
+/* "Made with intention" runs along the diagonal, just inside the colour triangle.
+   It sits on a point of the cut set by --mwi-at (0 = top-right corner, 1 = bottom),
+   tilts to the cut's angle (--ft-angle, set by main.js as the footer resizes), then
+   moves just under the line. */
+footer { position: relative; }
 .made-with-intention {
-    position: fixed;
-    bottom: 2.8rem;
-    left: 2rem;
-    color: #fec508;
+    position: absolute;
+    left: calc(100% - (100% - var(--ft-cut)) * var(--mwi-at, 0.5));
+    top: calc(100% * var(--mwi-at, 0.5));
+    z-index: 1;
+    margin: 0;
     font-family: 'DM Mono', monospace;
-    font-style: normal;
-    font-size: 0.7rem;
-    letter-spacing: 0.1em;
-    z-index: 50;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.4rem;
+    font-size: 0.7rem; font-weight: 500;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--ft-ink-tri);
+    pointer-events: none;
+    transform: translate(-50%, -50%) rotate(calc(var(--ft-angle, 9deg) * -1)) translateY(1.15em);
 }
-.made-with-intention .text {
-    writing-mode: vertical-rl;
-    text-orientation: mixed;
-}
-.made-with-intention svg { width: 13px; height: 13px; stroke: #fec508; fill: none; stroke-width: 2; }
-[data-theme="light"] .made-with-intention { color: #8700ff; }
-[data-theme="light"] .made-with-intention svg { stroke: #8700ff; }
-.made-with-intention { transition: opacity 0.3s ease; }
-.made-with-intention.is-hidden { opacity: 0; pointer-events: none; }
-@media (max-width: 768px) { .made-with-intention.is-hidden { opacity: 1; pointer-events: auto; } }
 
 
 /* ── Scroll to top ── */
@@ -1604,16 +1601,9 @@ footer {
     .accordion-header { gap: 1rem; padding: 1.4rem 0; }
     .accordion-body { padding-left: 1.5rem; }
     .contact-links { gap: 0.6rem; }
-    .made-with-intention {
-        position: static;
-        flex-direction: row;
-        align-items: center;
-        justify-content: center;
-        gap: 0.5rem;
-        padding: 0.6rem 0 2rem;
-        font-size: 0.68rem;
-    }
-    .made-with-intention .text { writing-mode: horizontal-tb; }
+    /* The cut is steeper on narrow screens, so the tag slides up towards the
+       corner, clear of the legal lines */
+    footer { --mwi-at: 0.42; }
     .ft-layer { padding-bottom: 2rem; }
     /* Stats */
     .stats-bar { gap: 2rem; padding: 2.5rem 1rem; }
@@ -1637,7 +1627,6 @@ footer {
     .stats-bar { display: grid; grid-template-columns: repeat(3, auto); gap: 1.5rem; justify-content: center; padding: 2rem 1rem; }
     .stat-item { width: 120px; height: 120px; }
     .cert-card { width: 190px; }
-    .made-with-intention { display: flex; position: static; flex-direction: row; padding: 0.6rem 0 2rem; }
 }
 
 /* Small phone (480px) */
@@ -1659,7 +1648,6 @@ footer {
     .cert-card-title { font-size: 0.75rem; }
     .cert-card-meta span { font-size: 0.52rem; }
     .accordion-title { font-size: 0.95rem; }
-    .made-with-intention { display: flex; position: static; flex-direction: row; font-size: 0.65rem; padding: 0.6rem 0 2rem; }
 }
 
 /* Extra small (360px) */
@@ -2119,17 +2107,6 @@ header { height: auto; min-height: 100vh; min-height: 100svh; }
     header { padding: 4.5rem 0 3rem; }
     .hero-content { padding-top: 0; }
     #section-nav, .time-info { display: none; }
-    /* keep the vertical side rail, tucked into the left margin */
-    .made-with-intention {
-        display: flex; position: fixed; left: 0.55rem; bottom: 1rem;
-        flex-direction: column; align-items: center; gap: 0.4rem;
-        padding: 0; font-size: 0.62rem;
-    }
-    .made-with-intention .text { writing-mode: vertical-rl; }
-}
-/* narrow landscape phones (e.g. iPhone SE on its side): make room for the rail */
-@media (orientation: landscape) and (max-height: 500px) and (max-width: 760px) {
-    .container { padding-left: 2.2rem; }
 }
 
 /* Small phones: three stat circles must fit side by side */
