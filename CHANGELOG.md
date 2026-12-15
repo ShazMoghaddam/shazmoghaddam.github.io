@@ -6,6 +6,10 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+### Changed
+- Footer: "Made with intention" now runs along the diagonal, just inside the colour triangle, tilted to match the cut at every screen size. The heart is gone, and the tag no longer follows the page down the left edge. Same text in all five languages.
+- Projects: "Moghaddam Labs" in the intro is set in Playfair Display italic, like the section headings, so the brand name stands out from the sentence around it.
+
 ## [v2026.12.1] - 2026-12-10
 
 A cleaner, calmer site: Mathling joins What I've Shipped, the footer gets its new two-tone look, the certificates become postage stamps, and a custom cursor arrives ([#44](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/44) to [#49](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/49)).
