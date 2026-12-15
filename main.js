@@ -1285,12 +1285,19 @@ document.addEventListener('DOMContentLoaded', function () {
 })();
 
 
-/* ── Hide the fixed "Made with intention" tag over the two-tone footer ── */
+/* ── Tilt "Made with intention" to the footer's diagonal ──
+   The cut runs from the top-right corner to --ft-cut along the bottom, so its angle
+   changes with the footer's width and height. Without this script the tag keeps a
+   9 degree fallback. */
 (function () {
     var footer = document.querySelector('footer');
-    var tag = document.querySelector('.made-with-intention');
-    if (!footer || !tag || !('IntersectionObserver' in window)) return;
-    new IntersectionObserver(function (entries) {
-        tag.classList.toggle('is-hidden', entries[0].isIntersecting);
-    }, { rootMargin: '0px 0px -40px 0px' }).observe(footer);
+    if (!footer || !footer.querySelector('.made-with-intention')) return;
+    function fit() {
+        var cut = parseFloat(getComputedStyle(footer).getPropertyValue('--ft-cut')) / 100 || 0.39;
+        var angle = Math.atan2(footer.offsetHeight, footer.offsetWidth * (1 - cut)) * 180 / Math.PI;
+        footer.style.setProperty('--ft-angle', angle.toFixed(2) + 'deg');
+    }
+    fit();
+    if ('ResizeObserver' in window) new ResizeObserver(fit).observe(footer);
+    else window.addEventListener('resize', fit);
 })();
