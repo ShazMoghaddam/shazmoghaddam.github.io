@@ -83,7 +83,13 @@
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
-html { overflow-x: hidden; scrollbar-width: none; }
+html {
+    overflow-x: hidden; scrollbar-width: none;
+    /* Stop iOS Safari enlarging text by itself when the phone turns to landscape.
+       Without this, text grows past its designed size and is resized again on
+       repaints (like a theme switch), which makes the page jump. */
+    -webkit-text-size-adjust: 100%; text-size-adjust: 100%;
+}
 html::-webkit-scrollbar { display: none; }
 
 body {
@@ -1504,7 +1510,9 @@ footer {
    It sits on a point of the cut set by --mwi-at (0 = top-right corner, 1 = bottom),
    tilts to the cut's angle (--ft-angle, set by main.js as the footer resizes), then
    moves just under the line. */
-footer { position: relative; }
+/* Clip, so the tilted tag can never stick out and make the page wider than the
+   screen. On iOS a too-wide page zooms out and fixed items drift as you scroll. */
+footer { position: relative; overflow: hidden; overflow: clip; }
 .made-with-intention {
     position: absolute;
     left: calc(100% - (100% - var(--ft-cut)) * var(--mwi-at, 0.5));
@@ -1604,6 +1612,7 @@ footer { position: relative; }
     /* The cut is steeper on narrow screens, so the tag slides up towards the
        corner, clear of the legal lines */
     footer { --mwi-at: 0.42; }
+    .made-with-intention { font-size: 0.6rem; letter-spacing: 0.12em; }
     .ft-layer { padding-bottom: 2rem; }
     /* Stats */
     .stats-bar { gap: 2rem; padding: 2.5rem 1rem; }
@@ -2107,6 +2116,7 @@ header { height: auto; min-height: 100vh; min-height: 100svh; }
     header { padding: 4.5rem 0 3rem; }
     .hero-content { padding-top: 0; }
     #section-nav, .time-info { display: none; }
+    .made-with-intention { font-size: 0.6rem; letter-spacing: 0.12em; }
 }
 
 /* Small phones: three stat circles must fit side by side */

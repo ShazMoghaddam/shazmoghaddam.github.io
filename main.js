@@ -126,7 +126,7 @@ function applyThemeChrome(newTheme) {
     const body = document.body;
     body.setAttribute('data-theme', newTheme);
     const tcMeta = document.getElementById('theme-color-meta');
-    if (tcMeta) tcMeta.setAttribute('content', newTheme === 'dark' ? '#0e0f0b' : '#f4f1eb');
+    if (tcMeta) tcMeta.setAttribute('content', newTheme === 'dark' ? '#0e0f0b' : '#dedede');
     const themeText = document.getElementById('theme-text');
     const themeIcon = document.getElementById('theme-icon');
     // The label's translation key is dynamic: it depends on the current
