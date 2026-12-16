@@ -6,6 +6,10 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+### Added
+- Checks workflow: on every pull request it tests the JavaScript, makes sure every language has every string, and that the translation bundle is up to date.
+- Dependabot for the workflow's GitHub Actions, and a SECURITY.md.
+
 ### Fixed
 - Phones in landscape: text no longer grows by itself, so "Made with intention" and the footer lines keep their designed size, and the page no longer jumps when you switch between dark and light.
 - The footer now clips the tilted tag, so the page can't end up wider than the screen. The dimming indicator stays in its corner while you scroll.
@@ -14,6 +18,8 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 - Translations: the new About, What I do and Contact copy is now in French, German, Spanish and Dutch, and German and Dutch use the informal "you" throughout.
 
 ### Changed
+- README: refreshed screenshots, a Checks badge, how the site behaves on phones and tablets, and growing counts written as milestones (180+, 20+).
+- Social preview: a new card in the site's style, with the hero line, London and the address at full strength, and the two-tone diagonal corner.
 - About: rewritten shorter and plainer, about 40% fewer words. The project counts now read 60+ rather than exact figures, and research and planning come through as the starting point of the work.
 - What I do: tighter previews that fit on a phone without being cut off, shorter descriptions, and Design now comes before Photography.
 - Contact: a warmer closing line inviting people to bring an idea and work it out together.
