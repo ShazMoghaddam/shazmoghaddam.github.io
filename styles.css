@@ -2170,3 +2170,14 @@ body.lang-open .time-info { opacity: 0; pointer-events: none; }
         cursor: url("assets/cursor/cursor.svg?v=3") 3 2, url("assets/cursor/cursor.png?v=3") 3 2, default;
     }
 }
+
+/* iPhone and iPad only. Safari there takes its top and bottom bar colours from
+   whatever is fixed along the screen edge, and after a theme switch it kept the
+   old colour until a refresh. Tested on iPhone: with the theme flash left out and
+   the top bar (plus the clock line under it) scrolling with the page, the bars
+   follow every switch. Desktop keeps the flash and the pinned bar.
+   Kept at the end of the file so it wins over the earlier position rules. */
+@supports (-webkit-touch-callout: none) {
+    .theme-flash { display: none; }
+    .top-bar, .time-info { position: absolute; }
+}
