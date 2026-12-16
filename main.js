@@ -1,12 +1,31 @@
 /* ── TEMPORARY: Safari bar test ──
-   ?fix=solid hides the theme flash and gives the pinned top bar a solid page-colour
-   background, to test whether that keeps Safari's bars in step while the bar stays
-   pinned. Remove once the fix is chosen. */
-if (new URLSearchParams(location.search).get('fix') === 'solid') {
-    var fixStyle = document.createElement('style');
-    fixStyle.textContent = '#theme-flash{display:none!important}.top-bar:not(.scrolled){background-color:var(--bg)!important}';
-    document.head.appendChild(fixStyle);
-}
+   ?fix=nudge  keeps the top bar pinned. Right after a theme switch it unpins the bar
+               for a moment, in the same spot, so Safari looks at the colours again.
+   ?fix=proven the version already proven on iPhone: the top bar scrolls with the page.
+   Both hide the theme flash. Remove once the fix is chosen. */
+(function () {
+    var mode = new URLSearchParams(location.search).get('fix');
+    if (mode !== 'nudge' && mode !== 'proven') return;
+    var st = document.createElement('style');
+    st.textContent = '#theme-flash{display:none!important}' +
+        (mode === 'proven' ? '.top-bar{position:absolute!important}' : '');
+    document.head.appendChild(st);
+    if (mode !== 'nudge') return;
+    var original = applyThemeChrome;
+    applyThemeChrome = function (t) {
+        original(t);
+        var bar = document.querySelector('.top-bar');
+        if (!bar) return;
+        bar.style.top = window.scrollY + 'px';
+        bar.style.position = 'absolute';
+        requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+                setTimeout(function () { bar.style.position = ''; bar.style.top = ''; }, 120);
+            });
+        });
+    };
+})();
+
 
 // ── Phone obfuscation — wired at runtime so crawlers can't harvest ──
 document.querySelectorAll('.contact-phone').forEach(el => {
