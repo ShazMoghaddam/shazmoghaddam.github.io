@@ -129,6 +129,20 @@ body::-webkit-scrollbar { display: none; }
    accent colour is hard to read, so it switches to the triangle's black ink. */
 #dim-indicator.on-footer { color: #141414; }
 
+/* iOS Safari tint anchors. Safari 26 colours its top and bottom bars from fixed
+   elements at the screen edge, and doesn't always look again after a theme switch.
+   These strips give it the page colour explicitly; main.js re-shows them on a
+   switch so Safari picks up the new colour. iOS only, so desktop is untouched. */
+.bar-tint { display: none; }
+@supports (-webkit-touch-callout: none) {
+    .bar-tint {
+        display: block; position: fixed; left: 0; right: 0; height: 1px;
+        background-color: var(--bg); pointer-events: none; z-index: 101;
+    }
+    .bar-tint--top { top: 0; }
+    .bar-tint--bottom { bottom: 0; }
+}
+
 .theme-flash { position: fixed; inset: 0; z-index: 9999; pointer-events: none; opacity: 0; transition: opacity 0.4s ease; }
 .theme-flash.active { opacity: 1; }
 
