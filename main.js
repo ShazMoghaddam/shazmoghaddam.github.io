@@ -90,7 +90,9 @@ function toggleTheme() {
     const flash = document.getElementById('theme-flash');
     const currentTheme = body.getAttribute('data-theme') || 'dark';
     const newTheme = currentTheme === 'light' ? 'dark' : 'light';
-    flash.style.background = newTheme === 'light' ? 'rgba(244,241,235,0.2)' : 'rgba(14,15,11,0.2)';
+    // A gradient, not a background colour, so iOS Safari doesn't tint its bars with it
+    const flashColour = newTheme === 'light' ? 'rgba(244,241,235,0.2)' : 'rgba(14,15,11,0.2)';
+    flash.style.backgroundImage = `linear-gradient(${flashColour}, ${flashColour})`;
     flash.classList.add('active');
 
     // Spin each 'a' with a stagger

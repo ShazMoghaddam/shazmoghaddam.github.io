@@ -107,8 +107,12 @@ body {
 }
 body::-webkit-scrollbar { display: none; }
 
+/* iOS Safari (26+) tints its top and bottom bars from the background-color of
+   any fixed element touching the screen edge, and ignores theme-color. The fixed
+   overlays below paint with a one-colour gradient instead (background-image),
+   which looks identical but leaves Safari to take the page colour from <html>. */
 #dim-layer {
-    position: fixed; inset: 0; background: #000;
+    position: fixed; inset: 0; background: linear-gradient(#000, #000);
     opacity: 0; pointer-events: none; z-index: 102;
     transition: opacity 3s ease;
 }
@@ -415,18 +419,18 @@ h1 .hero-o {
 /* ── Scroll progress line ── */
 #scroll-progress {
     position: fixed; top: 0; left: 0; width: 0%; height: 2px;
-    background: var(--accent); z-index: 9999;
+    background: linear-gradient(var(--accent), var(--accent)); z-index: 9999;
     transition: width 0.1s linear;
 }
 
 /* ── Top-bar blur on scroll ── */
 .top-bar.scrolled {
-    background: rgba(14,15,11,0.85);
+    background: linear-gradient(rgba(14,15,11,0.85), rgba(14,15,11,0.85));
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
 }
 [data-theme="light"] .top-bar.scrolled {
-    background: rgba(222,222,222,0.9);
+    background: linear-gradient(rgba(222,222,222,0.9), rgba(222,222,222,0.9));
 }
 
 /* ── Scroll-reveal animations ── */
