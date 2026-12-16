@@ -125,6 +125,7 @@ function toggleTheme() {
 function applyThemeChrome(newTheme) {
     const body = document.body;
     body.setAttribute('data-theme', newTheme);
+    document.documentElement.setAttribute('data-theme', newTheme);
     const tcMeta = document.getElementById('theme-color-meta');
     if (tcMeta) tcMeta.setAttribute('content', newTheme === 'dark' ? '#0e0f0b' : '#dedede');
     const themeText = document.getElementById('theme-text');
