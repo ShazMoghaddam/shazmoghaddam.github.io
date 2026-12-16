@@ -9,8 +9,10 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 ### Fixed
 - Phones in landscape: text no longer grows by itself, so "Made with intention" and the footer lines keep their designed size, and the page no longer jumps when you switch between dark and light.
 - The footer now clips the tilted tag, so the page can't end up wider than the screen. The dimming indicator stays in its corner while you scroll.
-- "Made with intention" is a little smaller on phones.
+- "Made with intention" is a little smaller on phones, and about 10% smaller again on every screen.
 - Light mode: the browser's top and bottom bars now match the page background.
+- iPhone: Safari's top and bottom bars no longer turn grey after switching theme or on first load in light mode. The page colour now switches instantly, and a saved light theme is applied before the page first appears.
+- Translations: the new About, What I do and Contact copy is now in French, German, Spanish and Dutch, and German and Dutch use the informal "you" throughout.
 
 ### Changed
 - About: rewritten shorter and plainer, about 40% fewer words. The project counts now read 60+ rather than exact figures, and research and planning come through as the starting point of the work.

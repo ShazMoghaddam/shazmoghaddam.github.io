@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V0DGDM63T"></script>
@@ -34,6 +34,9 @@
     <meta name="twitter:image" content="https://shazmoghaddam.github.io/assets/certificates/og-preview.png?v=3">
     <meta name="twitter:image:alt" content="Shaz Moghaddam, data scientist building B2B data platforms in Python. London, UK.">
     <meta name="theme-color" id="theme-color-meta" content="#0e0f0b">
+    <!-- Apply a saved light theme before the first paint, so the page and Safari's
+         top and bottom bars start in the right colour instead of fading from dark. -->
+    <script>try { if (localStorage.getItem('theme') === 'light') { document.documentElement.setAttribute('data-theme', 'light'); document.getElementById('theme-color-meta').setAttribute('content', '#dedede'); } } catch (e) {}</script>
     <meta property="og:url" content="https://shazmoghaddam.github.io/">
     <link rel="canonical" href="https://shazmoghaddam.github.io/">
     <script type="application/ld+json">
@@ -70,7 +73,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;700;900;1000&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=dec26g">
+    <link rel="stylesheet" href="styles.css?v=dec26h">
     <link rel="stylesheet" href="world-clock.css?v=9">
 </head>
 <body data-theme="dark">
@@ -1192,7 +1195,7 @@
         <p class="made-with-intention" data-i18n="made_with_intention">Made with intention</p>
     </footer>
 
-    <script src="main.js?v=dec26f"></script>
+    <script src="main.js?v=dec26g"></script>
     <script src="world-clock.js?v=10"></script>
     <script src="orb.js?v=5" defer></script>
     <!-- ═══════════════════════════════════════════════════════
