@@ -10,10 +10,7 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 - Phones in landscape: text no longer grows by itself, so "Made with intention" and the footer lines keep their designed size, and the page no longer jumps when you switch between dark and light.
 - The footer now clips the tilted tag, so the page can't end up wider than the screen. The dimming indicator stays in its corner while you scroll.
 - "Made with intention" is a little smaller on phones, and about 16% smaller again on every screen.
-- Light mode: the browser's top and bottom bars now match the page background.
-- iPhone: Safari's top and bottom bars no longer turn grey after switching theme or on first load in light mode. The page colour now switches instantly, and a saved light theme is applied before the page first appears.
-- iPhone: the top and bottom bars now match the page every time, without a refresh. iOS Safari takes its bar colour from fixed elements touching the screen edge, so the dimming layer, the theme-switch flash, the scroll progress line and the scrolled top bar now paint in a way Safari ignores, and it uses the page colour instead.
-- iPhone: switching from light back to dark no longer leaves Safari's top and bottom bars light. Two 1px strips in the page colour sit at the screen edges on iOS, so Safari always has the right colour, and they are re-shown on every theme switch so it picks up the change.
+- iPhone: Safari's top and bottom bars follow the theme again without a refresh. The theme switch, the browser bar colours and the fixed layers are back to how they were before this release, which worked on iPhone; the experiments in between are removed.
 - Translations: the new About, What I do and Contact copy is now in French, German, Spanish and Dutch, and German and Dutch use the informal "you" throughout.
 
 ### Changed
