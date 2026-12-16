@@ -6,25 +6,29 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
-### Added
-- Checks workflow: on every pull request it tests the JavaScript, makes sure every language has every string, and that the translation bundle is up to date.
-- Dependabot for the workflow's GitHub Actions, and a SECURITY.md.
+## [v2026.12.2] - 2026-12-16
 
-### Fixed
-- Phones in landscape: text no longer grows by itself, so "Made with intention" and the footer lines keep their designed size, and the page no longer jumps when you switch between dark and light.
-- The footer now clips the tilted tag, so the page can't end up wider than the screen. The dimming indicator stays in its corner while you scroll.
-- "Made with intention" is a little smaller on phones, and about 16% smaller again on every screen.
-- iPhone and iPad: Safari's top and bottom bars now follow every theme switch without a refresh. On these devices the top bar and clock line scroll with the page instead of staying pinned, and the switch flash is left out. Desktop is unchanged.
-- Translations: the new About, What I do and Contact copy is now in French, German, Spanish and Dutch, and German and Dutch use the informal "you" throughout.
+A plainer, shorter About in five languages, "Made with intention" along the footer's diagonal, steadier phones in landscape and on iPhone, and a refreshed README, social card and checks ([#51](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/51) to [#62](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/62)).
+
+### Added
+- Checks workflow: on every pull request it tests the JavaScript, makes sure every language has every string, and that the translation bundle is up to date. Its badge is at the top of the README ([#62](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/62)).
+- Dependabot for the workflow's GitHub Actions, and a SECURITY.md ([#62](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/62)).
 
 ### Changed
-- README: refreshed screenshots, a Checks badge, how the site behaves on phones and tablets, and growing counts written as milestones (180+, 20+).
-- Social preview: a new card in the site's style, with the hero line, London and the address at full strength, and the two-tone diagonal corner.
-- About: rewritten shorter and plainer, about 40% fewer words. The project counts now read 60+ rather than exact figures, and research and planning come through as the starting point of the work.
-- What I do: tighter previews that fit on a phone without being cut off, shorter descriptions, and Design now comes before Photography.
-- Contact: a warmer closing line inviting people to bring an idea and work it out together.
-- Footer: "Made with intention" now runs along the diagonal, just inside the colour triangle, tilted to match the cut at every screen size. The heart is gone, and the tag no longer follows the page down the left edge. Same text in all five languages.
-- Projects: "Moghaddam Labs" in the intro is set in Playfair Display italic, like the section headings, so the brand name stands out from the sentence around it.
+- About: rewritten shorter and plainer, about 40% fewer words. The project counts read 60+ and growing, educational apps and dev.to are mentioned, and research and planning come through as the starting point of the work ([#52](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/52)).
+- What I do: shorter previews that fit on a phone without being cut off, tighter descriptions, Photography covering landscapes, cities, people, classic cars, motorbikes and galleries, and Design now before Photography ([#52](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/52)).
+- Contact: a warmer closing line inviting people to bring an idea and work it out together ([#52](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/52)).
+- Footer: "Made with intention" now runs along the diagonal, just inside the colour triangle, tilted to match the cut at every screen size, and smaller than first shipped. The heart is gone, and the tag no longer follows the page down the left edge ([#51](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/51), [#52](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/52), [#53](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/53), [#56](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/56)).
+- Projects: "Moghaddam Labs" in the intro is set in Playfair Display italic, like the section headings ([#51](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/51)).
+- iPhone and iPad: the top bar and the clock line scroll with the page instead of staying pinned, and the theme switch has no flash. Desktop is unchanged ([#61](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/61)).
+- Social preview: a new card in the site's style, with the hero line, London and the address at full strength, and the two-tone diagonal corner ([#62](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/62)).
+- README: refreshed screenshots, how the site behaves on phones and tablets, and growing counts written as milestones (180+, 20+) ([#62](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/62)).
+
+### Fixed
+- Phones in landscape: text no longer grows by itself, so "Made with intention" and the footer lines keep their designed size, and the page no longer jumps when you switch between dark and light ([#52](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/52)).
+- The footer clips the tilted tag, so the page can't end up wider than the screen, and the dimming indicator stays in its corner while you scroll ([#52](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/52)).
+- iPhone and iPad: Safari's top and bottom bars follow every theme switch without a refresh. Rotating to landscape and back can still leave Safari's old colour until a refresh, which is Safari's own behaviour ([#61](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/61)).
+- Translations: the new About, What I do and Contact copy is in French, German, Spanish and Dutch, and German and Dutch use the informal "you" throughout ([#53](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/53)).
 
 ## [v2026.12.1] - 2026-12-10
 
@@ -153,7 +157,9 @@ The first tagged release, and the first month built through pull requests (#1 to
 
 The site went live in January 2026 and was updated through direct uploads until early October 2026, before changes moved to pull requests. That history is in the [commit log](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/commits/main).
 
-[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12...HEAD
+[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12.2...HEAD
+[v2026.12.2]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.2
+[v2026.12.1]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.1
 [v2026.12]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12
 [v2026.11]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.11
 [v2026.10]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.10
