@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" id="tc" content="#0e0f0b">
+<title>Safari bar colour test</title>
+<style>
+  :root { --bg: #0e0f0b; --text: #dedad2; --accent: #3cff18; }
+  [data-theme="light"] { --bg: #dedede; --text: #191919; --accent: #ff2a00; }
+  html { color: var(--text); -webkit-text-size-adjust: 100%; }
+  html.root-bg { background: var(--bg); }
+  body.fade-bg { background: var(--bg); transition: background 0.6s ease, color 0.6s ease; }
+  body { margin: 0; font: 17px/1.6 -apple-system, system-ui, sans-serif; padding: 4rem 1.5rem 30rem; }
+  h1 { font-size: 1.4rem; }
+  .methods a { display: inline-block; margin: 0.3rem 0.4rem 0.3rem 0; padding: 0.4rem 0.8rem;
+    border: 1px solid currentColor; border-radius: 99px; color: inherit; text-decoration: none; }
+  .methods a.on { background-image: linear-gradient(var(--accent), var(--accent)); color: #000; }
+  button { font: inherit; padding: 0.9rem 1.4rem; border-radius: 99px; border: 1px solid currentColor;
+    background: none; color: inherit; margin: 1.5rem 0; }
+  .tint { position: fixed; left: 0; right: 0; height: 1px; background-color: var(--bg); pointer-events: none; }
+  .tint.top { top: 0; } .tint.bottom { bottom: 0; }
+  .backdrop { position: fixed; inset: 0; background-color: var(--bg); z-index: -1; pointer-events: none; }
+</style>
+</head>
+<body>
+<h1>Safari bar colour test</h1>
+<p>Pick a method. Each one opens fresh. Then press the button a few times, dark to light and back, and check whether Safari's top and bottom match the page each time, without refreshing.</p>
+<div class="methods">
+  <a href="?m=A">A</a><a href="?m=B">B</a><a href="?m=C">C</a><a href="?m=D">D</a><a href="?m=E">E</a><a href="?m=F">F</a>
+</div>
+<p id="what"></p>
+<button id="sw">Switch theme</button>
+<p>Scroll down and up as well, then switch again.</p>
+<script>
+  var m = (new URLSearchParams(location.search).get('m') || 'A').toUpperCase();
+  var notes = {
+    A: 'A: how the site worked before this week: body colour fades over 0.6s, theme-color tag updated.',
+    B: 'B: how the site works now: page colour on <html>, switches instantly.',
+    C: 'C: B plus 1px strips at top and bottom, rebuilt as new elements on every switch.',
+    D: 'D: B plus a full-screen backdrop behind the page, rebuilt on every switch.',
+    E: 'E: B plus the theme-color tag replaced with a new tag on every switch.',
+    F: 'F: C, D and E together.'
+  };
+  document.getElementById('what').textContent = notes[m] || notes.A;
+  document.querySelectorAll('.methods a').forEach(function (a) {
+    if (a.textContent === m) a.classList.add('on');
+  });
+  function rebuild(cls) {
+    document.querySelectorAll('.' + cls.split(' ')[0]).forEach(function (el) { el.remove(); });
+    requestAnimationFrame(function () {
+      cls.split('|').forEach(function (c) {
+        var el = document.createElement('div'); el.className = c; el.setAttribute('aria-hidden', 'true');
+        document.body.appendChild(el);
+      });
+    });
+  }
+  function newMeta(colour) {
+    var old = document.getElementById('tc'); if (old) old.remove();
+    var meta = document.createElement('meta');
+    meta.name = 'theme-color'; meta.id = 'tc'; meta.content = colour;
+    document.head.appendChild(meta);
+  }
+  if (m === 'A') { document.body.classList.add('fade-bg'); document.body.setAttribute('data-theme', 'dark'); }
+  else document.documentElement.classList.add('root-bg');
+  function bg() { return getComputedStyle(document.documentElement).getPropertyValue('--bg').trim(); }
+  function apply() {
+    if (m === 'A') document.getElementById('tc').setAttribute('content', bg());
+    if (m === 'C' || m === 'F') rebuild('tint top|tint bottom');
+    if (m === 'D' || m === 'F') rebuild('backdrop');
+    if (m === 'E' || m === 'F') newMeta(bg());
+  }
+  apply();
+  document.getElementById('sw').addEventListener('click', function () {
+    var h = document.documentElement;
+    var t = h.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    h.setAttribute('data-theme', t); document.body.setAttribute('data-theme', t);
+    apply();
+  });
+</script>
+</body>
+</html>
