@@ -6,7 +6,16 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+### Fixed
+- Phones in landscape: text no longer grows by itself, so "Made with intention" and the footer lines keep their designed size, and the page no longer jumps when you switch between dark and light.
+- The footer now clips the tilted tag, so the page can't end up wider than the screen. The dimming indicator stays in its corner while you scroll.
+- "Made with intention" is a little smaller on phones.
+- Light mode: the browser's top and bottom bars now match the page background.
+
 ### Changed
+- About: rewritten shorter and plainer, about 40% fewer words. The project counts now read 60+ rather than exact figures, and research and planning come through as the starting point of the work.
+- What I do: tighter previews that fit on a phone without being cut off, shorter descriptions, and Design now comes before Photography.
+- Contact: a warmer closing line inviting people to bring an idea and work it out together.
 - Footer: "Made with intention" now runs along the diagonal, just inside the colour triangle, tilted to match the cut at every screen size. The heart is gone, and the tag no longer follows the page down the left edge. Same text in all five languages.
 - Projects: "Moghaddam Labs" in the intro is set in Playfair Display italic, like the section headings, so the brand name stands out from the sentence around it.
 
