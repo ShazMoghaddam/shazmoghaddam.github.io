@@ -1,3 +1,27 @@
+/* ── TEMPORARY: Safari bar colour diagnosis ──
+   Opening the site with ?off=flash,dim (or ?off=all) removes those fixed layers,
+   so we can find which one stops iOS Safari updating its bar colour on a theme
+   switch. Remove this block once the fix is in. */
+(function () {
+    var off = new URLSearchParams(location.search).get('off');
+    if (!off) return;
+    var map = {
+        flash: '#theme-flash', dim: '#dim-layer', lines: '.floating-lines',
+        topbar: '.top-bar', progress: '#scroll-progress', strips: '.bar-tint',
+        time: '.time-info', nav: '#section-nav', indicator: '#dim-indicator'
+    };
+    var keys = off === 'all' ? Object.keys(map) : off.split(',');
+    keys.forEach(function (k) {
+        if (!map[k]) return;
+        document.querySelectorAll(map[k]).forEach(function (el) {
+            // The top bar holds the theme button, so it stays on screen but stops being
+            // fixed; everything else is simply hidden (other code still finds it).
+            if (k === 'topbar') { el.style.position = 'absolute'; return; }
+            el.style.setProperty('display', 'none', 'important');
+        });
+    });
+})();
+
 // ── Phone obfuscation — wired at runtime so crawlers can't harvest ──
 document.querySelectorAll('.contact-phone').forEach(el => {
     const p = el.dataset.p;
