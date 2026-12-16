@@ -1,5 +1,7 @@
 # shazmoghaddam.github.io
 
+[![Checks](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/actions/workflows/checks.yml/badge.svg)](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/actions/workflows/checks.yml)
+
 [![Screenshots of Shaz Moghaddam's portfolio site in dark and light mode](assets/readme-screenshots-2026-12.jpg)](https://shazmoghaddam.github.io)
 
 Personal website and portfolio for Shaz Moghaddam, a London-based Python Developer and Data Scientist working across AI and ML, trained at Imperial College London.
@@ -8,7 +10,7 @@ Live site: https://shazmoghaddam.github.io
 
 ## About
 
-This repository holds the source for my personal site, hosted on GitHub Pages. It's a single-page, responsive portfolio covering my work across data science, Python development, Android apps, digital products, photography, and design. My commercial products are published under [Moghaddam Labs](https://github.com/Moghaddam-Labs), which I founded in 2022.
+This repository holds the source for my personal site, hosted on GitHub Pages. It's a single-page, responsive portfolio covering my work across data science, Python development, Android apps, educational apps, digital products, photography, and design. My commercial products are published under [Moghaddam Labs](https://github.com/Moghaddam-Labs), which I founded in 2022, and each one goes from research to a tested product for businesses and the people who use it.
 
 ## Built with
 
@@ -20,7 +22,7 @@ This repository holds the source for my personal site, hosted on GitHub Pages. I
 
 - Responsive single-page layout with smooth scrolling and light/dark mode
 - Stats bar drawn with KNOK Matrix geometric digits, over a faint backdrop chart: a quarterly shipping timeline from 2022 with a running total of projects, on a square-root scale so busy quarters never dwarf the rest, muted grey at rest and picking up each number's colour on hover
-- Two-tone diagonal footer with its own colours for light and dark mode
+- Two-tone diagonal footer with its own colours for light and dark mode, with "Made with intention" set along the diagonal, inside the colour triangle, tilted to match the cut at every screen size
 - Skills and tools spanning data, frameworks, cloud, and design
 - Projects, apps, digital products, certifications, and writing sections
 - Interactive Orbs animation in the contact section (click it to change shape)
@@ -29,6 +31,12 @@ This repository holds the source for my personal site, hosted on GitHub Pages. I
 - A custom arrow cursor, drawn in SVG, for mouse and trackpad
 - World clock strip in the hero: live analog clocks for New York, Buenos Aires, London, Berlin, Tehran, and Tokyo, with sun/moon day-night markers. Clock faces switch between circle (Arabic numerals), square (Roman numerals), and hexagon (Persian digits), theme-aware, shown on tablet and larger
 - Five-language switcher, with translations generated from a single English source (see below)
+
+### On phones and tablets
+
+- Text keeps its designed size when a phone is turned to landscape, so nothing grows by itself or pushes the page wider than the screen.
+- On iPhone and iPad, the top bar (theme switch, location and shop) and the clock line under it scroll with the page instead of staying pinned, and the theme switch has no flash. This keeps Safari's own top and bottom bars in step with the theme on every switch. Desktop keeps the pinned bar and the flash.
+- Safari can still keep the old bar colour after the phone is rotated to landscape and back; a refresh fixes it. This comes from Safari itself, and the site as it was before these changes does the same.
 
 ## Multi-language setup
 
@@ -46,6 +54,7 @@ Only the strings that changed get re-translated, and `i18n.js` regenerates autom
 
 ```
 index.html          # Main content and structure
+.github/            # Checks workflow and Dependabot
 styles.css          # Styling
 main.js             # Interactions and animations
 world-clock.css     # World clock strip styling
@@ -64,12 +73,12 @@ i18n/               # Translation source, build script, and locale files
 
 ## Open source and design work
 
-- **[Bezel Film](https://github.com/ShazMoghaddam/bezel-film)**: turns an idea, a README or a dataset into a short narrated film with any coding agent, in 21 styles from whiteboard to neon, with voiceover, captions, charts, music and every social format, running offline after a one-time setup, on [npm](https://www.npmjs.com/package/bezel-film) (`npx bezel-film init`)
+- **[Bezel Film](https://github.com/ShazMoghaddam/bezel-film)**: turns an idea, a README or a dataset into a short narrated film with any coding agent, in 20+ styles from whiteboard to neon, with voiceover, captions, charts, music and every social format, running offline after a one-time setup, on [npm](https://www.npmjs.com/package/bezel-film) (`npx bezel-film init`)
 - **[Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)**: 20+ zero-dependency SVG chart tiles as web components on [npm](https://www.npmjs.com/package/bezel-charts) (`npm i bezel-charts`) and as a Python package on [PyPI](https://pypi.org/project/bezel-charts/) (`pip install bezel-charts`), from sparklines and fan charts to waterfalls, treemaps and matrices, with a Studio that imports CSV, Excel or JSON and exports static SVG for READMEs, about 38 kB gzipped for all 20+ ([live Studio](https://shazmoghaddam.github.io/bezel-charts/site/))
 - **[Hunchy](https://github.com/ShazMoghaddam/hunchy)**: a free quiz for any get-together, with 2,300+ sourced questions in 18 subjects, a daily ten, three lives and Hunch-off for up to six players, 70+ original jokes, and offline play as an installable web app ([play it](https://shazmoghaddam.github.io/hunchy/))
 - **[Mathling](https://github.com/ShazMoghaddam/mathling)**: free maths practice for Key Stage 2, Years 3 to 6, built to follow the National Curriculum in England, with 210+ skills across nine strands, an explanation for every answer, a grown-up corner for parents and teachers, offline play and charts by Bezel Charts ([open it](https://shazmoghaddam.github.io/mathling/))
 - **[Bezel](https://github.com/ShazMoghaddam/bezel)**: open-source clock, calendar and weather tiles as five zero-dependency web components, plus a dual time zone clock and six watch faces, with a Studio to design and share them, automatic dark mode and live weather, on [npm](https://www.npmjs.com/package/bezel-tiles) (`npm i bezel-tiles`), about 25 KB gzipped ([live Studio](https://shazmoghaddam.github.io/bezel/site/))
-- **[Strata Symbol Kit](https://github.com/ShazMoghaddam/strata-symbols)**: 183 layered-line symbols, letters and numbers, with a browser editor and SVG, PNG and sprite export ([live editor](https://shazmoghaddam.github.io/strata-symbols/))
+- **[Strata Symbol Kit](https://github.com/ShazMoghaddam/strata-symbols)**: 180+ layered-line symbols, letters and numbers, with a browser editor and SVG, PNG and sprite export ([live editor](https://shazmoghaddam.github.io/strata-symbols/))
 - **[ux-boards](https://github.com/ShazMoghaddam/ux-boards)**: turns one YAML file into UX documentation boards, exported as HTML, PDF and PNG ([live examples](https://shazmoghaddam.github.io/ux-boards/))
 - **[World Map](https://github.com/ShazMoghaddam/world-map)**: interactive choropleth of 172 countries across seven data layers, in one dependency-free HTML file ([live demo](https://shazmoghaddam.github.io/world-map))
 - **[KNOK Matrix / Mono](https://github.com/ShazMoghaddam/KNOK-Matrix-Mono-font)**: a geometric SVG typographic system and live digital clock
@@ -109,7 +118,7 @@ Open to freelance, contract, and full-time opportunities in data science, Python
 
 ## Licence
 
-Copyright (c) 2026 [Shaz Moghaddam](https://shazmoghaddam.github.io), London. All rights reserved. See [LICENSE](LICENSE). Projects linked from the site live in their own repositories and keep their own licences.
+Copyright (c) 2026 [Shaz Moghaddam](https://shazmoghaddam.github.io), London. All rights reserved. See [LICENSE](LICENSE). To report a security problem, see [SECURITY.md](SECURITY.md). Projects linked from the site live in their own repositories and keep their own licences.
 
 ---
 

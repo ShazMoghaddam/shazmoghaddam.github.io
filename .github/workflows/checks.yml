@@ -1,0 +1,40 @@
+name: Checks
+
+# Checks the site on every pull request, so a broken script, a translation file that won't load or an
+# out-of-date translation bundle can't be merged.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: The site's JavaScript has no syntax errors
+        run: for f in main.js world-clock.js orb.js i18n.js; do node --check "$f"; done
+      - name: Every language has every English string
+        run: |
+          node -e '
+            const fs = require("fs");
+            const en = JSON.parse(fs.readFileSync("i18n/locales/en.json", "utf8"));
+            let failed = false;
+            for (const lang of ["fr", "de", "es", "nl"]) {
+              const t = JSON.parse(fs.readFileSync(`i18n/locales/${lang}.json`, "utf8"));
+              const missing = Object.keys(en).filter((k) => !(k in t));
+              if (missing.length) { failed = true; console.log(`${lang} is missing: ${missing.join(", ")}`); }
+            }
+            if (failed) process.exit(1);
+            console.log("All five languages have every string.");
+          '
+      - name: The committed translation bundle matches the locale files
+        run: |
+          node i18n/build.mjs --emit-only
+          git diff --exit-code -- i18n.js || (echo "Run node i18n/build.mjs --emit-only and commit i18n.js" && exit 1)
