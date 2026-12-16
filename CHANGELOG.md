@@ -12,6 +12,7 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 - "Made with intention" is a little smaller on phones, and about 10% smaller again on every screen.
 - Light mode: the browser's top and bottom bars now match the page background.
 - iPhone: Safari's top and bottom bars no longer turn grey after switching theme or on first load in light mode. The page colour now switches instantly, and a saved light theme is applied before the page first appears.
+- iPhone: the top and bottom bars now match the page every time, without a refresh. iOS Safari takes its bar colour from fixed elements touching the screen edge, so the dimming layer, the theme-switch flash, the scroll progress line and the scrolled top bar now paint in a way Safari ignores, and it uses the page colour instead.
 - Translations: the new About, What I do and Contact copy is now in French, German, Spanish and Dutch, and German and Dutch use the informal "you" throughout.
 
 ### Changed
