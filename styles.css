@@ -1541,7 +1541,7 @@ footer { position: relative; overflow: hidden; overflow: clip; }
     z-index: 1;
     margin: 0;
     font-family: 'DM Mono', monospace;
-    font-size: 0.63rem; font-weight: 500;
+    font-size: 0.59rem; font-weight: 500;
     letter-spacing: 0.14em; text-transform: uppercase;
     white-space: nowrap;
     color: var(--ft-ink-tri);
@@ -1633,7 +1633,7 @@ footer { position: relative; overflow: hidden; overflow: clip; }
     /* The cut is steeper on narrow screens, so the tag slides up towards the
        corner, clear of the legal lines */
     footer { --mwi-at: 0.42; }
-    .made-with-intention { font-size: 0.54rem; letter-spacing: 0.12em; }
+    .made-with-intention { font-size: 0.5rem; letter-spacing: 0.12em; }
     .ft-layer { padding-bottom: 2rem; }
     /* Stats */
     .stats-bar { gap: 2rem; padding: 2.5rem 1rem; }
@@ -2137,7 +2137,7 @@ header { height: auto; min-height: 100vh; min-height: 100svh; }
     header { padding: 4.5rem 0 3rem; }
     .hero-content { padding-top: 0; }
     #section-nav, .time-info { display: none; }
-    .made-with-intention { font-size: 0.54rem; letter-spacing: 0.12em; }
+    .made-with-intention { font-size: 0.5rem; letter-spacing: 0.12em; }
 }
 
 /* Small phones: three stat circles must fit side by side */
