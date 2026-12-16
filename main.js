@@ -1,3 +1,13 @@
+/* ── TEMPORARY: Safari bar test ──
+   ?fix=solid hides the theme flash and gives the pinned top bar a solid page-colour
+   background, to test whether that keeps Safari's bars in step while the bar stays
+   pinned. Remove once the fix is chosen. */
+if (new URLSearchParams(location.search).get('fix') === 'solid') {
+    var fixStyle = document.createElement('style');
+    fixStyle.textContent = '#theme-flash{display:none!important}.top-bar:not(.scrolled){background-color:var(--bg)!important}';
+    document.head.appendChild(fixStyle);
+}
+
 // ── Phone obfuscation — wired at runtime so crawlers can't harvest ──
 document.querySelectorAll('.contact-phone').forEach(el => {
     const p = el.dataset.p;
