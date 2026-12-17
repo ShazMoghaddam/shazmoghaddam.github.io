@@ -182,7 +182,9 @@
     "t_bezelfilm": "e67629912a63",
     "d_bezelfilm": "d29fd4f4747b",
     "t_mathling": "1bc1e91ea38b",
-    "d_mathling": "0244a1a8dbc2"
+    "d_mathling": "0244a1a8dbc2",
+    "t_aviation": "4c8f5b48c393",
+    "d_aviation": "fd1409f9f37e"
   },
   "de": {
     "location": "4c57f0c88d98",
@@ -367,7 +369,9 @@
     "t_bezelfilm": "e67629912a63",
     "d_bezelfilm": "d29fd4f4747b",
     "t_mathling": "1bc1e91ea38b",
-    "d_mathling": "0244a1a8dbc2"
+    "d_mathling": "0244a1a8dbc2",
+    "t_aviation": "4c8f5b48c393",
+    "d_aviation": "fd1409f9f37e"
   },
   "es": {
     "location": "4c57f0c88d98",
@@ -552,7 +556,9 @@
     "t_bezelfilm": "e67629912a63",
     "d_bezelfilm": "d29fd4f4747b",
     "t_mathling": "1bc1e91ea38b",
-    "d_mathling": "0244a1a8dbc2"
+    "d_mathling": "0244a1a8dbc2",
+    "t_aviation": "4c8f5b48c393",
+    "d_aviation": "fd1409f9f37e"
   },
   "nl": {
     "location": "4c57f0c88d98",
@@ -737,6 +743,8 @@
     "t_bezelfilm": "e67629912a63",
     "d_bezelfilm": "d29fd4f4747b",
     "t_mathling": "1bc1e91ea38b",
-    "d_mathling": "0244a1a8dbc2"
+    "d_mathling": "0244a1a8dbc2",
+    "t_aviation": "4c8f5b48c393",
+    "d_aviation": "fd1409f9f37e"
   }
 }
