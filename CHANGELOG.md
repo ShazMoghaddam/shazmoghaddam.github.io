@@ -6,11 +6,15 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+## [v2026.12.3] - 2026-12-17
+
+Global Aviation in Charts joins Selected Work, and the Download CV button now gives the rebuilt December CV ([#64](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/64)).
+
 ### Added
-- Selected Work: Global Aviation in Charts, thirty years of global aviation from open data with scenarios to 2045, as project 03 in all five languages, with links to the code and the live report. Wall Street in Charts, VoltEdge and VoltScope move down one. The README lists it too.
+- Selected Work: Global Aviation in Charts, thirty years of global aviation from open data with scenarios to 2045, as project 03 in all five languages, with links to the code and the live report. Wall Street in Charts, VoltEdge and VoltScope move down one. The README lists it too ([#64](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/64)).
 
 ### Changed
-- Download CV: the latest data science CV, rebuilt with plain headings that screening software can read, experience before projects, and new work including Global Aviation in Charts, the open-source packages and download figures. The link's version tag is bumped so browsers fetch the new file.
+- Download CV: the latest data science CV, rebuilt with plain headings that screening software can read, experience before projects, and new work including Global Aviation in Charts, the open-source packages and download figures. The link's version tag is bumped so browsers fetch the new file ([#64](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/64)).
 
 ## [v2026.12.2] - 2026-12-16
 
@@ -163,7 +167,8 @@ The first tagged release, and the first month built through pull requests (#1 to
 
 The site went live in January 2026 and was updated through direct uploads until early October 2026, before changes moved to pull requests. That history is in the [commit log](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/commits/main).
 
-[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12.2...HEAD
+[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12.3...HEAD
+[v2026.12.3]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.3
 [v2026.12.2]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.2
 [v2026.12.1]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.1
 [v2026.12]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12
