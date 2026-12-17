@@ -6,6 +6,12 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+### Added
+- Selected Work: Global Aviation in Charts, thirty years of global aviation from open data with scenarios to 2045, as project 03 in all five languages, with links to the code and the live report. Wall Street in Charts, VoltEdge and VoltScope move down one. The README lists it too.
+
+### Changed
+- Download CV: the latest data science CV, rebuilt with plain headings that screening software can read, experience before projects, and new work including Global Aviation in Charts, the open-source packages and download figures. The link's version tag is bumped so browsers fetch the new file.
+
 ## [v2026.12.2] - 2026-12-16
 
 A plainer, shorter About in five languages, "Made with intention" along the footer's diagonal, steadier phones in landscape and on iPhone, and a refreshed README, social card and checks ([#51](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/51) to [#62](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/62)).
