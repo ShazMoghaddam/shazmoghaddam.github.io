@@ -2053,7 +2053,7 @@ footer { position: relative; overflow: hidden; overflow: clip; }
     animation: eco-scroll var(--eco-speed, 60s) linear infinite;
 }
 .eco-track--reverse { animation-direction: reverse; }
-.eco-row--wide { --eco-speed: 173s; }   /* wider row, longer duration = same visual speed */
+.eco-row--wide { --eco-speed: 200s; }   /* wider row, longer duration = same visual speed */
 @keyframes eco-scroll {
     from { transform: translateX(0); }
     to   { transform: translateX(-50%); }

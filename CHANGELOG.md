@@ -6,6 +6,16 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+### Added
+- What I've Built: Hi-Fi Arcade, four retro games inside 70s hardware, as number 01 in all five languages, with links to play it and see the code. The label above the section now reads Selected Games & Apps, and the README lists it too ([#66](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/66)).
+
+### Changed
+- Social preview: a stronger name in a weight between the two earlier cards, a larger job line and address that read better on a phone, and a smaller yellow corner lined up with the text. The image's version tag is bumped so apps fetch the new card ([#66](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/66)).
+- Stats: projects now read 70+ and digital products 30+, and the chart behind them includes December's work. The About text matches in every language ([#66](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/66)).
+- Skills & Tools: 65 entries down to 36, grouped and led by data science, machine learning, AI and Python ([#66](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/66)).
+- Available on and Built with: both strips lead with the most relevant names. Built with adds TensorFlow, SciPy, Streamlit, HTML5 Canvas, Electron, World Bank and OECD, and keeps its scrolling speed ([#66](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/66)).
+- README: the screenshots that changed are refreshed ([#66](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/66)).
+
 ## [v2026.12.3] - 2026-12-17
 
 Global Aviation in Charts joins Selected Work, and the Download CV button now gives the rebuilt December CV ([#64](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/64)).
