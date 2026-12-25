@@ -92,6 +92,8 @@ i18n/               # Translation source, build script, and locale files
 
 ## Apps and digital products
 
+- **[Hi-Fi Arcade](https://github.com/ShazMoghaddam/hifi-arcade)**: four retro games that live inside a 70s car dashboard, a woodgrain TV and a pocket handheld, with looks you can switch mid-game, shareable score cards and offline play as an installable web app ([play it](https://shazmoghaddam.github.io/hifi-arcade/))
+
 Android apps published on the Google Play Store, plus digital products across Gumroad, Envato, and Lemon Squeezy. Full list on the live site.
 
 ## Certifications
