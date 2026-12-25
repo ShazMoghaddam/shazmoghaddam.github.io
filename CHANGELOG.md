@@ -6,6 +6,10 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+## [v2026.12.4] - 2026-12-25
+
+Hi-Fi Arcade opens What I've Built, sharing the site shows a new social card, and Skills & Tools is cut down to what matters most ([#66](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/66)).
+
 ### Added
 - What I've Built: Hi-Fi Arcade, four retro games inside 70s hardware, as number 01 in all five languages, with links to play it and see the code. The label above the section now reads Selected Games & Apps, and the README lists it too ([#66](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/66)).
 
@@ -177,7 +181,8 @@ The first tagged release, and the first month built through pull requests (#1 to
 
 The site went live in January 2026 and was updated through direct uploads until early October 2026, before changes moved to pull requests. That history is in the [commit log](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/commits/main).
 
-[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12.3...HEAD
+[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12.4...HEAD
+[v2026.12.4]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.4
 [v2026.12.3]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.3
 [v2026.12.2]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.2
 [v2026.12.1]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.1
