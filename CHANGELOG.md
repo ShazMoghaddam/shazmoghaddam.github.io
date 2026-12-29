@@ -7,10 +7,9 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 ## [Unreleased]
 
 ### Added
-- Footer: a worn "Made with intention" postmark on the left, with London in the middle and one star, yellow in dark mode and blue in light mode. It presses onto the page once as the footer scrolls into view, and stays still when reduced motion is on. The lettering is real text, translated in all five languages.
+- Footer: a small, worn "Made with intention" postmark in black ink inside the colour triangle, with London in the middle and one star. It replaces the plain text along the diagonal, presses onto the page once as the footer scrolls into view, and stays still when reduced motion is on. The lettering is real text, translated in all five languages.
 
 ### Changed
-- Footer: the copyright line now runs along the diagonal, where "Made with intention" was, tilted to match the cut at every screen size and split over two lines on tablets and phones. The footer is taller to make room for the postmark.
 - README: the footer description matches.
 
 ## [v2026.12.4] - 2026-12-25
