@@ -1321,22 +1321,35 @@ document.addEventListener('DOMContentLoaded', function () {
     function fit() {
         stages.forEach(function (s) { s.style.setProperty('--pg-scale', s.clientWidth / s.dataset.frame); });
     }
-    btn.addEventListener('click', function () {
-        panel.showModal();
-        document.body.classList.add('playground-open');
+    function start() {
+        stop();
         stages.forEach(function (s) {
             var f = document.createElement('iframe');
-            f.width = s.dataset.frame; f.height = s.dataset.frame * 9 / 16;
+            f.width = s.dataset.frame;
+            f.height = Math.round(s.dataset.frame * 3 / 4);   // the tiles are 4:3
             f.tabIndex = -1; f.title = '';
             f.src = s.href;
             s.appendChild(f);
         });
         fit();
+    }
+    function stop() { stages.forEach(function (s) { s.textContent = ''; }); }
+
+    btn.addEventListener('click', function () {
+        panel.showModal();
+        document.body.classList.add('playground-open');
+        start();
         count('playground_open');
+    });
+    // Opening the full version leaves this tab behind, so its pieces stop until
+    // the visitor comes back: nothing moves, or makes a sound, out of sight.
+    document.addEventListener('visibilitychange', function () {
+        if (!panel.open) return;
+        if (document.hidden) stop(); else start();
     });
     document.getElementById('playgroundClose').addEventListener('click', function () { panel.close(); });
     panel.addEventListener('close', function () {
-        stages.forEach(function (s) { s.textContent = ''; });
+        stop();
         document.body.classList.remove('playground-open');
         btn.focus();
     });
