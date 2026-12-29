@@ -6,15 +6,19 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+## [v2026.12.5] - 2026-12-29
+
+The Playground replaces the Shop button, and the footer gains a small "Made with intention" postmark ([#68](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/68) to [#71](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/71)).
+
 ### Added
-- Footer: a small, worn "Made with intention" postmark in black ink inside the colour triangle, with London in the middle and one star. It replaces the plain text along the diagonal, presses onto the page once as the footer scrolls into view, and stays still when reduced motion is on. The lettering is real text, translated in all five languages.
-- Playground: a button in the top bar opens a full-screen panel with Split-Flap World Clock, Animated Weekdays and Animated Months running live in three matching cards, each with a link to try it and to its code. The three load only when the panel opens, and stop when it closes or the tab is left. In all five languages.
+- Footer: a small, worn "Made with intention" postmark in black ink inside the colour triangle, with London in the middle and one star. It replaces the plain text along the diagonal, presses onto the page once as the footer scrolls into view, and stays still when reduced motion is on. The lettering is real text, translated in all five languages ([#68](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/68), [#69](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/69)).
+- Playground: a button in the top bar opens a full-screen panel with Split-Flap World Clock, Animated Weekdays and Animated Months running live in three matching cards, each with a link to try it and to its code. The three load only when the panel opens, and stop when it closes or the tab is left. In all five languages ([#70](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/70), [#71](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/71)).
 
 ### Changed
-- README: the footer description matches, and the Playground is listed.
+- README: the footer description matches, and the Playground is listed ([#68](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/68), [#69](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/69), [#70](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/70)).
 
 ### Removed
-- The Shop button in the top bar, and Gumroad from About, Available on and the structured data. The Playground takes the button's place.
+- The Shop button in the top bar, and Gumroad from About, Available on and the structured data. The Playground takes the button's place ([#70](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/70)).
 
 ## [v2026.12.4] - 2026-12-25
 
@@ -191,7 +195,8 @@ The first tagged release, and the first month built through pull requests (#1 to
 
 The site went live in January 2026 and was updated through direct uploads until early October 2026, before changes moved to pull requests. That history is in the [commit log](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/commits/main).
 
-[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12.4...HEAD
+[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12.5...HEAD
+[v2026.12.5]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.5
 [v2026.12.4]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.4
 [v2026.12.3]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.3
 [v2026.12.2]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.2
