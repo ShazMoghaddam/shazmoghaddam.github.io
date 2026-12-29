@@ -179,7 +179,7 @@ body::-webkit-scrollbar { display: none; }
 .dark-mode-toggle svg { width: 10px; height: 10px; stroke: currentColor; fill: none; stroke-width: 2; }
 
 
-.shop-toggle {
+.playground-toggle {
     background: transparent; border: 1px solid var(--muted);
     border-radius: 50px;
     padding: 0.25rem 0.7rem; cursor: pointer;
@@ -193,8 +193,8 @@ body::-webkit-scrollbar { display: none; }
     -webkit-backdrop-filter: blur(12px);
     flex-shrink: 0;
 }
-.shop-toggle:hover { border-color: var(--accent); color: var(--accent); }
-.shop-toggle svg { width: 10px; height: 10px; stroke: currentColor; fill: none; stroke-width: 2; }
+.playground-toggle:hover { border-color: var(--accent); color: var(--accent); }
+.playground-toggle svg { width: 10px; height: 10px; stroke: currentColor; fill: none; stroke-width: 2; }
 
 .container { max-width: 1200px; width: 100%; margin-left: auto; margin-right: auto; padding-left: 3rem; padding-right: 3rem; padding-top: 0; padding-bottom: 0; position: relative; z-index: 5; }
 
@@ -1616,7 +1616,7 @@ footer { position: relative; overflow: hidden; overflow: clip; }
                  writing-mode: horizontal-tb; white-space: nowrap;
                  font-size: 0.64rem; }
     .dark-mode-toggle { font-size: 0.57rem; padding: 0.22rem 0.6rem; }
-    .shop-toggle { font-size: 0.57rem; padding: 0.22rem 0.6rem; }
+    .playground-toggle { font-size: 0.57rem; padding: 0.22rem 0.6rem; }
     .location-info { font-size: 0.6rem; gap: 0.5rem; }
     header { padding-top: 6.5rem; height: auto; min-height: 100vh; }
     h1 { font-size: clamp(2.8rem, 13vw, 4.5rem); }
@@ -1655,7 +1655,7 @@ footer { position: relative; overflow: hidden; overflow: clip; }
     .container { padding-left: 1.2rem; padding-right: 1.2rem; }
     .top-bar { padding: 0.55rem 0.8rem; }
     .dark-mode-toggle { font-size: 0.55rem; padding: 0.2rem 0.55rem; }
-    .shop-toggle { font-size: 0.55rem; padding: 0.2rem 0.55rem; }
+    .playground-toggle { font-size: 0.55rem; padding: 0.2rem 0.55rem; }
     .location-info { font-size: 0.57rem; gap: 0.4rem; }
     .accordion-num { display: none; }
     .accordion-body { padding-left: 0; }
@@ -2153,9 +2153,9 @@ header { height: auto; min-height: 100vh; min-height: 100svh; }
 /* Touch screens: enlarge the tappable area of small controls without changing
    how they look (an invisible hit area around each one) */
 @media (pointer: coarse) {
-    .dark-mode-toggle, .lang-globe-btn, .shop-toggle, .project-link, .play-link,
+    .dark-mode-toggle, .lang-globe-btn, .playground-toggle, .project-link, .play-link,
     .cv-download { position: relative; }
-    .dark-mode-toggle::after, .shop-toggle::after, .project-link::after, .play-link::after,
+    .dark-mode-toggle::after, .playground-toggle::after, .project-link::after, .play-link::after,
     .cv-download::after {
         content: ''; position: absolute; inset: -12px -4px;
     }
@@ -2192,3 +2192,66 @@ body.lang-open .time-info { opacity: 0; pointer-events: none; }
     .theme-flash { display: none; }
     .top-bar, .time-info { position: absolute; }
 }
+
+
+/* ── Playground ────────────────────────────────────────────
+   A full-screen panel with three pieces running live. A native <dialog>, so the
+   browser keeps the keyboard inside it and closes it with Escape. */
+.playground {
+    width: 100%; height: 100%; max-width: none; max-height: none;
+    margin: 0; border: 0; padding: clamp(1.25rem, 3vw, 2.5rem) clamp(1.25rem, 4vw, 4rem) 2.5rem;
+    background: var(--bg); color: var(--text);
+    overflow-y: auto; overscroll-behavior: contain;
+}
+.playground::backdrop { background: var(--bg); }
+.playground[open] { animation: pg-in 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+@keyframes pg-in { from { opacity: 0; transform: translateY(18px); } }
+body.playground-open { overflow: hidden; }
+.pg-head {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem;
+    max-width: 1320px; margin: 0 auto clamp(1.25rem, 2.6vw, 2rem);
+}
+.pg-head h2 {
+    font-family: 'Playfair Display', serif; font-weight: 400;
+    font-size: clamp(2.1rem, 4.4vw, 3.4rem); line-height: 1.05; margin: 0 0 0.6rem;
+}
+.pg-head h2 em { color: var(--accent); }
+.pg-head p { margin: 0; font-family: 'DM Sans', sans-serif; font-size: 1rem; line-height: 1.5; }
+.pg-grid {
+    display: grid; grid-template-columns: minmax(0, 2.12fr) minmax(0, 1fr);
+    gap: 1.5rem 2rem; max-width: 1320px; margin: 0 auto;
+}
+.pg-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.8rem 1.25rem; align-content: start; }
+.pg-item--clock { grid-row: span 2; }
+.pg-stage {
+    grid-column: 1 / -1; position: relative; display: block; overflow: hidden;
+    aspect-ratio: 16 / 9; background: #000; border-radius: 10px;
+}
+.pg-stage iframe {
+    position: absolute; left: 0; top: 0; border: 0;
+    transform-origin: 0 0; transform: scale(var(--pg-scale, 0.3));
+    pointer-events: none;   /* a live picture: the whole tile is the link */
+}
+/* A fine edge, so the dark pieces stand out from the dark page */
+.pg-stage::after { content: ''; position: absolute; inset: 0; border: 1px solid rgba(255,255,255,0.16); border-radius: inherit; pointer-events: none; }
+.pg-text h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.15rem; line-height: 1.25; margin: 0 0 0.25rem; }
+.pg-item--clock h3 { font-size: 1.6rem; }
+.pg-text p { font-family: 'DM Sans', sans-serif; font-size: 0.86rem; line-height: 1.45; margin: 0; }
+.pg-item--clock p { font-size: 1rem; }
+.pg-links { display: flex; gap: 1rem; align-items: baseline; padding-top: 0.3rem; }
+.pg-links a {
+    font-family: 'DM Mono', monospace; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--text); text-decoration: none; padding: 0.35rem 0; border-bottom: 1px solid var(--muted);
+}
+.pg-links a.pg-try { border-color: var(--accent); }
+.pg-links a:hover { color: var(--accent); border-color: var(--accent); }
+.playground :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 860px) {
+    .pg-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .pg-item--clock h3, .pg-text h3 { font-size: 1.35rem; }
+    .pg-text p, .pg-item--clock p { font-size: 0.95rem; }
+    .pg-item { grid-template-columns: minmax(0, 1fr); gap: 0.7rem; }
+    .pg-links { padding-top: 0; }
+    .pg-links a { padding: 0.7rem 0; }
+}
+@media (prefers-reduced-motion: reduce) { .playground[open] { animation: none; } }

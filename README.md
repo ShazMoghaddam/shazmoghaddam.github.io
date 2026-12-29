@@ -22,6 +22,7 @@ This repository holds the source for my personal site, hosted on GitHub Pages. I
 
 - Responsive single-page layout with smooth scrolling and light/dark mode
 - Stats bar drawn with KNOK Matrix geometric digits, over a faint backdrop chart: a quarterly shipping timeline from 2022 with a running total of projects, on a square-root scale so busy quarters never dwarf the rest, muted grey at rest and picking up each number's colour on hover
+- A Playground, opened from the top bar: Split-Flap World Clock, Animated Weekdays and Animated Months running live in a full-screen panel. They load only when it opens and stop when it closes, so the page stays fast
 - Two-tone diagonal footer with its own colours for light and dark mode, and a small "Made with intention" postmark in the colour triangle, which presses onto the page once as you reach it (it stays still when reduced motion is on)
 - Skills and tools spanning data, frameworks, cloud, and design
 - Projects, apps, digital products, certifications, and writing sections
@@ -35,7 +36,7 @@ This repository holds the source for my personal site, hosted on GitHub Pages. I
 ### On phones and tablets
 
 - Text keeps its designed size when a phone is turned to landscape, so nothing grows by itself or pushes the page wider than the screen.
-- On iPhone and iPad, the top bar (theme switch, location and shop) and the clock line under it scroll with the page instead of staying pinned, and the theme switch has no flash. This keeps Safari's own top and bottom bars in step with the theme on every switch. Desktop keeps the pinned bar and the flash.
+- On iPhone and iPad, the top bar (theme switch, location and Playground) and the clock line under it scroll with the page instead of staying pinned, and the theme switch has no flash. This keeps Safari's own top and bottom bars in step with the theme on every switch. Desktop keeps the pinned bar and the flash.
 - Safari can still keep the old bar colour after the phone is rotated to landscape and back; a refresh fixes it. This comes from Safari itself, and the site as it was before these changes does the same.
 
 ## Multi-language setup
