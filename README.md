@@ -22,7 +22,7 @@ This repository holds the source for my personal site, hosted on GitHub Pages. I
 
 - Responsive single-page layout with smooth scrolling and light/dark mode
 - Stats bar drawn with KNOK Matrix geometric digits, over a faint backdrop chart: a quarterly shipping timeline from 2022 with a running total of projects, on a square-root scale so busy quarters never dwarf the rest, muted grey at rest and picking up each number's colour on hover
-- Two-tone diagonal footer with its own colours for light and dark mode, with "Made with intention" set along the diagonal, inside the colour triangle, tilted to match the cut at every screen size
+- Two-tone diagonal footer with its own colours for light and dark mode, a worn "Made with intention" postmark that presses onto the page once as you reach it (it stays still when reduced motion is on), and the copyright line set along the diagonal, tilted to match the cut at every screen size
 - Skills and tools spanning data, frameworks, cloud, and design
 - Projects, apps, digital products, certifications, and writing sections
 - Interactive Orbs animation in the contact section (click it to change shape)

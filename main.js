@@ -1289,13 +1289,13 @@ document.addEventListener('DOMContentLoaded', function () {
 })();
 
 
-/* ── Tilt "Made with intention" to the footer's diagonal ──
+/* ── Tilt the legal line to the footer's diagonal ──
    The cut runs from the top-right corner to --ft-cut along the bottom, so its angle
-   changes with the footer's width and height. Without this script the tag keeps a
-   9 degree fallback. */
+   changes with the footer's width and height. Without this script the line keeps a
+   16 degree fallback. */
 (function () {
     var footer = document.querySelector('footer');
-    if (!footer || !footer.querySelector('.made-with-intention')) return;
+    if (!footer || !footer.querySelector('.footer-legal')) return;
     function fit() {
         var cut = parseFloat(getComputedStyle(footer).getPropertyValue('--ft-cut')) / 100 || 0.39;
         var angle = Math.atan2(footer.offsetHeight, footer.offsetWidth * (1 - cut)) * 180 / Math.PI;
@@ -1304,4 +1304,21 @@ document.addEventListener('DOMContentLoaded', function () {
     fit();
     if ('ResizeObserver' in window) new ResizeObserver(fit).observe(footer);
     else window.addEventListener('resize', fit);
+})();
+
+
+/* ── Press the footer stamp once ──
+   It waits, hidden, until most of it is on screen, then lands. With reduced motion
+   on, or without this script, it is simply there from the start. */
+(function () {
+    var stamp = document.querySelector('.footer-stamp');
+    if (!stamp || !('IntersectionObserver' in window)) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    stamp.classList.add('is-waiting');
+    var io = new IntersectionObserver(function (entries) {
+        if (!entries.some(function (e) { return e.isIntersecting; })) return;
+        io.disconnect();
+        stamp.classList.replace('is-waiting', 'is-pressed');
+    }, { threshold: 0.6 });
+    io.observe(stamp);
 })();

@@ -1477,55 +1477,64 @@ footer {
     padding: 3rem 2.5rem 2.5rem;
 }
 .ft-layer--tri {
-    background: var(--ft-tri); --text: var(--ft-ink-tri); --muted: var(--ft-ink-tri);
+    background: var(--ft-tri);
     clip-path: polygon(100% 0, 100% 100%, var(--ft-cut) 100%);
 }
-.footer-inner {
-    max-width: 1200px; margin: 0 auto;
-    display: flex; flex-direction: column; align-items: stretch;
-    gap: 1.5rem;
-    text-align: left;
-}
-.footer-legal { display: flex; flex-direction: column; gap: 0.35rem; }
-.footer-copy {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.7rem; letter-spacing: 0.14em;
-    font-weight: 500; text-transform: uppercase;
-    color: var(--text); margin: 0;
-}
-.footer-rights {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.7rem; letter-spacing: 0.14em;
-    font-weight: 400; text-transform: uppercase;
-    color: var(--text); margin: 0;
-}
-/* The © in DM Mono draws much smaller than the letters beside it, so it is
-   scaled up to sit at the same visual size as "2026 Shaz Moghaddam". Done with
-   ::first-letter so the five translated strings stay untouched. */
-.footer-copy::first-letter { font-size: 1.45em; line-height: 0; }
-@media (max-width: 480px) {
-    .footer-copy { letter-spacing: 0.06em; white-space: nowrap; font-size: 0.66rem; }
-}
-/* "Made with intention" runs along the diagonal, just inside the colour triangle.
-   It sits on a point of the cut set by --mwi-at (0 = top-right corner, 1 = bottom),
-   tilts to the cut's angle (--ft-angle, set by main.js as the footer resizes), then
-   moves just under the line. */
-/* Clip, so the tilted tag can never stick out and make the page wider than the
-   screen. On iOS a too-wide page zooms out and fixed items drift as you scroll. */
-footer { position: relative; overflow: hidden; overflow: clip; }
-.made-with-intention {
+/* The legal line runs along the diagonal, just inside the colour triangle. It sits on
+   a point of the cut set by --legal-at (0 = top-right corner, 1 = bottom), tilts to
+   the cut's angle (--ft-angle, set by main.js as the footer resizes), then moves just
+   under the line. */
+.footer-legal {
     position: absolute;
-    left: calc(100% - (100% - var(--ft-cut)) * var(--mwi-at, 0.5));
-    top: calc(100% * var(--mwi-at, 0.5));
+    left: calc(100% - (100% - var(--ft-cut)) * var(--legal-at, 0.5));
+    top: calc(100% * var(--legal-at, 0.5));
     z-index: 1;
     margin: 0;
     font-family: 'DM Mono', monospace;
-    font-size: 0.59rem; font-weight: 500;
-    letter-spacing: 0.14em; text-transform: uppercase;
-    white-space: nowrap;
+    font-size: 0.66rem; font-weight: 500; line-height: 1.7;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    white-space: nowrap; text-align: center;
     color: var(--ft-ink-tri);
+    transform-origin: 50% 0;
+    transform: translateX(-50%) rotate(calc(var(--ft-angle, 16deg) * -1)) translateY(0.6em);
+}
+/* Clip, so nothing in the footer can stick out and make the page wider than the
+   screen. On iOS a too-wide page zooms out and fixed items drift as you scroll. */
+footer { position: relative; overflow: hidden; overflow: clip; }
+
+/* The postmark sits on the left, on the page background, and stays in that
+   corner on wide screens too. */
+footer { --stamp-w: 326px; --stamp-ink: #FFB200; }
+[data-theme="light"] footer { --stamp-ink: #2A3CE8; }
+.footer-inner { position: relative; min-height: calc(var(--stamp-w) * 0.54); }
+.footer-stamp {
+    position: absolute; left: 0; top: 0;
+    width: var(--stamp-w); height: auto;
+    overflow: visible;
+    color: var(--stamp-ink);
+    transform: rotate(-14deg);
     pointer-events: none;
-    transform: translate(-50%, -50%) rotate(calc(var(--ft-angle, 9deg) * -1)) translateY(1.15em);
+}
+.footer-stamp text { fill: currentColor; text-anchor: middle; text-transform: uppercase; }
+.stamp-ring { font-family: 'DM Mono', monospace; font-size: 19px; font-weight: 500; letter-spacing: 2px; }
+.stamp-city { font-family: 'DM Sans', sans-serif; font-size: 22.5px; font-weight: 900; letter-spacing: -0.5px; }
+.stamp-wear { fill: var(--bg); }
+@media (max-width: 960px) {
+    /* Two short lines along the steeper cut, up towards the corner */
+    footer { --stamp-w: min(300px, 64vw); --legal-at: 0.56; }
+    .ft-layer { padding: 1.9rem 1.25rem 3.4rem; }
+    .footer-legal { font-size: 0.56rem; letter-spacing: 0.06em; }
+    .footer-legal span { display: block; }
+    .footer-legal .footer-sep { display: none; }
+}
+/* Pressed onto the page once, when the footer first scrolls into view. main.js adds
+   the classes, and skips them when reduced motion is on, so the stamp is simply there. */
+.footer-stamp.is-waiting { opacity: 0; }
+.footer-stamp.is-pressed { animation: stamp-press 0.5s cubic-bezier(0.3, 0, 0.2, 1) both; }
+@keyframes stamp-press {
+    0%   { opacity: 0; transform: rotate(-22deg) scale(1.55); }
+    55%  { opacity: 1; transform: rotate(-13deg) scale(0.95); }
+    100% { opacity: 1; transform: rotate(-14deg) scale(1); }
 }
 
 
@@ -1609,11 +1618,6 @@ footer { position: relative; overflow: hidden; overflow: clip; }
     .accordion-header { gap: 1rem; padding: 1.4rem 0; }
     .accordion-body { padding-left: 1.5rem; }
     .contact-links { gap: 0.6rem; }
-    /* The cut is steeper on narrow screens, so the tag slides up towards the
-       corner, clear of the legal lines */
-    footer { --mwi-at: 0.42; }
-    .made-with-intention { font-size: 0.5rem; letter-spacing: 0.12em; }
-    .ft-layer { padding-bottom: 2rem; }
     /* Stats */
     .stats-bar { gap: 2rem; padding: 2.5rem 1rem; }
     .stat-item { width: 110px; height: 110px; }
@@ -2093,7 +2097,7 @@ footer { position: relative; overflow: hidden; overflow: clip; }
 
 /* Phones: the time strip sits under the top bar, so extend the bar's
    scrolled background behind it instead of letting content show through */
-@media (max-width: 760px) {
+@media (max-width: 960px) {
     .time-info { z-index: 101; }
     .top-bar.scrolled { padding-bottom: 1.9rem; }
 }
@@ -2116,7 +2120,6 @@ header { height: auto; min-height: 100vh; min-height: 100svh; }
     header { padding: 4.5rem 0 3rem; }
     .hero-content { padding-top: 0; }
     #section-nav, .time-info { display: none; }
-    .made-with-intention { font-size: 0.5rem; letter-spacing: 0.12em; }
 }
 
 /* Small phones: three stat circles must fit side by side */
