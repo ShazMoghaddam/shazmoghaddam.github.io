@@ -6,6 +6,9 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+### Changed
+- README: a new screenshot of the site, with the home page large in dark and light mode, each with its own clock shape, and the Playground, an open project and the new footer around them.
+
 ## [v2026.12.5] - 2026-12-29
 
 The Playground replaces the Shop button, and the footer gains a small "Made with intention" postmark ([#68](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/68) to [#71](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/71)).

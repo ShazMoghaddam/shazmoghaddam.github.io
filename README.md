@@ -2,7 +2,7 @@
 
 [![Checks](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/actions/workflows/checks.yml/badge.svg)](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/actions/workflows/checks.yml)
 
-[![Screenshots of Shaz Moghaddam's portfolio site in dark and light mode](assets/readme-screenshots-2026-12.jpg)](https://shazmoghaddam.github.io)
+[![Screenshots of Shaz Moghaddam's portfolio site: the home page large in dark and light mode, with the other sections in dark mode around it](assets/readme-screenshots-2026-12.jpg)](https://shazmoghaddam.github.io)
 
 Personal website and portfolio for Shaz Moghaddam, a London-based Python Developer and Data Scientist working across AI and ML, trained at Imperial College London.
 
