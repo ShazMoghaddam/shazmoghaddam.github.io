@@ -309,9 +309,9 @@ function updateDimIndicator(b, isNight) {
     }
 }
 
-// ── Dim indicator ink over the footer ─────────────────────
-// The indicator sits bottom right, which is where the footer's colour triangle
-// lands. While the footer is behind it, it uses black ink so it stays readable.
+// ── Dim indicator over the footer ─────────────────────────
+// The indicator sits bottom right, where the footer's postmark is, so it is
+// hidden while the footer is behind it.
 (function () {
     var footer = document.querySelector('footer');
     var dim = document.getElementById('dim-indicator');
@@ -1289,36 +1289,19 @@ document.addEventListener('DOMContentLoaded', function () {
 })();
 
 
-/* ── Tilt the legal line to the footer's diagonal ──
-   The cut runs from the top-right corner to --ft-cut along the bottom, so its angle
-   changes with the footer's width and height. Without this script the line keeps a
-   16 degree fallback. */
+/* ── Stamp the footer once ──
+   The stamp waits, hidden, until the whole footer is on screen, then lands. With
+   reduced motion on, or without this script, it is simply there from the start. */
 (function () {
     var footer = document.querySelector('footer');
-    if (!footer || !footer.querySelector('.footer-legal')) return;
-    function fit() {
-        var cut = parseFloat(getComputedStyle(footer).getPropertyValue('--ft-cut')) / 100 || 0.39;
-        var angle = Math.atan2(footer.offsetHeight, footer.offsetWidth * (1 - cut)) * 180 / Math.PI;
-        footer.style.setProperty('--ft-angle', angle.toFixed(2) + 'deg');
-    }
-    fit();
-    if ('ResizeObserver' in window) new ResizeObserver(fit).observe(footer);
-    else window.addEventListener('resize', fit);
-})();
-
-
-/* ── Press the footer stamp once ──
-   It waits, hidden, until most of it is on screen, then lands. With reduced motion
-   on, or without this script, it is simply there from the start. */
-(function () {
     var stamp = document.querySelector('.footer-stamp');
-    if (!stamp || !('IntersectionObserver' in window)) return;
+    if (!footer || !stamp || !('IntersectionObserver' in window)) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     stamp.classList.add('is-waiting');
     var io = new IntersectionObserver(function (entries) {
         if (!entries.some(function (e) { return e.isIntersecting; })) return;
         io.disconnect();
         stamp.classList.replace('is-waiting', 'is-pressed');
-    }, { threshold: 0.6 });
-    io.observe(stamp);
+    }, { threshold: 0.95 });
+    io.observe(footer);
 })();
