@@ -1305,3 +1305,44 @@ document.addEventListener('DOMContentLoaded', function () {
     }, { threshold: 0.95 });
     io.observe(footer);
 })();
+
+
+/* ── Playground ──
+   Opens the panel and only then adds the three live frames; closing takes them out
+   again, so nothing keeps running behind the page. Each frame is drawn at a full
+   desktop size and scaled down to its tile, so the pieces look the same everywhere. */
+(function () {
+    var panel = document.getElementById('playground');
+    var btn = document.getElementById('playgroundBtn');
+    if (!panel || !btn || !panel.showModal) return;
+    var stages = [].slice.call(panel.querySelectorAll('.pg-stage'));
+    var count = function (name, params) { if (typeof gtag === 'function') gtag('event', name, params || {}); };
+
+    function fit() {
+        stages.forEach(function (s) { s.style.setProperty('--pg-scale', s.clientWidth / s.dataset.frame); });
+    }
+    btn.addEventListener('click', function () {
+        panel.showModal();
+        document.body.classList.add('playground-open');
+        stages.forEach(function (s) {
+            var f = document.createElement('iframe');
+            f.width = s.dataset.frame; f.height = s.dataset.frame * 9 / 16;
+            f.tabIndex = -1; f.title = '';
+            f.src = s.href;
+            s.appendChild(f);
+        });
+        fit();
+        count('playground_open');
+    });
+    document.getElementById('playgroundClose').addEventListener('click', function () { panel.close(); });
+    panel.addEventListener('close', function () {
+        stages.forEach(function (s) { s.textContent = ''; });
+        document.body.classList.remove('playground-open');
+        btn.focus();
+    });
+    panel.addEventListener('click', function (e) {
+        var a = e.target.closest('.pg-stage, .pg-try');
+        if (a) count('playground_launch', { piece: a.closest('.pg-item').querySelector('h3').textContent });
+    });
+    window.addEventListener('resize', fit);
+})();

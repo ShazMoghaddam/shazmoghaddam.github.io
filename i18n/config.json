@@ -132,6 +132,10 @@
     "bezel-film",
     "Natural Earth",
     "npx bezel-film init",
-    "npm i bezel-tiles"
+    "npm i bezel-tiles",
+    "Playground",
+    "Split-Flap World Clock",
+    "Animated Weekdays",
+    "Animated Months"
   ]
 }

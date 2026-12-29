@@ -9,7 +9,7 @@
                 "location": "London",
                 "theme_light": "Light",
                 "theme_dark": "Dark",
-                "shop": "Shop",
+                "playground": "Playground",
                 "tagline_ai": "Python Developer",
                 "tagline_data": "Data Scientist",
                 "tagline_app": "AI & ML",
@@ -43,7 +43,7 @@
                 "what_preview_design": "I notice design everywhere: buildings, furniture, nature, the way people dress.",
                 "what_desc_design": "I'm drawn to structure, proportion, and things where nothing is there by accident. A lot of my own work starts there. <strong>KNOK Matrix</strong> turns digits into geometric art, <strong>Typography Digits</strong> builds numbers out of words, <strong>Orbs</strong> brings motion to simple dots, and <strong>Strata</strong> came from the layers of a 3D print.",
                 "about_p1": "I'm a Data Scientist and Python Developer based in London. I trained through Imperial College London's Data Science Bootcamp, finishing with a 96% average. Since founding <strong>Moghaddam Labs</strong> in 2022, I've built B2B platforms from the data up: a Making Tax Digital service that files to HMRC, a climate risk checker for London homes, and an energy intelligence tool for industrial sites. Each one goes from research to a tested product for businesses and the people who use it.",
-                "about_p2": "Alongside that, I build open-source libraries, Android apps, educational apps, generative art and live wallpapers. That's 70+ projects and growing, published on <strong>npm</strong>, <strong>PyPI</strong>, the <strong>Google Play Store</strong>, <strong>Gumroad</strong>, <strong>Envato</strong> and <strong>Lemon Squeezy</strong>. I keep learning as I build and expand, and each project shapes the next.",
+                "about_p2": "Alongside that, I build open-source libraries, Android apps, educational apps, generative art and live wallpapers. That's 70+ projects and growing, published on <strong>npm</strong>, <strong>PyPI</strong>, the <strong>Google Play Store</strong>, <strong>Envato</strong> and <strong>Lemon Squeezy</strong>. I keep learning as I build and expand, and each project shapes the next.",
                 "about_p3": "Outside work, I give blood regularly. I started after major surgery and the birth of my eldest, and I've now made <strong>50+ donations</strong>, with my 50th recognised by NHS Blood and Transplant. It's a small, steady way of giving something back.",
                 "about_p4": "I also write now and then: programming notes on <strong>Reddit</strong> and <strong>dev.to</strong>, and personal essays on <strong>Medium</strong>. You'll find them in the Writing section below.",
                 "label_credentials": "Credentials",
@@ -184,7 +184,21 @@
                 "skill_forecast": "Forecasting &amp; Monte Carlo Scenarios",
                 "skill_findata": "Financial Data (SEC EDGAR, FRED)",
                 "skill_motion": "Motion &amp; Video in Code",
-                "link_report": "Read the Report"
+                "link_report": "Read the Report",
+                "pg_title": "Things to <em>play with</em>",
+                "pg_intro": "Three small pieces I’m proud of, running live. Open one and make it yours.",
+                "pg_close": "Close",
+                "pg_try": "Try it",
+                "pg_code": "Code",
+                "pg_clock_d": "An airport departure board for your favourite cities, with flaps that really fall.",
+                "pg_days_d": "Today’s name, breathing on your screen.",
+                "pg_months_d": "The month, in letters that stretch and settle.",
+                "pg_clock_try": "Split-Flap World Clock: Try it",
+                "pg_clock_code": "Split-Flap World Clock: Code",
+                "pg_days_try": "Animated Weekdays: Try it",
+                "pg_days_code": "Animated Weekdays: Code",
+                "pg_months_try": "Animated Months: Try it",
+                "pg_months_code": "Animated Months: Code"
             }
         },
         "fr": {
@@ -192,7 +206,7 @@
                 "location": "Londres",
                 "theme_light": "Clair",
                 "theme_dark": "Sombre",
-                "shop": "Boutique",
+                "playground": "Playground",
                 "tagline_ai": "Développeur Python",
                 "tagline_data": "Data Scientist",
                 "tagline_app": "IA & ML",
@@ -226,7 +240,7 @@
                 "what_preview_design": "Je remarque le design partout : bâtiments, mobilier, nature, la façon dont les gens s'habillent.",
                 "what_desc_design": "Je suis attiré par la structure, les proportions et les choses où rien n'est là par hasard. Une grande partie de mon travail part de là. <strong>KNOK Matrix</strong> transforme des chiffres en art géométrique, <strong>Typography Digits</strong> construit des nombres avec des mots, <strong>Orbs</strong> donne du mouvement à de simples points, et <strong>Strata</strong> est né des couches d'une impression 3D.",
                 "about_p1": "Je suis Data Scientist et développeur Python, basé à Londres. Je me suis formé au Data Science Bootcamp de l'Imperial College London, avec une moyenne de 96 %. Depuis que j'ai fondé <strong>Moghaddam Labs</strong> en 2022, je construis des plateformes B2B en partant des données : un service Making Tax Digital qui transmet les déclarations au HMRC, un outil d'évaluation des risques climatiques pour les logements londoniens et un outil d'intelligence énergétique pour les sites industriels. Chacun va de la recherche à un produit testé, pour les entreprises et les personnes qui l'utilisent.",
-                "about_p2": "En parallèle, je crée des bibliothèques open source, des applications Android, des applications éducatives, de l'art génératif et des fonds d'écran animés. Plus de 70 projets à ce jour, et ce n'est pas fini, publiés sur <strong>npm</strong>, <strong>PyPI</strong>, le <strong>Google Play Store</strong>, <strong>Gumroad</strong>, <strong>Envato</strong> et <strong>Lemon Squeezy</strong>. J'apprends en continu à mesure que je construis et que je me développe, et chaque projet nourrit le suivant.",
+                "about_p2": "En parallèle, je crée des bibliothèques open source, des applications Android, des applications éducatives, de l'art génératif et des fonds d'écran animés. Plus de 70 projets à ce jour, et ce n'est pas fini, publiés sur <strong>npm</strong>, <strong>PyPI</strong>, le <strong>Google Play Store</strong>, <strong>Envato</strong> et <strong>Lemon Squeezy</strong>. J'apprends en continu à mesure que je construis et que je me développe, et chaque projet nourrit le suivant.",
                 "about_p3": "En dehors du travail, je donne mon sang régulièrement. J'ai commencé après une opération importante et la naissance de mon aîné, et j'en suis aujourd'hui à <strong>plus de 50 dons</strong>, mon 50e ayant été salué par NHS Blood and Transplant. C'est une façon simple et régulière de rendre quelque chose.",
                 "about_p4": "J'écris aussi de temps en temps : des notes de programmation sur <strong>Reddit</strong> et <strong>dev.to</strong>, et des essais personnels sur <strong>Medium</strong>. Vous les trouverez dans la section Écrits ci-dessous.",
                 "label_credentials": "Références",
@@ -373,7 +387,21 @@
                 "t_strata": "Strata — Kit de symboles en lignes superposées pour designers",
                 "d_jobs": "Un défi de données public sur GitHub consacré à l'emploi, au chômage et aux salaires au Royaume-Uni. Un seul script télécharge 33 séries de l'ONS sur le marché du travail ainsi que les données de paie de HMRC, et un rapport State of UK Jobs de huit constats est généré directement à partir des données, si bien que chaque chiffre et chaque phrase restent justes à chaque nouvelle publication. À son lancement en octobre 2026, il montrait 620 000 personnes de plus en inactivité pour maladie de longue durée depuis le Covid (2,74 millions au total), un chômage des jeunes de 15,6 %, un marché de l'emploi qui se refroidit après son record de 2022, et des données d'enquête et de paie qui évoluent en sens inverse depuis fin 2024. Chaque semaine, une tâche GitHub Actions teste les nouvelles données et ouvre une pull request avec des graphiques mis à jour après chaque publication de l'ONS. Les 15 graphiques sont tracés avec Bezel Charts, ma propre bibliothèque, et chaque mois propose un nouveau défi, du niveau débutant au niveau expert.",
                 "d_energy": "Un défi de données public sur GitHub consacré à l'énergie en Europe depuis 2010 : ce qu'elle coûte, d'où elle vient, qui paie et à quelle vitesse elle évolue, à travers deux chocs, l'invasion de l'Ukraine par la Russie en 2022 et la guerre dans le Golfe en 2026. Un script télécharge les derniers chiffres d'Eurostat, de FRED et d'Our World in Data, et un rapport State of Europe's Energy de onze constats est généré directement à partir des données, si bien que chaque chiffre et chaque phrase restent exacts à mesure que de nouvelles données arrivent. À son lancement en novembre 2026, il montrait la part de la Russie dans le gaz importé par l'UE passer de 41 % à 11 %, le gaz atteindre 11,8 fois son prix normal en août 2022, un lien presque nul entre la dépendance au gaz russe et la hausse des factures des ménages, et l'éolien produire désormais plus d'électricité dans l'UE que le gaz. Il couvre aussi les 651 milliards d'euros d'aides publiques et les bénéfices records des énergéticiens. Une tâche GitHub Actions hebdomadaire teste les nouvelles données et ouvre une pull request avec des graphiques actualisés. Les 25 graphiques sont dessinés avec Bezel Charts, ma propre bibliothèque, et chaque mois apporte un nouveau sujet avec des niveaux du débutant à l'expert.",
-                "d_strata": "Un kit open source de 183 symboles, lettres et chiffres en lignes superposées, inspiré des couches d'une impression 3D. Un pipeline Python basé sur fontTools et Shapely extrait les contours des glyphes d'Inter Display, résout les contours imbriqués et génère des formes géométriques originales. Un moteur JavaScript de balayage sur mesure découpe ensuite chaque contour en direct dans le navigateur, sous n'importe quel angle, fusionne les lettres qui se chevauchent et teste plusieurs décalages de grille pour éliminer les fragments parasites. Les designers peuvent régler le nombre de lignes, l'épaisseur, l'angle et quatre effets, colorer les symboles d'une teinte unie ou d'un dégradé, composer n'importe quel mot dans le testeur typographique et exporter en SVG, PNG, CSS ou en archive ZIP avec un sprite SVG."
+                "d_strata": "Un kit open source de 183 symboles, lettres et chiffres en lignes superposées, inspiré des couches d'une impression 3D. Un pipeline Python basé sur fontTools et Shapely extrait les contours des glyphes d'Inter Display, résout les contours imbriqués et génère des formes géométriques originales. Un moteur JavaScript de balayage sur mesure découpe ensuite chaque contour en direct dans le navigateur, sous n'importe quel angle, fusionne les lettres qui se chevauchent et teste plusieurs décalages de grille pour éliminer les fragments parasites. Les designers peuvent régler le nombre de lignes, l'épaisseur, l'angle et quatre effets, colorer les symboles d'une teinte unie ou d'un dégradé, composer n'importe quel mot dans le testeur typographique et exporter en SVG, PNG, CSS ou en archive ZIP avec un sprite SVG.",
+                "pg_title": "À vous de <em>jouer</em>",
+                "pg_intro": "Trois petites créations dont je suis fier, en direct. Ouvrez-en une et personnalisez-la.",
+                "pg_close": "Fermer",
+                "pg_try": "Essayer",
+                "pg_code": "Code",
+                "pg_clock_d": "Un tableau de départs d'aéroport pour vos villes préférées, avec des volets qui tombent vraiment.",
+                "pg_days_d": "Le nom du jour, qui respire sur votre écran.",
+                "pg_months_d": "Le mois, en lettres qui s'étirent et se posent.",
+                "pg_clock_try": "Split-Flap World Clock: Essayer",
+                "pg_clock_code": "Split-Flap World Clock: Code",
+                "pg_days_try": "Animated Weekdays: Essayer",
+                "pg_days_code": "Animated Weekdays: Code",
+                "pg_months_try": "Animated Months: Essayer",
+                "pg_months_code": "Animated Months: Code"
             }
         },
         "de": {
@@ -381,7 +409,7 @@
                 "location": "London",
                 "theme_light": "Hell",
                 "theme_dark": "Dunkel",
-                "shop": "Shop",
+                "playground": "Playground",
                 "tagline_ai": "Python-Entwickler",
                 "tagline_data": "Data Scientist",
                 "tagline_app": "KI & ML",
@@ -415,7 +443,7 @@
                 "what_preview_design": "Ich sehe Design überall: in Gebäuden, Möbeln, der Natur und darin, wie Menschen sich kleiden.",
                 "what_desc_design": "Mich ziehen Struktur, Proportion und Dinge an, bei denen nichts zufällig da ist. Viel von meiner eigenen Arbeit beginnt genau dort. <strong>KNOK Matrix</strong> macht aus Ziffern geometrische Kunst, <strong>Typography Digits</strong> baut Zahlen aus Wörtern, <strong>Orbs</strong> bringt Bewegung in einfache Punkte, und <strong>Strata</strong> entstand aus den Schichten eines 3D-Drucks.",
                 "about_p1": "Ich bin Data Scientist und Python-Entwickler mit Sitz in London. Ausgebildet wurde ich im Data Science Bootcamp des Imperial College London, das ich mit einem Durchschnitt von 96 % abgeschlossen habe. Seit ich 2022 <strong>Moghaddam Labs</strong> gegründet habe, baue ich B2B-Plattformen von den Daten aus auf: einen Making Tax Digital-Dienst, der Meldungen an HMRC übermittelt, einen Klimarisiko-Check für Londoner Wohnhäuser und ein Energy-Intelligence-Tool für Industriestandorte. Jedes Projekt führt von der Recherche zu einem getesteten Produkt für Unternehmen und die Menschen, die es nutzen.",
-                "about_p2": "Daneben baue ich Open-Source-Bibliotheken, Android-Apps, Lern-Apps, generative Kunst und Live-Wallpaper. Das sind über 70 Projekte, Tendenz steigend, veröffentlicht auf <strong>npm</strong>, <strong>PyPI</strong>, im <strong>Google Play Store</strong>, auf <strong>Gumroad</strong>, <strong>Envato</strong> und <strong>Lemon Squeezy</strong>. Ich lerne ständig dazu, während ich baue und wachse, und jedes Projekt prägt das nächste.",
+                "about_p2": "Daneben baue ich Open-Source-Bibliotheken, Android-Apps, Lern-Apps, generative Kunst und Live-Wallpaper. Das sind über 70 Projekte, Tendenz steigend, veröffentlicht auf <strong>npm</strong>, <strong>PyPI</strong>, im <strong>Google Play Store</strong>, auf <strong>Envato</strong> und <strong>Lemon Squeezy</strong>. Ich lerne ständig dazu, während ich baue und wachse, und jedes Projekt prägt das nächste.",
                 "about_p3": "Abseits der Arbeit spende ich regelmäßig Blut. Angefangen habe ich nach einer großen Operation und der Geburt meines ältesten Kindes, und inzwischen sind es <strong>über 50 Spenden</strong>, wobei meine 50. von NHS Blood and Transplant gewürdigt wurde. Es ist eine kleine, beständige Art, etwas zurückzugeben.",
                 "about_p4": "Ab und zu schreibe ich auch: Programmiernotizen auf <strong>Reddit</strong> und <strong>dev.to</strong> und persönliche Essays auf <strong>Medium</strong>. Du findest sie im Abschnitt Schreiben weiter unten.",
                 "label_credentials": "Nachweise",
@@ -562,7 +590,21 @@
                 "t_strata": "Strata — Symbol-Kit aus geschichteten Linien für Designer",
                 "d_jobs": "Eine öffentliche Daten-Challenge auf GitHub zu Beschäftigung, Arbeitslosigkeit und Löhnen in Großbritannien. Ein einziges Skript lädt 33 Arbeitsmarktreihen der ONS und Lohnabrechnungsdaten von HMRC herunter, und ein Bericht namens State of UK Jobs mit acht Erkenntnissen wird direkt aus den Daten erzeugt, sodass jede Zahl und jeder Satz auch nach neuen Veröffentlichungen stimmt. Zum Start im Oktober 2026 zeigte er, dass die Zahl der Menschen, die wegen langfristiger Krankheit nicht erwerbstätig sind, seit Covid um 620.000 auf 2,74 Millionen gestiegen ist, eine Jugendarbeitslosigkeit von 15,6 %, einen Arbeitsmarkt, der sich nach seinem Rekord von 2022 abkühlt, und Umfrage- und Lohndaten, die sich seit Ende 2024 in entgegengesetzte Richtungen bewegen. Ein wöchentlicher GitHub-Actions-Job prüft die neuen Daten und öffnet nach jeder ONS-Veröffentlichung einen Pull Request mit aktualisierten Diagrammen. Alle 15 Diagramme sind mit Bezel Charts gezeichnet, meiner eigenen Bibliothek, und jeden Monat gibt es eine neue Aufgabe vom Einsteiger- bis zum Expertenniveau.",
                 "d_energy": "Eine öffentliche Daten-Challenge auf GitHub über Europas Energie seit 2010: was sie kostet, woher sie kommt, wer zahlt und wie schnell sie sich wandelt, durch zwei Schocks hindurch, Russlands Einmarsch in die Ukraine 2022 und den Krieg am Golf 2026. Ein Skript lädt die neuesten Zahlen von Eurostat, FRED und Our World in Data herunter, und ein State of Europe's Energy-Bericht mit elf Erkenntnissen wird direkt aus den Daten erzeugt, sodass jede Zahl und jeder Satz auch bei neuen Zahlen stimmt. Zum Start im November 2026 zeigte er, dass Russlands Anteil an den Gasimporten der EU von 41 % auf 11 % fiel, Gas im August 2022 das 11,8-Fache seines normalen Preises erreichte, es kaum einen Zusammenhang zwischen der Abhängigkeit von russischem Gas und höheren Haushaltsrechnungen gibt und Wind inzwischen mehr Strom in der EU erzeugt als Gas. Er behandelt außerdem 651 Milliarden Euro an staatlichen Hilfen und die Rekordgewinne der Energiekonzerne. Ein wöchentlicher GitHub Actions-Job prüft die neuen Daten und öffnet einen Pull Request mit aktualisierten Diagrammen. Alle 25 Diagramme sind mit Bezel Charts gezeichnet, meiner eigenen Bibliothek, und jeden Monat gibt es eine neue Aufgabe mit Stufen von Einsteiger bis Experte.",
-                "d_strata": "Ein Open-Source-Kit mit 183 Symbolen, Buchstaben und Ziffern aus geschichteten Linien, inspiriert von den Schichten eines 3D-Drucks. Eine Python-Pipeline auf Basis von fontTools und Shapely extrahiert Glyphenkonturen aus Inter Display, löst verschachtelte Konturen auf und erzeugt eigene geometrische Formen. Eine eigens entwickelte JavaScript-Scanline-Engine zerlegt anschließend jede Kontur live im Browser in beliebigem Winkel, verbindet überlappende Buchstaben und testet mehrere Rasterversätze, um störende Splitter zu vermeiden. Designer können Linienanzahl, Stärke, Winkel und vier Effekte anpassen, Symbole einfarbig oder mit Farbverlauf einfärben, beliebige Wörter im Schrifttester setzen und als SVG, PNG, CSS oder ZIP mit SVG-Sprite exportieren."
+                "d_strata": "Ein Open-Source-Kit mit 183 Symbolen, Buchstaben und Ziffern aus geschichteten Linien, inspiriert von den Schichten eines 3D-Drucks. Eine Python-Pipeline auf Basis von fontTools und Shapely extrahiert Glyphenkonturen aus Inter Display, löst verschachtelte Konturen auf und erzeugt eigene geometrische Formen. Eine eigens entwickelte JavaScript-Scanline-Engine zerlegt anschließend jede Kontur live im Browser in beliebigem Winkel, verbindet überlappende Buchstaben und testet mehrere Rasterversätze, um störende Splitter zu vermeiden. Designer können Linienanzahl, Stärke, Winkel und vier Effekte anpassen, Symbole einfarbig oder mit Farbverlauf einfärben, beliebige Wörter im Schrifttester setzen und als SVG, PNG, CSS oder ZIP mit SVG-Sprite exportieren.",
+                "pg_title": "Zum <em>Ausprobieren</em>",
+                "pg_intro": "Drei kleine Projekte, auf die ich stolz bin, live in Aktion. Öffnen Sie eines und gestalten Sie es nach Ihrem Geschmack.",
+                "pg_close": "Schließen",
+                "pg_try": "Ausprobieren",
+                "pg_code": "Code",
+                "pg_clock_d": "Eine Flughafen-Anzeigetafel für Ihre Lieblingsstädte, mit Klappen, die wirklich fallen.",
+                "pg_days_d": "Der heutige Wochentag, der auf Ihrem Bildschirm atmet.",
+                "pg_months_d": "Der Monat in Buchstaben, die sich dehnen und wieder setzen.",
+                "pg_clock_try": "Split-Flap World Clock: Ausprobieren",
+                "pg_clock_code": "Split-Flap World Clock: Code",
+                "pg_days_try": "Animated Weekdays: Ausprobieren",
+                "pg_days_code": "Animated Weekdays: Code",
+                "pg_months_try": "Animated Months: Ausprobieren",
+                "pg_months_code": "Animated Months: Code"
             }
         },
         "es": {
@@ -570,7 +612,7 @@
                 "location": "Londres",
                 "theme_light": "Claro",
                 "theme_dark": "Oscuro",
-                "shop": "Tienda",
+                "playground": "Playground",
                 "tagline_ai": "Desarrollador Python",
                 "tagline_data": "Científico de Datos",
                 "tagline_app": "IA y ML",
@@ -604,7 +646,7 @@
                 "what_preview_design": "Veo diseño en todas partes: edificios, muebles, la naturaleza, la forma en que viste la gente.",
                 "what_desc_design": "Me atraen la estructura, la proporción y las cosas en las que nada está por casualidad. Gran parte de mi propio trabajo nace de ahí. <strong>KNOK Matrix</strong> convierte dígitos en arte geométrico, <strong>Typography Digits</strong> construye números con palabras, <strong>Orbs</strong> da movimiento a simples puntos y <strong>Strata</strong> surgió de las capas de una impresión 3D.",
                 "about_p1": "Soy científico de datos y desarrollador Python, con base en Londres. Me formé en el Data Science Bootcamp del Imperial College London, que terminé con una media del 96 %. Desde que fundé <strong>Moghaddam Labs</strong> en 2022, he creado plataformas B2B partiendo de los datos: un servicio de Making Tax Digital que presenta declaraciones a HMRC, un comprobador de riesgo climático para viviendas de Londres y una herramienta de inteligencia energética para plantas industriales. Cada una pasa de la investigación a un producto probado para las empresas y las personas que lo usan.",
-                "about_p2": "Además, creo bibliotecas de código abierto, apps para Android, apps educativas, arte generativo y fondos de pantalla animados. Son más de 70 proyectos y siguen creciendo, publicados en <strong>npm</strong>, <strong>PyPI</strong>, <strong>Google Play Store</strong>, <strong>Gumroad</strong>, <strong>Envato</strong> y <strong>Lemon Squeezy</strong>. Sigo aprendiendo a medida que construyo y crezco, y cada proyecto da forma al siguiente.",
+                "about_p2": "Además, creo bibliotecas de código abierto, apps para Android, apps educativas, arte generativo y fondos de pantalla animados. Son más de 70 proyectos y siguen creciendo, publicados en <strong>npm</strong>, <strong>PyPI</strong>, <strong>Google Play Store</strong>, <strong>Envato</strong> y <strong>Lemon Squeezy</strong>. Sigo aprendiendo a medida que construyo y crezco, y cada proyecto da forma al siguiente.",
                 "about_p3": "Fuera del trabajo, dono sangre con regularidad. Empecé tras una operación importante y el nacimiento de mi hijo mayor, y ya llevo <strong>más de 50 donaciones</strong>; la número 50 fue reconocida por NHS Blood and Transplant. Es una forma pequeña y constante de devolver algo.",
                 "about_p4": "También escribo de vez en cuando: notas de programación en <strong>Reddit</strong> y <strong>dev.to</strong>, y ensayos personales en <strong>Medium</strong>. Los encontrarás en la sección de Escritura más abajo.",
                 "label_credentials": "Credenciales",
@@ -751,7 +793,21 @@
                 "t_strata": "Strata — Kit de símbolos de líneas superpuestas para diseñadores",
                 "d_jobs": "Un reto de datos público en GitHub sobre el empleo, el desempleo y los salarios en el Reino Unido. Un solo script descarga 33 series del mercado laboral de la ONS y datos de nóminas de HMRC, y un informe State of UK Jobs con ocho conclusiones se genera directamente a partir de los datos, de modo que cada cifra y cada frase siguen siendo correctas cuando llegan nuevos datos. En su lanzamiento, en octubre de 2026, mostraba 620.000 personas más inactivas por enfermedad de larga duración desde la covid (2,74 millones en total), un desempleo juvenil del 15,6 %, un mercado laboral que se enfría tras su récord de 2022 y datos de encuestas y de nóminas que apuntan en direcciones opuestas desde finales de 2024. Cada semana, una tarea de GitHub Actions comprueba los nuevos datos y abre una pull request con gráficos actualizados tras cada publicación de la ONS. Los 15 gráficos están hechos con Bezel Charts, mi propia biblioteca, y cada mes trae un nuevo reto con niveles de principiante a experto.",
                 "d_energy": "Un reto de datos público en GitHub sobre la energía en Europa desde 2010: cuánto cuesta, de dónde viene, quién paga y lo rápido que está cambiando, a través de dos crisis, la invasión rusa de Ucrania en 2022 y la guerra del Golfo en 2026. Un script descarga las cifras más recientes de Eurostat, FRED y Our World in Data, y un informe State of Europe's Energy con once conclusiones se genera directamente a partir de los datos, de modo que cada número y cada frase siguen siendo ciertos a medida que llegan cifras nuevas. En su lanzamiento, en noviembre de 2026, mostraba que la cuota de Rusia en el gas importado por la UE cayó del 41 % al 11 %, que el gas llegó a costar 11,8 veces su precio normal en agosto de 2022, que apenas hay relación entre depender del gas ruso y pagar facturas domésticas más altas, y que la eólica ya produce más electricidad en la UE que el gas. También cubre los 651 000 millones de euros en ayudas públicas y los beneficios récord de las energéticas. Una tarea semanal de GitHub Actions comprueba los nuevos datos y abre una pull request con los gráficos actualizados. Los 25 gráficos están hechos con Bezel Charts, mi propia biblioteca, y cada mes trae un nuevo reto con niveles de principiante a experto.",
-                "d_strata": "Un kit de código abierto con 183 símbolos, letras y números hechos de líneas superpuestas, inspirado en las capas de una impresión 3D. Un pipeline de Python basado en fontTools y Shapely extrae los contornos de los glifos de Inter Display, resuelve los contornos anidados y genera formas geométricas originales. Después, un motor de escaneo en JavaScript hecho a medida corta cada contorno en directo en el navegador con cualquier ángulo, une las letras que se solapan y prueba varios desplazamientos de la cuadrícula para eliminar fragmentos sueltos. Los diseñadores pueden ajustar el número de líneas, el grosor, el ángulo y cuatro efectos, colorear los símbolos con un tono sólido o un degradado, escribir cualquier palabra en el probador tipográfico y exportar en SVG, PNG, CSS o un ZIP con un sprite SVG."
+                "d_strata": "Un kit de código abierto con 183 símbolos, letras y números hechos de líneas superpuestas, inspirado en las capas de una impresión 3D. Un pipeline de Python basado en fontTools y Shapely extrae los contornos de los glifos de Inter Display, resuelve los contornos anidados y genera formas geométricas originales. Después, un motor de escaneo en JavaScript hecho a medida corta cada contorno en directo en el navegador con cualquier ángulo, une las letras que se solapan y prueba varios desplazamientos de la cuadrícula para eliminar fragmentos sueltos. Los diseñadores pueden ajustar el número de líneas, el grosor, el ángulo y cuatro efectos, colorear los símbolos con un tono sólido o un degradado, escribir cualquier palabra en el probador tipográfico y exportar en SVG, PNG, CSS o un ZIP con un sprite SVG.",
+                "pg_title": "Cosas para <em>jugar</em>",
+                "pg_intro": "Tres pequeñas creaciones de las que estoy orgulloso, funcionando en directo. Abre una y hazla tuya.",
+                "pg_close": "Cerrar",
+                "pg_try": "Pruébalo",
+                "pg_code": "Código",
+                "pg_clock_d": "Un panel de salidas de aeropuerto para tus ciudades favoritas, con paletas que caen de verdad.",
+                "pg_days_d": "El día de hoy, respirando en tu pantalla.",
+                "pg_months_d": "El mes, en letras que se estiran y se asientan.",
+                "pg_clock_try": "Split-Flap World Clock: Pruébalo",
+                "pg_clock_code": "Split-Flap World Clock: Código",
+                "pg_days_try": "Animated Weekdays: Pruébalo",
+                "pg_days_code": "Animated Weekdays: Código",
+                "pg_months_try": "Animated Months: Pruébalo",
+                "pg_months_code": "Animated Months: Código"
             }
         },
         "nl": {
@@ -759,7 +815,7 @@
                 "location": "Londen",
                 "theme_light": "Licht",
                 "theme_dark": "Donker",
-                "shop": "Winkel",
+                "playground": "Playground",
                 "tagline_ai": "Python-ontwikkelaar",
                 "tagline_data": "Data Scientist",
                 "tagline_app": "AI & ML",
@@ -793,7 +849,7 @@
                 "what_preview_design": "Ik zie design overal: in gebouwen, meubels, de natuur en de manier waarop mensen zich kleden.",
                 "what_desc_design": "Ik word aangetrokken door structuur, verhouding en dingen waarin niets toevallig is. Veel van mijn eigen werk begint daar. <strong>KNOK Matrix</strong> maakt van cijfers geometrische kunst, <strong>Typography Digits</strong> bouwt getallen uit woorden, <strong>Orbs</strong> brengt beweging in eenvoudige stippen en <strong>Strata</strong> ontstond uit de lagen van een 3D-print.",
                 "about_p1": "Ik ben Data Scientist en Python-ontwikkelaar, gevestigd in Londen. Ik ben opgeleid via de Data Science Bootcamp van het Imperial College London, die ik afrondde met een gemiddelde van 96%. Sinds ik in 2022 <strong>Moghaddam Labs</strong> heb opgericht, bouw ik B2B-platforms vanuit de data: een Making Tax Digital-dienst die aangiftes bij HMRC indient, een klimaatrisicocheck voor Londense woningen en een energy-intelligence-tool voor industriële locaties. Elk daarvan gaat van onderzoek naar een getest product voor bedrijven en de mensen die het gebruiken.",
-                "about_p2": "Daarnaast bouw ik open-source bibliotheken, Android-apps, educatieve apps, generatieve kunst en live wallpapers. Inmiddels meer dan 70 projecten, en het worden er steeds meer, gepubliceerd op <strong>npm</strong>, <strong>PyPI</strong>, de <strong>Google Play Store</strong>, <strong>Gumroad</strong>, <strong>Envato</strong> en <strong>Lemon Squeezy</strong>. Ik blijf leren terwijl ik bouw en groei, en elk project vormt het volgende.",
+                "about_p2": "Daarnaast bouw ik open-source bibliotheken, Android-apps, educatieve apps, generatieve kunst en live wallpapers. Inmiddels meer dan 70 projecten, en het worden er steeds meer, gepubliceerd op <strong>npm</strong>, <strong>PyPI</strong>, de <strong>Google Play Store</strong>, <strong>Envato</strong> en <strong>Lemon Squeezy</strong>. Ik blijf leren terwijl ik bouw en groei, en elk project vormt het volgende.",
                 "about_p3": "Buiten mijn werk geef ik regelmatig bloed. Ik begon daarmee na een grote operatie en de geboorte van mijn oudste kind, en inmiddels zit ik op <strong>meer dan 50 donaties</strong>; mijn 50e werd erkend door NHS Blood and Transplant. Het is een kleine, vaste manier om iets terug te geven.",
                 "about_p4": "Af en toe schrijf ik ook: programmeernotities op <strong>Reddit</strong> en <strong>dev.to</strong>, en persoonlijke essays op <strong>Medium</strong>. Je vindt ze in de sectie Schrijven hieronder.",
                 "label_credentials": "Referenties",
@@ -940,12 +996,26 @@
                 "t_strata": "Strata — Symboolkit van gelaagde lijnen voor ontwerpers",
                 "d_jobs": "Een openbare datachallenge op GitHub over werk, werkloosheid en lonen in het VK. Eén script downloadt 33 arbeidsmarktreeksen van de ONS en loongegevens van HMRC, en een rapport State of UK Jobs met acht bevindingen wordt rechtstreeks uit de data gegenereerd, zodat elk getal en elke zin blijft kloppen wanneer er nieuwe cijfers verschijnen. Bij de lancering in oktober 2026 liet het zien dat het aantal mensen dat door langdurige ziekte niet werkt sinds covid met 620.000 is gestegen tot 2,74 miljoen, dat de jeugdwerkloosheid 15,6% bedraagt, dat de arbeidsmarkt afkoelt na het record van 2022, en dat enquête- en loongegevens sinds eind 2024 in tegengestelde richtingen wijzen. Elke week test een GitHub Actions-taak de nieuwe data en opent na elke ONS-publicatie een pull request met bijgewerkte grafieken. Alle 15 grafieken zijn gemaakt met Bezel Charts, mijn eigen bibliotheek, en elke maand komt er een nieuwe opdracht met niveaus van beginner tot expert.",
                 "d_energy": "Een openbare datachallenge op GitHub over de energie van Europa sinds 2010: wat ze kost, waar ze vandaan komt, wie betaalt en hoe snel ze verandert, door twee schokken heen, de Russische inval in Oekraïne in 2022 en de oorlog in de Golf in 2026. Eén script downloadt de nieuwste cijfers van Eurostat, FRED en Our World in Data, en een State of Europe's Energy-rapport met elf bevindingen wordt rechtstreeks uit de data gegenereerd, zodat elk getal en elke zin klopt als er nieuwe cijfers binnenkomen. Bij de lancering in november 2026 liet het zien dat het aandeel van Rusland in het geïmporteerde gas van de EU daalde van 41% naar 11%, dat gas in augustus 2022 11,8 keer zijn normale prijs kostte, dat er vrijwel geen verband is tussen afhankelijkheid van Russisch gas en hogere energierekeningen van huishoudens, en dat wind inmiddels meer elektriciteit in de EU opwekt dan gas. Het behandelt ook € 651 miljard aan overheidssteun en de recordwinsten van de energiebedrijven. Een wekelijkse GitHub Actions-taak test de nieuwe data en opent een pull request met bijgewerkte grafieken. Alle 25 grafieken zijn gemaakt met Bezel Charts, mijn eigen bibliotheek, en elke maand komt er een nieuwe opdracht met niveaus van beginner tot expert.",
-                "d_strata": "Een open-source kit met 183 symbolen, letters en cijfers van gelaagde lijnen, geïnspireerd op de lagen van een 3D-print. Een Python-pipeline op basis van fontTools en Shapely haalt glyfcontouren uit Inter Display, verwerkt geneste contouren en maakt eigen geometrische vormen. Een zelfgebouwde JavaScript-scanline-engine snijdt vervolgens elke contour live in de browser onder elke hoek, voegt overlappende letters samen en test meerdere rasterverschuivingen om losse splinters te voorkomen. Ontwerpers kunnen het aantal lijnen, de dikte, de hoek en vier effecten instellen, symbolen een effen kleur of verloop geven, elk woord in de lettertester zetten en exporteren als SVG, PNG, CSS of een ZIP met een SVG-sprite."
+                "d_strata": "Een open-source kit met 183 symbolen, letters en cijfers van gelaagde lijnen, geïnspireerd op de lagen van een 3D-print. Een Python-pipeline op basis van fontTools en Shapely haalt glyfcontouren uit Inter Display, verwerkt geneste contouren en maakt eigen geometrische vormen. Een zelfgebouwde JavaScript-scanline-engine snijdt vervolgens elke contour live in de browser onder elke hoek, voegt overlappende letters samen en test meerdere rasterverschuivingen om losse splinters te voorkomen. Ontwerpers kunnen het aantal lijnen, de dikte, de hoek en vier effecten instellen, symbolen een effen kleur of verloop geven, elk woord in de lettertester zetten en exporteren als SVG, PNG, CSS of een ZIP met een SVG-sprite.",
+                "pg_title": "Om mee te <em>spelen</em>",
+                "pg_intro": "Drie kleine projecten waar ik trots op ben, live te zien. Open er een en maak hem helemaal van jou.",
+                "pg_close": "Sluiten",
+                "pg_try": "Probeer het",
+                "pg_code": "Code",
+                "pg_clock_d": "Een vertrekbord zoals op het vliegveld voor je favoriete steden, met klepjes die echt vallen.",
+                "pg_days_d": "De dag van vandaag, ademend op je scherm.",
+                "pg_months_d": "De maand, in letters die uitrekken en weer tot rust komen.",
+                "pg_clock_try": "Split-Flap World Clock: Probeer het",
+                "pg_clock_code": "Split-Flap World Clock: Code",
+                "pg_days_try": "Animated Weekdays: Probeer het",
+                "pg_days_code": "Animated Weekdays: Code",
+                "pg_months_try": "Animated Months: Probeer het",
+                "pg_months_code": "Animated Months: Code"
             }
         }
     };
 
-    const htmlKeys = new Set(["hero_sub","about_heading","what_desc_design","about_p1","about_p2","about_p3","about_p4","certs_heading","projects_intro","built_heading","shipped_heading","written_heading","hub_medium","skill_forecast","skill_motion"]);
+    const htmlKeys = new Set(["hero_sub","about_heading","what_desc_design","about_p1","about_p2","about_p3","about_p4","certs_heading","projects_intro","built_heading","shipped_heading","written_heading","hub_medium","skill_forecast","skill_motion","pg_title"]);
 
     let savedLang = 'en';
     try { savedLang = localStorage.getItem('lang') || 'en'; } catch (e) {}

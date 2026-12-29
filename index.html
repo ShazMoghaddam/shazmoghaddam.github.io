@@ -59,7 +59,6 @@
         "https://medium.com/@shaz.moghaddam",
         "https://dev.to/shazmoghaddam",
         "https://www.reddit.com/user/Aggravating_Pie2373/",
-        "https://shazmogh.gumroad.com/",
         "https://play.google.com/store/apps/dev?id=6700172206165927025",
         "https://instagram.com/shaz.0098"
       ]
@@ -70,7 +69,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;700;900;1000&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=dec26r">
+    <link rel="stylesheet" href="styles.css?v=dec26s">
     <link rel="stylesheet" href="world-clock.css?v=9">
 </head>
 <body data-theme="dark">
@@ -127,12 +126,12 @@
             </div>
         </div>
 
-        <!-- Right: shop -->
+        <!-- Right: opens the Playground panel, near the end of the page -->
         <div class="top-bar-right">
-            <a href="https://shazmogh.gumroad.com/" target="_blank" rel="noopener noreferrer" class="shop-toggle">
-                <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                <span data-i18n="shop">Shop</span>
-            </a>
+            <button type="button" class="playground-toggle" id="playgroundBtn" aria-haspopup="dialog">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 8.2v7.6l6-3.8z"/></svg>
+                <span data-i18n="playground">Playground</span>
+            </button>
         </div>
     </div>
 
@@ -745,7 +744,7 @@
                     <h2 data-scramble data-i18n="about_heading">From raw data<br>to <em>something useful</em></h2>
                     <div class="about-body">
                         <p data-i18n="about_p1">I'm a Data Scientist and Python Developer based in London. I trained through Imperial College London's Data Science Bootcamp, finishing with a 96% average. Since founding <strong>Moghaddam Labs</strong> in 2022, I've built B2B platforms from the data up: a Making Tax Digital service that files to HMRC, a climate risk checker for London homes, and an energy intelligence tool for industrial sites. Each one goes from research to a tested product for businesses and the people who use it.</p>
-                        <p data-i18n="about_p2">Alongside that, I build open-source libraries, Android apps, educational apps, generative art and live wallpapers. That's 70+ projects and growing, published on <strong>npm</strong>, <strong>PyPI</strong>, the <strong>Google Play Store</strong>, <strong>Gumroad</strong>, <strong>Envato</strong> and <strong>Lemon Squeezy</strong>. I keep learning as I build and expand, and each project shapes the next.</p>
+                        <p data-i18n="about_p2">Alongside that, I build open-source libraries, Android apps, educational apps, generative art and live wallpapers. That's 70+ projects and growing, published on <strong>npm</strong>, <strong>PyPI</strong>, the <strong>Google Play Store</strong>, <strong>Envato</strong> and <strong>Lemon Squeezy</strong>. I keep learning as I build and expand, and each project shapes the next.</p>
                         <p data-i18n="about_p3">Outside work, I give blood regularly. I started after major surgery and the birth of my eldest, and I've now made <strong>50+ donations</strong>, with my 50th recognised by NHS Blood and Transplant. It's a small, steady way of giving something back.</p>
                         <p data-i18n="about_p4">I also write now and then: programming notes on <strong>Reddit</strong> and <strong>dev.to</strong>, and personal essays on <strong>Medium</strong>. You'll find them in the Writing section below.</p>
                     </div>
@@ -1044,7 +1043,6 @@
                         <span class="eco-word">Vercel</span>
                         <span class="eco-word">Render</span>
                         <span class="eco-word">Google&nbsp;Play</span>
-                        <span class="eco-word">Gumroad</span>
                         <span class="eco-word">Envato</span>
                         <span class="eco-word">Lemon&nbsp;Squeezy</span>
                         <span class="eco-word">Medium</span>
@@ -1060,7 +1058,6 @@
                         <span class="eco-word" aria-hidden="true">Vercel</span>
                         <span class="eco-word" aria-hidden="true">Render</span>
                         <span class="eco-word" aria-hidden="true">Google&nbsp;Play</span>
-                        <span class="eco-word" aria-hidden="true">Gumroad</span>
                         <span class="eco-word" aria-hidden="true">Envato</span>
                         <span class="eco-word" aria-hidden="true">Lemon&nbsp;Squeezy</span>
                         <span class="eco-word" aria-hidden="true">Medium</span>
@@ -1240,7 +1237,54 @@
         </svg>
     </footer>
 
-    <script src="main.js?v=dec26r"></script>
+    <!-- Playground: three pieces running live. main.js adds their frames only when the
+         panel opens, so they cost the page nothing until then. -->
+    <dialog class="playground" id="playground" aria-labelledby="pgTitle">
+        <div class="pg-head">
+            <div>
+                <h2 id="pgTitle" data-i18n="pg_title">Things to <em>play with</em></h2>
+                <p data-i18n="pg_intro">Three small pieces I’m proud of, running live. Open one and make it yours.</p>
+            </div>
+            <button type="button" class="playground-toggle" id="playgroundClose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span data-i18n="pg_close">Close</span></button>
+        </div>
+        <div class="pg-grid">
+            <article class="pg-item pg-item--clock">
+                <a class="pg-stage" href="https://shazmoghaddam.github.io/split-flap-world-clock/clock/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-frame="1280"></a>
+                <div class="pg-text">
+                    <h3>Split-Flap World Clock</h3>
+                    <p data-i18n="pg_clock_d">An airport departure board for your favourite cities, with flaps that really fall.</p>
+                </div>
+                <div class="pg-links">
+                    <a class="pg-try" href="https://shazmoghaddam.github.io/split-flap-world-clock/clock/" target="_blank" rel="noopener" aria-label="Split-Flap World Clock: try it" data-i18n-attr="aria-label:pg_clock_try"><span data-i18n="pg_try">Try it</span></a>
+                    <a href="https://github.com/ShazMoghaddam/split-flap-world-clock" target="_blank" rel="noopener" aria-label="Split-Flap World Clock: code" data-i18n-attr="aria-label:pg_clock_code"><span data-i18n="pg_code">Code</span></a>
+                </div>
+            </article>
+            <article class="pg-item pg-item--days">
+                <a class="pg-stage" href="https://shazmoghaddam.github.io/animated-weekdays-live-wallpaper/wallpaper/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-frame="960"></a>
+                <div class="pg-text">
+                    <h3>Animated Weekdays</h3>
+                    <p data-i18n="pg_days_d">Today’s name, breathing on your screen.</p>
+                </div>
+                <div class="pg-links">
+                    <a class="pg-try" href="https://shazmoghaddam.github.io/animated-weekdays-live-wallpaper/wallpaper/" target="_blank" rel="noopener" aria-label="Animated Weekdays: try it" data-i18n-attr="aria-label:pg_days_try"><span data-i18n="pg_try">Try it</span></a>
+                    <a href="https://github.com/ShazMoghaddam/animated-weekdays-live-wallpaper" target="_blank" rel="noopener" aria-label="Animated Weekdays: code" data-i18n-attr="aria-label:pg_days_code"><span data-i18n="pg_code">Code</span></a>
+                </div>
+            </article>
+            <article class="pg-item pg-item--months">
+                <a class="pg-stage" href="https://shazmoghaddam.github.io/animated-months-live-wallpaper/wallpaper/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-frame="960"></a>
+                <div class="pg-text">
+                    <h3>Animated Months</h3>
+                    <p data-i18n="pg_months_d">The month, in letters that stretch and settle.</p>
+                </div>
+                <div class="pg-links">
+                    <a class="pg-try" href="https://shazmoghaddam.github.io/animated-months-live-wallpaper/wallpaper/" target="_blank" rel="noopener" aria-label="Animated Months: try it" data-i18n-attr="aria-label:pg_months_try"><span data-i18n="pg_try">Try it</span></a>
+                    <a href="https://github.com/ShazMoghaddam/animated-months-live-wallpaper" target="_blank" rel="noopener" aria-label="Animated Months: code" data-i18n-attr="aria-label:pg_months_code"><span data-i18n="pg_code">Code</span></a>
+                </div>
+            </article>
+        </div>
+    </dialog>
+
+    <script src="main.js?v=dec26s"></script>
     <script src="world-clock.js?v=10"></script>
     <script src="orb.js?v=5" defer></script>
     <!-- ═══════════════════════════════════════════════════════
@@ -1310,7 +1354,7 @@
          i18next — Language Toggle
          ═══════════════════════════════════════════════════════ -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next/23.11.5/i18next.min.js"></script>
-    <script src="i18n.js?v=dec26f"></script>
+    <script src="i18n.js?v=dec26s"></script>
 
 
 </body>
