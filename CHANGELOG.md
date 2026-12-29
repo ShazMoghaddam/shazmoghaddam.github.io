@@ -8,7 +8,7 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ### Added
 - Footer: a small, worn "Made with intention" postmark in black ink inside the colour triangle, with London in the middle and one star. It replaces the plain text along the diagonal, presses onto the page once as the footer scrolls into view, and stays still when reduced motion is on. The lettering is real text, translated in all five languages.
-- Playground: a button in the top bar opens a full-screen panel with Split-Flap World Clock, Animated Weekdays and Animated Months running live, each with a link to try it and to its code. The three load only when the panel opens and stop when it closes. In all five languages.
+- Playground: a button in the top bar opens a full-screen panel with Split-Flap World Clock, Animated Weekdays and Animated Months running live in three matching cards, each with a link to try it and to its code. The three load only when the panel opens, and stop when it closes or the tab is left. In all five languages.
 
 ### Changed
 - README: the footer description matches, and the Playground is listed.

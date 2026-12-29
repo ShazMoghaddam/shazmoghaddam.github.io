@@ -2216,16 +2216,16 @@ body.playground-open { overflow: hidden; }
     font-size: clamp(2.1rem, 4.4vw, 3.4rem); line-height: 1.05; margin: 0 0 0.6rem;
 }
 .pg-head h2 em { color: var(--accent); }
-.pg-head p { margin: 0; font-family: 'DM Sans', sans-serif; font-size: 1rem; line-height: 1.5; }
+.pg-head p { margin: 0; max-width: 62ch; font-family: 'DM Sans', sans-serif; font-size: 1rem; line-height: 1.5; }
+.pg-head .pg-sub { font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.35; margin-bottom: 0.4rem; }
 .pg-grid {
-    display: grid; grid-template-columns: minmax(0, 2.12fr) minmax(0, 1fr);
-    gap: 1.5rem 2rem; max-width: 1320px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem; max-width: 1320px; margin: 0 auto;
 }
-.pg-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.8rem 1.25rem; align-content: start; }
-.pg-item--clock { grid-row: span 2; }
+.pg-item { display: flex; flex-direction: column; }
 .pg-stage {
-    grid-column: 1 / -1; position: relative; display: block; overflow: hidden;
-    aspect-ratio: 16 / 9; background: #000; border-radius: 10px;
+    position: relative; display: block; overflow: hidden;
+    aspect-ratio: 4 / 3; background: #000; border-radius: 10px;
 }
 .pg-stage iframe {
     position: absolute; left: 0; top: 0; border: 0;
@@ -2234,11 +2234,10 @@ body.playground-open { overflow: hidden; }
 }
 /* A fine edge, so the dark pieces stand out from the dark page */
 .pg-stage::after { content: ''; position: absolute; inset: 0; border: 1px solid rgba(255,255,255,0.16); border-radius: inherit; pointer-events: none; }
-.pg-text h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.15rem; line-height: 1.25; margin: 0 0 0.25rem; }
-.pg-item--clock h3 { font-size: 1.6rem; }
-.pg-text p { font-family: 'DM Sans', sans-serif; font-size: 0.86rem; line-height: 1.45; margin: 0; }
-.pg-item--clock p { font-size: 1rem; }
-.pg-links { display: flex; gap: 1rem; align-items: baseline; padding-top: 0.3rem; }
+.pg-text h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.45rem; line-height: 1.25; margin: 1.1rem 0 0.45rem; }
+.pg-text p { font-family: 'DM Sans', sans-serif; font-size: 0.95rem; line-height: 1.55; margin: 0; }
+/* Pushed to the bottom, so the links line up across the three cards */
+.pg-links { display: flex; gap: 1.25rem; margin-top: auto; padding-top: 1rem; }
 .pg-links a {
     font-family: 'DM Mono', monospace; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
     color: var(--text); text-decoration: none; padding: 0.35rem 0; border-bottom: 1px solid var(--muted);
@@ -2247,11 +2246,8 @@ body.playground-open { overflow: hidden; }
 .pg-links a:hover { color: var(--accent); border-color: var(--accent); }
 .playground :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 @media (max-width: 860px) {
-    .pg-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
-    .pg-item--clock h3, .pg-text h3 { font-size: 1.35rem; }
-    .pg-text p, .pg-item--clock p { font-size: 0.95rem; }
-    .pg-item { grid-template-columns: minmax(0, 1fr); gap: 0.7rem; }
-    .pg-links { padding-top: 0; }
+    .pg-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+    .pg-links { padding-top: 0.5rem; }
     .pg-links a { padding: 0.7rem 0; }
 }
 @media (prefers-reduced-motion: reduce) { .playground[open] { animation: none; } }
