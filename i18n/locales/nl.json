@@ -193,10 +193,13 @@
   "pg_clock_d": "Een vertrekbord zoals op het vliegveld, met klepjes die echt vallen. Kies je steden, kleuren en geluiden.",
   "pg_days_d": "De dag van vandaag in grote, bewegende letters. Kies het lettertype, de kleuren en de taal, en laat je scherm opvallen.",
   "pg_months_d": "De maand, in letters die uitrekken en weer tot rust komen. Kies het lettertype, de kleuren en de taal voor een stijl die helemaal van jou is.",
+  "pg_orbs_d": "Stippen die zweven en van de ene vorm in de andere overgaan. Ontwerp je eigen orb in de Studio en laat hem stralen op een extra scherm.",
   "pg_clock_try": "Split-Flap World Clock: Probeer het",
   "pg_clock_code": "Split-Flap World Clock: Code",
   "pg_days_try": "Animated Weekdays: Probeer het",
   "pg_days_code": "Animated Weekdays: Code",
   "pg_months_try": "Animated Months: Probeer het",
-  "pg_months_code": "Animated Months: Code"
+  "pg_months_code": "Animated Months: Code",
+  "pg_orbs_try": "Orbs: Probeer het",
+  "pg_orbs_code": "Orbs: Code"
 }

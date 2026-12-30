@@ -193,10 +193,13 @@
   "pg_clock_d": "Eine Anzeigetafel wie am Flughafen, mit Klappen, die wirklich fallen. Wählen Sie Städte, Farben und Klänge.",
   "pg_days_d": "Der heutige Tag in kräftigen, bewegten Buchstaben. Wählen Sie Schrift, Farben und Sprache und machen Sie Ihren Bildschirm zum Blickfang.",
   "pg_months_d": "Der Monat in Buchstaben, die sich dehnen und wieder setzen. Wählen Sie Schrift, Farben und Sprache für Ihren ganz eigenen Look.",
+  "pg_orbs_d": "Punkte, die schweben und von einer Form in die nächste übergehen. Gestalten Sie im Studio Ihren eigenen und lassen Sie ihn auf einem freien Bildschirm leuchten.",
   "pg_clock_try": "Split-Flap World Clock: Ausprobieren",
   "pg_clock_code": "Split-Flap World Clock: Code",
   "pg_days_try": "Animated Weekdays: Ausprobieren",
   "pg_days_code": "Animated Weekdays: Code",
   "pg_months_try": "Animated Months: Ausprobieren",
-  "pg_months_code": "Animated Months: Code"
+  "pg_months_code": "Animated Months: Code",
+  "pg_orbs_try": "Orbs: Ausprobieren",
+  "pg_orbs_code": "Orbs: Code"
 }

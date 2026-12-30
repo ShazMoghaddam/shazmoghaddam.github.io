@@ -193,10 +193,13 @@
   "pg_clock_d": "Un panel de salidas de aeropuerto con paletas que caen de verdad. Elige tus ciudades, colores y sonidos.",
   "pg_days_d": "El día de hoy en letras grandes y en movimiento. Elige la fuente, los colores y el idioma, y haz que tu pantalla destaque.",
   "pg_months_d": "El mes, en letras que se estiran y se asientan. Elige la fuente, los colores y el idioma para un estilo completamente tuyo.",
+  "pg_orbs_d": "Puntos que flotan y pasan de una forma a otra. Diseña el tuyo en el Studio y déjalo brillando en una pantalla libre.",
   "pg_clock_try": "Split-Flap World Clock: Pruébalo",
   "pg_clock_code": "Split-Flap World Clock: Código",
   "pg_days_try": "Animated Weekdays: Pruébalo",
   "pg_days_code": "Animated Weekdays: Código",
   "pg_months_try": "Animated Months: Pruébalo",
-  "pg_months_code": "Animated Months: Código"
+  "pg_months_code": "Animated Months: Código",
+  "pg_orbs_try": "Orbs: Pruébalo",
+  "pg_orbs_code": "Orbs: Código"
 }
