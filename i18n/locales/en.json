@@ -187,10 +187,13 @@
   "pg_clock_d": "An airport-style departure board with flaps that really fall. Choose your cities, colours and sounds.",
   "pg_days_d": "Today, spelled out in bold, moving letters. Choose the font, colours and language, and make your screen pop.",
   "pg_months_d": "The month, in letters that stretch and settle. Choose the font, colours and language for a look that’s all yours.",
+  "pg_orbs_d": "Dots that drift and morph from one shape to the next. Design your own in the Studio, then leave it glowing on a spare screen.",
   "pg_clock_try": "Split-Flap World Clock: Try it",
   "pg_clock_code": "Split-Flap World Clock: Code",
   "pg_days_try": "Animated Weekdays: Try it",
   "pg_days_code": "Animated Weekdays: Code",
   "pg_months_try": "Animated Months: Try it",
-  "pg_months_code": "Animated Months: Code"
+  "pg_months_code": "Animated Months: Code",
+  "pg_orbs_try": "Orbs: Try it",
+  "pg_orbs_code": "Orbs: Code"
 }

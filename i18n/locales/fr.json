@@ -193,10 +193,13 @@
   "pg_clock_d": "Un tableau de départs façon aéroport, avec des volets qui tombent vraiment. Choisissez vos villes, vos couleurs et vos sons.",
   "pg_days_d": "Le jour, en grandes lettres en mouvement. Choisissez la police, les couleurs et la langue, et donnez du caractère à votre écran.",
   "pg_months_d": "Le mois, en lettres qui s'étirent et se posent. Choisissez la police, les couleurs et la langue, pour un style bien à vous.",
+  "pg_orbs_d": "Des points qui flottent et passent d'une forme à l'autre. Créez le vôtre dans le Studio, puis laissez-le briller sur un écran libre.",
   "pg_clock_try": "Split-Flap World Clock: Essayer",
   "pg_clock_code": "Split-Flap World Clock: Code",
   "pg_days_try": "Animated Weekdays: Essayer",
   "pg_days_code": "Animated Weekdays: Code",
   "pg_months_try": "Animated Months: Essayer",
-  "pg_months_code": "Animated Months: Code"
+  "pg_months_code": "Animated Months: Code",
+  "pg_orbs_try": "Orbs: Essayer",
+  "pg_orbs_code": "Orbs: Code"
 }

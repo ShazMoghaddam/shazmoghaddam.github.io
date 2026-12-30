@@ -1289,26 +1289,8 @@ document.addEventListener('DOMContentLoaded', function () {
 })();
 
 
-/* ── Stamp the footer once ──
-   The stamp waits, hidden, until the whole footer is on screen, then lands. With
-   reduced motion on, or without this script, it is simply there from the start. */
-(function () {
-    var footer = document.querySelector('footer');
-    var stamp = document.querySelector('.footer-stamp');
-    if (!footer || !stamp || !('IntersectionObserver' in window)) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    stamp.classList.add('is-waiting');
-    var io = new IntersectionObserver(function (entries) {
-        if (!entries.some(function (e) { return e.isIntersecting; })) return;
-        io.disconnect();
-        stamp.classList.replace('is-waiting', 'is-pressed');
-    }, { threshold: 0.95 });
-    io.observe(footer);
-})();
-
-
 /* ── Playground ──
-   Opens the panel and only then adds the three live frames; closing takes them out
+   Opens the panel and only then adds the four live frames; closing takes them out
    again, so nothing keeps running behind the page. Each frame is drawn at a full
    desktop size and scaled down to its tile, so the pieces look the same everywhere. */
 (function () {
@@ -1326,9 +1308,9 @@ document.addEventListener('DOMContentLoaded', function () {
         stages.forEach(function (s) {
             var f = document.createElement('iframe');
             f.width = s.dataset.frame;
-            f.height = Math.round(s.dataset.frame * 3 / 4);   // the tiles are 4:3
+            f.height = s.dataset.frame * 10 / 16;   // the tiles are 16:10, like a laptop screen
             f.tabIndex = -1; f.title = '';
-            f.src = s.href;
+            f.src = s.dataset.src || s.href;   // Orbs shows its display page, but opens its Studio
             s.appendChild(f);
         });
         fit();

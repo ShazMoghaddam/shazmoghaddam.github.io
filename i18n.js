@@ -194,12 +194,15 @@
                 "pg_clock_d": "An airport-style departure board with flaps that really fall. Choose your cities, colours and sounds.",
                 "pg_days_d": "Today, spelled out in bold, moving letters. Choose the font, colours and language, and make your screen pop.",
                 "pg_months_d": "The month, in letters that stretch and settle. Choose the font, colours and language for a look that’s all yours.",
+                "pg_orbs_d": "Dots that drift and morph from one shape to the next. Design your own in the Studio, then leave it glowing on a spare screen.",
                 "pg_clock_try": "Split-Flap World Clock: Try it",
                 "pg_clock_code": "Split-Flap World Clock: Code",
                 "pg_days_try": "Animated Weekdays: Try it",
                 "pg_days_code": "Animated Weekdays: Code",
                 "pg_months_try": "Animated Months: Try it",
-                "pg_months_code": "Animated Months: Code"
+                "pg_months_code": "Animated Months: Code",
+                "pg_orbs_try": "Orbs: Try it",
+                "pg_orbs_code": "Orbs: Code"
             }
         },
         "fr": {
@@ -398,12 +401,15 @@
                 "pg_clock_d": "Un tableau de départs façon aéroport, avec des volets qui tombent vraiment. Choisissez vos villes, vos couleurs et vos sons.",
                 "pg_days_d": "Le jour, en grandes lettres en mouvement. Choisissez la police, les couleurs et la langue, et donnez du caractère à votre écran.",
                 "pg_months_d": "Le mois, en lettres qui s'étirent et se posent. Choisissez la police, les couleurs et la langue, pour un style bien à vous.",
+                "pg_orbs_d": "Des points qui flottent et passent d'une forme à l'autre. Créez le vôtre dans le Studio, puis laissez-le briller sur un écran libre.",
                 "pg_clock_try": "Split-Flap World Clock: Essayer",
                 "pg_clock_code": "Split-Flap World Clock: Code",
                 "pg_days_try": "Animated Weekdays: Essayer",
                 "pg_days_code": "Animated Weekdays: Code",
                 "pg_months_try": "Animated Months: Essayer",
-                "pg_months_code": "Animated Months: Code"
+                "pg_months_code": "Animated Months: Code",
+                "pg_orbs_try": "Orbs: Essayer",
+                "pg_orbs_code": "Orbs: Code"
             }
         },
         "de": {
@@ -602,12 +608,15 @@
                 "pg_clock_d": "Eine Anzeigetafel wie am Flughafen, mit Klappen, die wirklich fallen. Wählen Sie Städte, Farben und Klänge.",
                 "pg_days_d": "Der heutige Tag in kräftigen, bewegten Buchstaben. Wählen Sie Schrift, Farben und Sprache und machen Sie Ihren Bildschirm zum Blickfang.",
                 "pg_months_d": "Der Monat in Buchstaben, die sich dehnen und wieder setzen. Wählen Sie Schrift, Farben und Sprache für Ihren ganz eigenen Look.",
+                "pg_orbs_d": "Punkte, die schweben und von einer Form in die nächste übergehen. Gestalten Sie im Studio Ihren eigenen und lassen Sie ihn auf einem freien Bildschirm leuchten.",
                 "pg_clock_try": "Split-Flap World Clock: Ausprobieren",
                 "pg_clock_code": "Split-Flap World Clock: Code",
                 "pg_days_try": "Animated Weekdays: Ausprobieren",
                 "pg_days_code": "Animated Weekdays: Code",
                 "pg_months_try": "Animated Months: Ausprobieren",
-                "pg_months_code": "Animated Months: Code"
+                "pg_months_code": "Animated Months: Code",
+                "pg_orbs_try": "Orbs: Ausprobieren",
+                "pg_orbs_code": "Orbs: Code"
             }
         },
         "es": {
@@ -806,12 +815,15 @@
                 "pg_clock_d": "Un panel de salidas de aeropuerto con paletas que caen de verdad. Elige tus ciudades, colores y sonidos.",
                 "pg_days_d": "El día de hoy en letras grandes y en movimiento. Elige la fuente, los colores y el idioma, y haz que tu pantalla destaque.",
                 "pg_months_d": "El mes, en letras que se estiran y se asientan. Elige la fuente, los colores y el idioma para un estilo completamente tuyo.",
+                "pg_orbs_d": "Puntos que flotan y pasan de una forma a otra. Diseña el tuyo en el Studio y déjalo brillando en una pantalla libre.",
                 "pg_clock_try": "Split-Flap World Clock: Pruébalo",
                 "pg_clock_code": "Split-Flap World Clock: Código",
                 "pg_days_try": "Animated Weekdays: Pruébalo",
                 "pg_days_code": "Animated Weekdays: Código",
                 "pg_months_try": "Animated Months: Pruébalo",
-                "pg_months_code": "Animated Months: Código"
+                "pg_months_code": "Animated Months: Código",
+                "pg_orbs_try": "Orbs: Pruébalo",
+                "pg_orbs_code": "Orbs: Código"
             }
         },
         "nl": {
@@ -1010,12 +1022,15 @@
                 "pg_clock_d": "Een vertrekbord zoals op het vliegveld, met klepjes die echt vallen. Kies je steden, kleuren en geluiden.",
                 "pg_days_d": "De dag van vandaag in grote, bewegende letters. Kies het lettertype, de kleuren en de taal, en laat je scherm opvallen.",
                 "pg_months_d": "De maand, in letters die uitrekken en weer tot rust komen. Kies het lettertype, de kleuren en de taal voor een stijl die helemaal van jou is.",
+                "pg_orbs_d": "Stippen die zweven en van de ene vorm in de andere overgaan. Ontwerp je eigen orb in de Studio en laat hem stralen op een extra scherm.",
                 "pg_clock_try": "Split-Flap World Clock: Probeer het",
                 "pg_clock_code": "Split-Flap World Clock: Code",
                 "pg_days_try": "Animated Weekdays: Probeer het",
                 "pg_days_code": "Animated Weekdays: Code",
                 "pg_months_try": "Animated Months: Probeer het",
-                "pg_months_code": "Animated Months: Code"
+                "pg_months_code": "Animated Months: Code",
+                "pg_orbs_try": "Orbs: Probeer het",
+                "pg_orbs_code": "Orbs: Code"
             }
         }
     };

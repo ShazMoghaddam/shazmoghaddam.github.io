@@ -1511,11 +1511,11 @@ footer { position: relative; overflow: hidden; overflow: clip; }
 
 /* The postmark: black ink inside the colour triangle, in the bottom-right corner. */
 .footer-stamp {
-    position: absolute; z-index: 1; right: 1.6rem; bottom: 1rem;
+    position: absolute; z-index: 1; right: 1.5rem; bottom: 1.1rem;
     width: 118px; height: auto;
     overflow: visible;
     color: var(--ft-ink-tri);
-    transform: rotate(-10deg);
+    transform: rotate(15deg);   /* reads downwards, against the diagonal */
     pointer-events: none;
 }
 .footer-stamp text { fill: currentColor; text-anchor: middle; text-transform: uppercase; }
@@ -1523,25 +1523,12 @@ footer { position: relative; overflow: hidden; overflow: clip; }
 .stamp-city { font-family: 'DM Sans', sans-serif; font-size: 22.5px; font-weight: 900; letter-spacing: -0.5px; }
 .stamp-wear { fill: var(--ft-tri); }
 @media (max-width: 960px) {
-    .footer-stamp { width: 100px; right: 0.8rem; bottom: 0.8rem; }
+    .footer-stamp { width: 92px; right: 0.8rem; bottom: 0.95rem; }
 }
 @media (max-width: 360px) {
     /* Room for the longest legal line beside the stamp */
     .ft-layer { padding-left: 1rem; }
     .footer-copy { font-size: 0.6rem; letter-spacing: 0.03em; }
-}
-/* Stamped onto the page once, when the whole footer is in view: it hangs above the
-   page, drops hard, bounces, and the ink darkens as it settles. main.js adds the
-   classes, and skips them when reduced motion is on, so the stamp is simply there. */
-.footer-stamp.is-waiting { opacity: 0; }
-.footer-stamp.is-pressed { animation: stamp-press 1.15s 0.25s both; }
-@keyframes stamp-press {
-    0%   { opacity: 0;    transform: rotate(-30deg) scale(2.1);  animation-timing-function: ease-out; }
-    38%  { opacity: 0.45; transform: rotate(-24deg) scale(1.95); animation-timing-function: cubic-bezier(0.7, 0, 1, 0.6); }
-    56%  { opacity: 0.7;  transform: rotate(-10deg) scale(0.86); animation-timing-function: ease-out; }
-    70%  { opacity: 0.85; transform: rotate(-8deg)  scale(1.09); animation-timing-function: ease-in-out; }
-    84%  { opacity: 0.95; transform: rotate(-10.5deg) scale(0.98); }
-    100% { opacity: 1;    transform: rotate(-10deg) scale(1); }
 }
 
 
@@ -2195,9 +2182,11 @@ body.lang-open .time-info { opacity: 0; pointer-events: none; }
 
 
 /* ── Playground ────────────────────────────────────────────
-   A full-screen panel with three pieces running live. A native <dialog>, so the
+   A full-screen panel with four pieces running live. A native <dialog>, so the
    browser keeps the keyboard inside it and closes it with Escape. */
 .playground {
+    /* Two rows of two. The width follows the screen's height, so tall screens get bigger tiles */
+    --pg-width: min(1360px, max(900px, 128vh));
     width: 100%; height: 100%; max-width: none; max-height: none;
     margin: 0; border: 0; padding: clamp(1.25rem, 3vw, 2.5rem) clamp(1.25rem, 4vw, 4rem) 2.5rem;
     background: var(--bg); color: var(--text);
@@ -2209,7 +2198,7 @@ body.lang-open .time-info { opacity: 0; pointer-events: none; }
 body.playground-open { overflow: hidden; }
 .pg-head {
     display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem;
-    max-width: 1320px; margin: 0 auto clamp(1.25rem, 2.6vw, 2rem);
+    max-width: var(--pg-width); margin: 0 auto clamp(1.25rem, 2.6vw, 2rem);
 }
 .pg-head h2 {
     font-family: 'Playfair Display', serif; font-weight: 400;
@@ -2219,13 +2208,13 @@ body.playground-open { overflow: hidden; }
 .pg-head p { margin: 0; max-width: 62ch; font-family: 'DM Sans', sans-serif; font-size: 1rem; line-height: 1.5; }
 .pg-head .pg-sub { font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.35; margin-bottom: 0.4rem; }
 .pg-grid {
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2rem; max-width: 1320px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.25rem 2rem; max-width: var(--pg-width); margin: 0 auto;
 }
 .pg-item { display: flex; flex-direction: column; }
 .pg-stage {
     position: relative; display: block; overflow: hidden;
-    aspect-ratio: 4 / 3; background: #000; border-radius: 10px;
+    aspect-ratio: 16 / 10; background: #000; border-radius: 10px;
 }
 .pg-stage iframe {
     position: absolute; left: 0; top: 0; border: 0;
@@ -2234,10 +2223,10 @@ body.playground-open { overflow: hidden; }
 }
 /* A fine edge, so the dark pieces stand out from the dark page */
 .pg-stage::after { content: ''; position: absolute; inset: 0; border: 1px solid rgba(255,255,255,0.16); border-radius: inherit; pointer-events: none; }
-.pg-text h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.45rem; line-height: 1.25; margin: 1.1rem 0 0.45rem; }
-.pg-text p { font-family: 'DM Sans', sans-serif; font-size: 0.95rem; line-height: 1.55; margin: 0; }
-/* Pushed to the bottom, so the links line up across the three cards */
-.pg-links { display: flex; gap: 1.25rem; margin-top: auto; padding-top: 1rem; }
+.pg-text h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.35rem; line-height: 1.25; margin: 0.9rem 0 0.3rem; }
+.pg-text p { font-family: 'DM Sans', sans-serif; font-size: 0.85rem; line-height: 1.5; margin: 0; text-wrap: pretty; }
+/* Pushed to the bottom, so the links line up across each row */
+.pg-links { display: flex; gap: 1.25rem; margin-top: auto; padding-top: 0.7rem; }
 .pg-links a {
     font-family: 'DM Mono', monospace; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
     color: var(--text); text-decoration: none; padding: 0.35rem 0; border-bottom: 1px solid var(--muted);
@@ -2245,7 +2234,7 @@ body.playground-open { overflow: hidden; }
 .pg-links a.pg-try { border-color: var(--accent); }
 .pg-links a:hover { color: var(--accent); border-color: var(--accent); }
 .playground :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-@media (max-width: 860px) {
+@media (max-width: 640px) {
     .pg-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
     .pg-links { padding-top: 0.5rem; }
     .pg-links a { padding: 0.7rem 0; }
