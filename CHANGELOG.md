@@ -6,13 +6,17 @@ The site uses date versions (`vYYYY.MM`), with `.1`, `.2` and so on for a second
 
 ## [Unreleased]
 
+## [v2026.12.6] - 2026-12-30
+
+Orbs joins the Playground, now two rows of two with bigger pictures, and the footer postmark sits still at a new angle ([#73](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/73), [#74](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/74)).
+
 ### Added
-- Playground: Orbs joins as the fourth piece, morphing through five shapes, with a link to its Studio and to its code. In all five languages.
+- Playground: Orbs joins as the fourth piece, morphing through five shapes, with a link to its Studio and to its code. In all five languages ([#74](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/74)).
 
 ### Changed
-- Playground: two rows of two instead of three across, with bigger pictures in a laptop's shape and smaller descriptions. The tiles grow with the height of the screen, and phones keep one card per row.
-- Footer: the "Made with intention" postmark now tilts 15 degrees the other way, so London reads downwards. It no longer presses onto the page; it is simply there.
-- README: a new screenshot of the site, with the home page large in dark and light mode, each with its own clock shape, and the Playground with its four pieces, an open project and the new footer around them.
+- Playground: two rows of two instead of three across, with bigger pictures in a laptop's shape and smaller descriptions. The tiles grow with the height of the screen, and phones keep one card per row ([#74](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/74)).
+- Footer: the "Made with intention" postmark now tilts 15 degrees the other way, so London reads downwards. It no longer presses onto the page; it is simply there ([#74](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/74)).
+- README: a new screenshot of the site, with the home page large in dark and light mode, each with its own clock shape, and the Playground with its four pieces, an open project and the new footer around them ([#73](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/73), [#74](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/pull/74)).
 
 ## [v2026.12.5] - 2026-12-29
 
@@ -203,7 +207,8 @@ The first tagged release, and the first month built through pull requests (#1 to
 
 The site went live in January 2026 and was updated through direct uploads until early October 2026, before changes moved to pull requests. That history is in the [commit log](https://github.com/ShazMoghaddam/shazmoghaddam.github.io/commits/main).
 
-[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12.5...HEAD
+[Unreleased]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/compare/v2026.12.6...HEAD
+[v2026.12.6]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.6
 [v2026.12.5]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.5
 [v2026.12.4]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.4
 [v2026.12.3]: https://github.com/ShazMoghaddam/shazmoghaddam.github.io/releases/tag/v2026.12.3
